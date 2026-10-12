@@ -7,18 +7,40 @@ import shutil
 import zlib
 from datetime import datetime
 from typing import Optional, Dict, List, Tuple, Any
-from pathlib import Path
 from PyQt6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout, QTabWidget, QFileDialog, QLabel, QPushButton, 
     QLineEdit, QComboBox, QListWidget, QListWidgetItem, QTableWidget, QTableWidgetItem, QProgressBar, QDialog, 
-    QFormLayout, QSpinBox, QCheckBox, QStatusBar, QMessageBox, QFrame, QSizePolicy, QScrollArea, 
-    QSplitter, QGridLayout, QGraphicsDropShadowEffect
+    QFormLayout, QSpinBox, QCheckBox, QStatusBar, QMessageBox, QFrame, QSizePolicy, 
+    QGridLayout, QGraphicsDropShadowEffect, QColorDialog
 )
-from PyQt6.QtGui import QPixmap, QFont, QColor, QIcon, QPalette
-from PyQt6.QtCore import Qt, QThread, pyqtSignal, QSize, QTimer, QRect
+from PyQt6.QtGui import QPixmap, QFont, QColor, QIcon, QPainter, QPen, QIntValidator
+from PyQt6.QtCore import Qt, pyqtSignal, QSize, QRectF, QPointF
 from trucks import TrucksData
 from style import StyleManager
 from constants import *
+import constants as _constants
+from lang import get_manager as _get_language_manager
+
+_lang = _get_language_manager()
+_lang.set_fallback(lambda key: getattr(_constants, key, None) if hasattr(_constants, key) else None)
+
+
+def tr(key, **kwargs):
+    s = _lang.tr(key)
+    if isinstance(s, str) and kwargs:
+        try:
+            s = s.format(**kwargs)
+        except (KeyError, TypeError, ValueError):
+            pass
+    return s
+
+
+def refresh_ui_strings():
+    for _name in dir(_constants):
+        if _name.isupper() and isinstance(getattr(_constants, _name, None), str):
+            if _name == 'LABEL_ABOUT_CONTENT':
+                continue
+            globals()[_name] = tr(_name)
 def resource_path(relative_path):
     base_path = getattr(sys, '_MEIPASS', os.path.dirname(os.path.abspath(__file__)))
     return os.path.join(base_path, relative_path)
@@ -35,7 +57,10 @@ class Config:
         'window_geometry': f"{StyleManager.DEFAULT_WINDOW_SIZE[0]}x{StyleManager.DEFAULT_WINDOW_SIZE[1]}",
         'auto_backup': True,
         'backup_count': BACKUP_MAX_COUNT,
-        'theme': 'dark'
+        'theme': 'dark',
+        'language': 'en',
+        'accent_color': DEFAULT_ACCENT_COLOR,
+        'font_size': StyleManager.BASE_FONT_SIZE
     }
     def __init__(self):
         self.config_dir = os.path.join(os.path.expanduser("~"), self.CONFIG_DIR_NAME)
@@ -51,14 +76,14 @@ class Config:
                     loaded = json.load(f)
                     if isinstance(loaded, dict):
                         config.update(loaded)
-            except Exception as e:
+            except Exception:
                 pass
         return config
     def save_config(self):
         try:
             with open(self.config_file, 'w', encoding='utf-8') as f:
                 json.dump(self.config, f, indent=2, ensure_ascii=False)
-        except Exception as e:
+        except Exception:
             pass
     def get(self, key: str, default=None) -> Any:
         return self.config.get(key, self.default_config.get(key, default))
@@ -165,7 +190,7 @@ class SaveManager:
                         if save_slots:
                             users[user_folder] = save_slots
             return users
-        except Exception as e:
+        except Exception:
             return {}
     def get_save_path(self, user_id: str, slot_name: str) -> str:
         try:
@@ -177,7 +202,7 @@ class SaveManager:
             if os.path.exists(save_path):
                 return save_path
             return ""
-        except Exception as e:
+        except Exception:
             return ""
     def create_backup(self, save_path: str, backup_dir: Optional[str] = None) -> str:
         if backup_dir is None:
@@ -248,13 +273,17 @@ class MainWindow(QMainWindow):
         self.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground, True)
         self._drag_pos = None
         self.config = Config()
+        StyleManager.set_accent(self.config.get('accent_color', DEFAULT_ACCENT_COLOR))
+        StyleManager.set_base_font_size(self.config.get('font_size', StyleManager.BASE_FONT_SIZE))
+        _lang.load(self.config.get('language', 'en'))
+        refresh_ui_strings()
         self.current_save_path = None
         self.original_file_content = None
         self.json_data = None
         self.current_truck_image = None
         self.save_manager = SaveManager()
         self.trucks_data = TrucksData()
-        self.setWindowTitle(WINDOW_TITLE)
+        self.setWindowTitle(f"{WINDOW_TITLE} v{APP_VERSION}")
         self.resize(*StyleManager.DEFAULT_WINDOW_SIZE)
         if os.path.exists(ICON_PATH):
             self.setWindowIcon(QIcon(ICON_PATH))
@@ -263,7 +292,7 @@ class MainWindow(QMainWindow):
             StyleManager.apply_dark_theme(app)
         self._init_ui()
         if not os.path.exists(BACKGROUND_IMAGE):
-            self.status.showMessage(f"Background image not found at: {BACKGROUND_IMAGE}")
+            self.status.showMessage(tr('STATUS_BG_MISSING', path=BACKGROUND_IMAGE))
     def _init_ui(self):
         central = QWidget()
         central.setObjectName("central_bg")
@@ -285,12 +314,12 @@ class MainWindow(QMainWindow):
         window_controls_bar.setContentsMargins(0, 0, 0, 0)
         window_controls_bar.setSpacing(0)
         window_controls_bar.addStretch(1)
-        btn_min = QPushButton("–")
+        btn_min = QPushButton("вЂ“")
         btn_min.setMinimumSize(28, 28)
         btn_min.setMaximumSize(28, 28)
         btn_min.setStyleSheet(StyleManager.get_style('window_min_button'))
         btn_min.clicked.connect(self.showMinimized)
-        btn_close = QPushButton("×")
+        btn_close = QPushButton("Г—")
         btn_close.setMinimumSize(28, 28)
         btn_close.setMaximumSize(28, 28)
         btn_close.setStyleSheet(StyleManager.get_style('window_close_button'))
@@ -301,7 +330,6 @@ class MainWindow(QMainWindow):
         header_content_layout = QHBoxLayout()
         header_content_layout.setContentsMargins(0, 0, 0, 0)
         header_content_layout.setSpacing(0)
-        script_dir = os.path.dirname(os.path.abspath(__file__))
         logo_path = StyleManager.get_logo_path()
         if os.path.exists(logo_path):
             logo_label = QLabel()
@@ -511,6 +539,44 @@ class MainWindow(QMainWindow):
         backups_label.setStyleSheet(StyleManager.get_style('form_label'))
         settings_layout.addRow(self.auto_backup_cb)
         settings_layout.addRow(backups_label, self.backup_count_spin)
+        lang_label = QLabel(SETTINGS_LANGUAGE)
+        lang_label.setStyleSheet(StyleManager.get_style('form_label'))
+        self.language_combo = QComboBox()
+        self.language_combo.setStyleSheet(StyleManager.get_style('combo_box'))
+        for info in _lang.get_available():
+            self.language_combo.addItem(info['native_name'], info['id'])
+        current_lang = self.config.get('language', 'en')
+        lang_idx = self.language_combo.findData(current_lang)
+        if lang_idx < 0:
+            lang_idx = 0
+        self.language_combo.setCurrentIndex(lang_idx)
+        self.language_combo.currentIndexChanged.connect(self._on_language_changed)
+        settings_layout.addRow(lang_label, self.language_combo)
+        accent_label = QLabel(SETTINGS_ACCENT_COLOR)
+        accent_label.setStyleSheet(StyleManager.get_style('form_label'))
+        self.accent_preview = QLabel()
+        self.accent_preview.setFixedSize(48, 26)
+        self.accent_preview.setStyleSheet(
+            "background-color: %s; border: 1px solid #666; border-radius: 4px;" % StyleManager.DARK_THEME['accent'])
+        self.accent_btn = QPushButton(BUTTON_CHOOSE_COLOR)
+        self.accent_btn.setStyleSheet(StyleManager.get_style('button'))
+        self.accent_btn.clicked.connect(self._choose_accent_color)
+        accent_row = QHBoxLayout()
+        accent_row.setSpacing(8)
+        accent_row.addWidget(self.accent_preview)
+        accent_row.addWidget(self.accent_btn)
+        accent_row.addStretch(1)
+        accent_container = QWidget()
+        accent_container.setLayout(accent_row)
+        settings_layout.addRow(accent_label, accent_container)
+        font_label = QLabel(SETTINGS_FONT_SIZE)
+        font_label.setStyleSheet(StyleManager.get_style('form_label'))
+        self.font_size_spin = QSpinBox()
+        self.font_size_spin.setRange(8, 18)
+        self.font_size_spin.setValue(self.config.get('font_size', StyleManager.BASE_FONT_SIZE))
+        self.font_size_spin.setStyleSheet(StyleManager.get_style('spinbox'))
+        self.font_size_spin.valueChanged.connect(self._on_font_size_changed)
+        settings_layout.addRow(font_label, self.font_size_spin)
         about_panel = QFrame()
         about_panel.setObjectName("aboutPanel")
         about_panel.setStyleSheet(StyleManager.get_style('panel'))
@@ -520,10 +586,16 @@ class MainWindow(QMainWindow):
         about_content = QLabel()
         about_content.setTextFormat(Qt.TextFormat.RichText)
         about_content.setOpenExternalLinks(True)
-        about_content.setText(LABEL_ABOUT_CONTENT)
+        about_content.setText(tr(
+            'LABEL_ABOUT_CONTENT',
+            version=APP_VERSION,
+            accent=StyleManager.DARK_THEME['accent'],
+            translator='Dunottrue'
+        ))
         about_content.setStyleSheet(StyleManager.get_style('about_content_label'))
         about_content.setWordWrap(True)
         about_content.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
+        self.about_content = about_content
         about_layout.addWidget(about_title)
         about_layout.addWidget(about_content)
         about_layout.addStretch(1)
@@ -589,7 +661,7 @@ class MainWindow(QMainWindow):
         self.levels_panel.levels_table.setRowCount(len(self._levels_known))
         self.levels_widgets.clear()
         for row, (level_id, level_name) in enumerate(self._levels_known):
-            name_item = QTableWidgetItem(level_name)
+            name_item = QTableWidgetItem(tr('map_' + level_id))
             name_item.setFlags(Qt.ItemFlag.ItemIsEnabled)
             unlocked_cb = QCheckBox()
             unlocked_cb.setChecked(level_id in unlocked)
@@ -618,7 +690,81 @@ class MainWindow(QMainWindow):
             self.levels_panel.levels_table.setCellWidget(row, 6, steel_beams_spin)
             self.levels_panel.levels_table.setCellWidget(row, 7, concrete_slabs_spin)
             self.levels_panel.levels_table.setCellWidget(row, 8, steel_pipes_spin)
-            self.levels_widgets.append((level_id, unlocked_cb, completed_cb, prog_spin, fuel_spin, logs_spin, steel_beams_spin, concrete_slabs_spin, steel_pipes_spin))
+            fog_file_exists = self._fog_file_exists(level_id)
+            fog_orig_percent = None
+            if self.json_data and "SslValue" in self.json_data:
+                fow_progress = self.json_data["SslValue"].get("fogOfWarProgress", {})
+                fog_orig_percent = fow_progress.get(level_id)
+            if fog_file_exists:
+                detected = self._fog_state_for(level_id)
+                fog_state = detected if detected is not None else FoWSwitch.STATE_NATIVE
+            else:
+                fog_state = FoWSwitch.STATE_NATIVE
+            fog_switch = FoWSwitch(state=fog_state, orig_percent=fog_orig_percent)
+            fog_switch.setEnabled(fog_file_exists)
+            self.levels_panel.levels_table.setCellWidget(row, 9, fog_switch)
+            self.levels_widgets.append((level_id, unlocked_cb, completed_cb, prog_spin, fuel_spin, logs_spin, steel_beams_spin, concrete_slabs_spin, steel_pipes_spin, fog_switch))
+        self._resize_levels_columns()
+    def _resize_levels_columns(self):
+        from PyQt6.QtGui import QFontMetrics
+        table = self.levels_panel.levels_table
+        header = table.horizontalHeader()
+        if header is None:
+            return
+        for col in range(1, self.levels_panel.COLUMN_COUNT):
+            header_item = table.horizontalHeaderItem(col)
+            if header_item is None:
+                continue
+            width = QFontMetrics(header_item.font()).horizontalAdvance(header_item.text().upper()) + 20
+            for row in range(table.rowCount()):
+                w = table.cellWidget(row, col)
+                if w is not None:
+                    hint = w.sizeHint().width()
+                    if hint > width:
+                        width = hint + 12
+            header.resizeSection(col, width)
+        header.resizeSection(0, header.sectionSize(0) + 24)
+    def _fog_file_path(self, level_id):
+        if self.current_save_path is None:
+            return None
+        save_dir = os.path.dirname(self.current_save_path)
+        path = os.path.join(save_dir, level_id + FOG_OF_WAR_SUFFIX)
+        return path if os.path.isfile(path) else None
+    def _fog_file_exists(self, level_id):
+        return self._fog_file_path(level_id) is not None
+    def _fog_grid(self, level_id):
+        fog_path = self._fog_file_path(level_id)
+        if fog_path is None:
+            return None
+        try:
+            _, decompressed = self.save_manager.decode_file(fog_path)
+        except Exception:
+            return None
+        if decompressed is None or len(decompressed) <= FOG_GRID_HEADER_SIZE:
+            return None
+        return decompressed[FOG_GRID_HEADER_SIZE:]
+    def _fog_state_for(self, level_id):
+        grid = self._fog_grid(level_id)
+        if grid is None:
+            return None
+        n = len(grid)
+        if grid.count(0x00) == n:
+            return FoWSwitch.STATE_REVEAL
+        if grid.count(0xFF) == n:
+            return FoWSwitch.STATE_COVER
+        return FoWSwitch.STATE_NATIVE
+    def _fog_is_revealed(self, level_id):
+        return self._fog_state_for(level_id) == FoWSwitch.STATE_REVEAL
+    def _fog_is_covered(self, level_id):
+        return self._fog_state_for(level_id) == FoWSwitch.STATE_COVER
+    def _apply_fog_state(self, fog_path, grid_value):
+        file_content, decompressed = self.save_manager.decode_file(fog_path)
+        if decompressed is None or len(decompressed) <= FOG_GRID_HEADER_SIZE:
+            raise ValueError(f"Unsupported fog file: {fog_path}")
+        grid_start = FOG_GRID_HEADER_SIZE
+        grid_len = len(decompressed) - grid_start
+        new_decompressed = decompressed[:grid_start] + bytes([grid_value]) * grid_len
+        self.save_manager.encode_file(file_content[:SAVE_HEADER_SIZE], new_decompressed, fog_path)
     def _save_changes(self):
         if not self.json_data:
             return
@@ -651,58 +797,163 @@ class MainWindow(QMainWindow):
             ssl_value["money"] = stats_data['money']
             ssl_value["xp"] = stats_data['xp']
             ssl_value["companyName"] = stats_data['company_name']
+            pending_fog = []
+            fog_errors = []
+            fog_progress = self.json_data["SslValue"].get("fogOfWarProgress", {})
             if hasattr(self, 'levels_widgets'):
                 unlocked = []
                 completed = []
                 level_progress = {}
                 recovery_coins = {}
                 fobs_resources = {}
-                for (level_id, unlocked_cb, completed_cb, prog_spin, fuel_spin, logs_spin, steel_beams_spin, concrete_slabs_spin, steel_pipes_spin) in self.levels_widgets:
+                for (level_id, unlocked_cb, completed_cb, prog_spin, fuel_spin, logs_spin, steel_beams_spin, concrete_slabs_spin, steel_pipes_spin, fog_switch) in self.levels_widgets:
                     if unlocked_cb.isChecked():
                         unlocked.append(level_id)
                     if completed_cb.isChecked():
                         completed.append(level_id)
                     level_progress[level_id] = prog_spin.value()
                     recovery_coins[level_id] = fuel_spin.value()
-                    res_list = [0]*8
-                    if level_id in self.json_data["SslValue"].get("fobsResources", {}) and "resources" in self.json_data["SslValue"]["fobsResources"][level_id]:
-                        res_list = self.json_data["SslValue"]["fobsResources"][level_id]["resources"]
-                        if len(res_list) < 8:
-                            res_list += [0]*(8-len(res_list))
+                    existing = self.json_data["SslValue"].get("fobsResources", {}).get(level_id, {})
+                    res_list = list(existing.get("resources", []))
+                    slot_count = max(len(res_list), RESOURCE_SLOT_COUNT)
+                    res_list += [0] * (slot_count - len(res_list))
                     res_list[RESOURCE_INDEX['LOGS']] = logs_spin.value()
                     res_list[RESOURCE_INDEX['STEEL_BEAMS']] = steel_beams_spin.value()
                     res_list[RESOURCE_INDEX['CONCRETE_SLABS']] = concrete_slabs_spin.value()
                     res_list[RESOURCE_INDEX['STEEL_PIPES']] = steel_pipes_spin.value()
                     fobs_resources[level_id] = {"resources": res_list}
+                    state = fog_switch.state()
+                    if state == FoWSwitch.STATE_REVEAL and not self._fog_is_revealed(level_id):
+                        pending_fog.append((level_id, 0x00))
+                    elif state == FoWSwitch.STATE_COVER and not self._fog_is_covered(level_id):
+                        pending_fog.append((level_id, 0xFF))
                 self.json_data["SslValue"]["unlockedLevels"] = unlocked
                 self.json_data["SslValue"]["completedLevels"] = completed
                 self.json_data["SslValue"]["levelsProgress"] = level_progress
                 self.json_data["SslValue"]["recoveryCoins"] = recovery_coins
                 self.json_data["SslValue"]["fobsResources"] = fobs_resources
+            self._backup_before_save(pending_fog)
+            fog_write_count = 0
+            for level_id, grid_value in pending_fog:
+                fog_path = self._fog_file_path(level_id)
+                if not fog_path:
+                    continue
+                try:
+                    self._apply_fog_state(fog_path, grid_value)
+                except Exception as e:
+                    fog_errors.append((level_id, e))
+                    continue
+                fog_progress[level_id] = float(100 if grid_value == 0x00 else 0)
+                fog_write_count += 1
+            if fog_write_count:
+                self.json_data["SslValue"]["fogOfWarProgress"] = fog_progress
             progress.update_progress(90, DIALOG_SAVE_PROGRESS)
             decompressed_data_bytes = json.dumps(self.json_data, separators=(",", ":")).encode('utf-8')
-            self.save_manager.encode_file(self.original_file_content[:53], decompressed_data_bytes, self.current_save_path)
+            self.save_manager.encode_file(self.original_file_content[:SAVE_HEADER_SIZE], decompressed_data_bytes, self.current_save_path)
             progress.update_progress(100, DIALOG_SAVE_COMPLETE)
-            self.status.showMessage(STATUS_SAVE_SUCCESS)
+            if fog_errors:
+                QMessageBox.warning(
+                    self, DIALOG_ERROR_TITLE,
+                    WARNING_FOW_PARTIAL.format(maps=", ".join(m for m, _ in fog_errors))
+                )
+                for level_id, err in fog_errors:
+                    print(ERROR_FOW_WRITE.format(map=level_id, error=err))
+            if fog_write_count:
+                self.status.showMessage(STATUS_FOW_UPDATED.format(count=fog_write_count))
+            else:
+                self.status.showMessage(STATUS_SAVE_SUCCESS)
         except Exception as e:
             QMessageBox.critical(self, DIALOG_ERROR_TITLE, ERROR_SAVE_CHANGES.format(error=e))
             self.status.showMessage(STATUS_SAVE_FAIL.format(error=e))
         progress.close()
+    def _backup_before_save(self, pending_fog):
+        if not self.config.get("auto_backup", True):
+            return
+        try:
+            backup_path = self.save_manager.create_backup(self.current_save_path)
+        except Exception as e:
+            self.status.showMessage(WARNING_BACKUP_FAILED.format(error=e))
+            print(WARNING_BACKUP_FAILED.format(error=e))
+            return
+        try:
+            self.save_manager.cleanup_old_backups(
+                os.path.dirname(self.current_save_path),
+                self.config.get("backup_count", BACKUP_MAX_COUNT)
+            )
+        except Exception as e:
+            print(WARNING_BACKUP_FAILED.format(error=e))
+        for level_id, _ in pending_fog:
+            fog_path = self._fog_file_path(level_id)
+            if not fog_path:
+                continue
+            try:
+                self.save_manager.create_backup(fog_path)
+                self.save_manager.cleanup_old_backups(
+                    os.path.dirname(fog_path),
+                    self.config.get("backup_count", BACKUP_MAX_COUNT)
+                )
+            except Exception as e:
+                print(WARNING_BACKUP_FAILED.format(error=e))
+        self.status.showMessage(STATUS_BACKUP_CREATED.format(name=os.path.basename(backup_path)))
     def _save_settings(self):
         self.config.set("auto_backup", self.auto_backup_cb.isChecked())
         self.config.set("backup_count", self.backup_count_spin.value())
+    def rebuild_ui(self):
+        refresh_ui_strings()
+        had_data = self.json_data is not None
+        saved_path = self.current_save_path
+        self._init_ui()
+        if saved_path:
+            self.file_entry.setText(saved_path)
+        if had_data:
+            try:
+                self._populate_save_data()
+            except Exception:
+                pass
+            self.save_button.setEnabled(True)
+        self.status.showMessage(STATUS_READY)
+    def _on_language_changed(self, index):
+        lang_id = self.language_combo.itemData(index)
+        if not lang_id or lang_id == self.config.get('language'):
+            return
+        self.config.set('language', lang_id)
+        _lang.load(lang_id)
+        self.rebuild_ui()
+    def _choose_accent_color(self):
+        color = QColorDialog.getColor(
+            QColor(StyleManager.DARK_THEME['accent']),
+            self, tr('DIALOG_SELECT_COLOR')
+        )
+        if color.isValid():
+            hex_color = color.name().upper()
+            self.config.set('accent_color', hex_color)
+            StyleManager.set_accent(hex_color)
+            self.rebuild_ui()
+    def _on_font_size_changed(self, value):
+        if value == self.config.get('font_size'):
+            return
+        self.config.set('font_size', value)
+        StyleManager.set_base_font_size(value)
+        app = QApplication.instance()
+        if app is not None:
+            app.setFont(StyleManager.FONTS['default'])
+        self.rebuild_ui()
     def _levels_unlock_all(self):
-        for _, unlocked_cb, _, _, _, _, _, _, _ in self.levels_widgets:
+        for row in self.levels_widgets:
+            unlocked_cb = row[1]
             unlocked_cb.setChecked(True)
     def _levels_lock_all(self):
-        for _, unlocked_cb, _, _, _, _, _, _, _ in self.levels_widgets:
+        for row in self.levels_widgets:
+            unlocked_cb = row[1]
             unlocked_cb.setChecked(False)
     def _levels_complete_all(self):
-        for _, _, completed_cb, _, _, _, _, _, _ in self.levels_widgets:
+        for row in self.levels_widgets:
+            completed_cb = row[2]
             completed_cb.setChecked(True)
     def _levels_set_all_progress(self):
         value = self.levels_panel.progress_spin.value()
-        for _, _, _, prog_spin, _, _, _, _, _ in self.levels_widgets:
+        for row in self.levels_widgets:
+            prog_spin = row[3]
             prog_spin.setValue(value)
     def mousePressEvent(self, a0):
         if a0 is not None and a0.button() == Qt.MouseButton.LeftButton:
@@ -793,7 +1044,8 @@ class TruckDetailsPanel(BasePanel):
         details_frame_layout.setSpacing(2)
         self.truck_details_label = QLabel()
 
-        self.truck_details_label.setStyleSheet("color: #fff; background: transparent; border: none; font-size: 13px; font-family: 'Segoe UI', Arial, sans-serif;")
+        self.truck_details_label.setStyleSheet(
+            f"color: #fff; background: transparent; border: none; font-size: 13px; font-family: '{StyleManager.FONT_FAMILY}', Arial, sans-serif;")
         self.truck_details_label.setFixedWidth(label_width)
         self.truck_details_label.setAlignment(Qt.AlignmentFlag.AlignLeft)
         self.truck_details_label.setWordWrap(True)
@@ -804,9 +1056,24 @@ class TruckDetailsPanel(BasePanel):
 
     def update_truck_details(self, truck_data: dict, image_path: str = ""):
         self.truck_name_label.setText(truck_data.get('display_name', 'Unknown'))
-        details = f"Type: {truck_data.get('type', 'Unknown')}\n"
-        details += f"Rarity: {truck_data.get('rarity', 'Unknown')}\n"
-        details += f"ID: {truck_data.get('id', 'Unknown')}"
+        type_map = {
+            'Scout': TYPE_SCOUT,
+            'Construction': TYPE_CONSTRUCTION,
+            'Cargo': TYPE_CARGO,
+            'Tractor': TYPE_TRACTOR,
+            'Unknown': TYPE_UNKNOWN,
+        }
+        rarity_map = {
+            'Rusty': RARITY_RUSTY,
+            'Base': RARITY_BASE,
+            'Heavy': RARITY_HEAVY,
+            'Common': RARITY_COMMON,
+        }
+        raw_type = truck_data.get('type', 'Unknown')
+        raw_rarity = truck_data.get('rarity', 'Unknown')
+        details = f"{TRUCK_DETAIL_TYPE}: {type_map.get(raw_type, raw_type)}\n"
+        details += f"{TRUCK_DETAIL_RARITY}: {rarity_map.get(raw_rarity, raw_rarity)}\n"
+        details += f"{TRUCK_DETAIL_ID}: {truck_data.get('id', 'Unknown')}"
         self.truck_details_label.setText(details)
         if image_path and os.path.exists(image_path):
             pixmap = QPixmap(image_path).scaled(
@@ -817,7 +1084,7 @@ class TruckDetailsPanel(BasePanel):
             self.truck_image_label.setPixmap(pixmap)
             self.truck_image_label.setText("")
         else:
-            self.truck_image_label.setText("No image\navailable")
+            self.truck_image_label.setText(TEXT_NO_IMAGE)
             self.truck_image_label.setPixmap(QPixmap())
             self.truck_image_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
 class TruckListPanel(BasePanel):
@@ -893,6 +1160,9 @@ class StatsPanel(BasePanel):
         self.money_entry = StyleManager.create_input_field(PLACEHOLDER_MONEY)
         self.xp_entry = StyleManager.create_input_field(PLACEHOLDER_XP) 
         self.company_name_entry = StyleManager.create_input_field(PLACEHOLDER_COMPANY)
+        int_validator = QIntValidator(0, 999999999, self)
+        self.money_entry.setValidator(int_validator)
+        self.xp_entry.setValidator(int_validator)
         money_label = QLabel(LABEL_MONEY)
         money_label.setStyleSheet(StyleManager.get_style('form_label'))
         xp_label = QLabel(LABEL_XP)
@@ -912,21 +1182,195 @@ class StatsPanel(BasePanel):
         self.add_stretch()
     def get_stats_data(self) -> dict:
         return {
-            'money': int(self.money_entry.text() or 0),
-            'xp': int(self.xp_entry.text() or 0),
+            'money': self._to_int(self.money_entry),
+            'xp': self._to_int(self.xp_entry),
             'company_name': self.company_name_entry.text() or ""
         }
+    @staticmethod
+    def _to_int(field) -> int:
+        text = (field.text() or '').strip()
+        if not text:
+            return 0
+        try:
+            return int(text)
+        except ValueError:
+            digits = ''.join(ch for ch in text if ch.isdigit())
+            return int(digits) if digits else 0
     def set_stats_data(self, data: dict):
         self.money_entry.setText(str(data.get('money', 0)))
         self.xp_entry.setText(str(data.get('xp', 0)))
         self.company_name_entry.setText(data.get('companyName', ''))
+class FoWSwitch(QWidget):
+    """Tri-state Fog of War switch: Native / Cover / Reveal.
+
+    States map to grid fills:
+      - NATIVE (middle): keep the fog file as-is (original explored % kept)
+      - COVER  (left, 0%): fill the whole grid with fog
+      - REVEAL (right, 100%): open the whole map (fill grid with zeros)
+    """
+
+    STATE_NATIVE = 0
+    STATE_COVER = 1
+    STATE_REVEAL = 2
+
+    stateChanged = pyqtSignal(int)
+
+    def __init__(self, state=STATE_NATIVE, orig_percent=None, parent=None):
+        super().__init__(parent)
+        self._state = state if state in (self.STATE_NATIVE, self.STATE_COVER, self.STATE_REVEAL) else self.STATE_NATIVE
+        self._orig_percent = orig_percent
+        self._pressed_pos = None
+        self.setToolTip(LABEL_FOW_TOOLTIP)
+        self.setCursor(Qt.CursorShape.PointingHandCursor)
+        self.setFocusPolicy(Qt.FocusPolicy.StrongFocus)
+        self.setMinimumSize(124, 46)
+        self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
+
+    def state(self):
+        return self._state
+
+    def setState(self, state):
+        state = state if state in (self.STATE_NATIVE, self.STATE_COVER, self.STATE_REVEAL) else self.STATE_NATIVE
+        if state != self._state:
+            self._state = state
+            self.stateChanged.emit(state)
+            self.update()
+
+    def _pos_frac(self, state):
+        if state == self.STATE_COVER:
+            return 0.18
+        if state == self.STATE_REVEAL:
+            return 0.82
+        return 0.5
+
+    def _state_at_x(self, x):
+        w = max(self.width(), 1)
+        frac = x / w
+        if frac < 0.33:
+            return self.STATE_COVER
+        if frac > 0.66:
+            return self.STATE_REVEAL
+        return self.STATE_NATIVE
+
+    def sizeHint(self):
+        return QSize(124, 46)
+
+    def mousePressEvent(self, event):
+        if event.button() == Qt.MouseButton.LeftButton:
+            self._pressed_pos = event.position().x()
+            self._apply_pos(event.position().x())
+            event.accept()
+            return
+        super().mousePressEvent(event)
+
+    def mouseMoveEvent(self, event):
+        if self._pressed_pos is not None and event.buttons() & Qt.MouseButton.LeftButton:
+            self._apply_pos(event.position().x())
+            event.accept()
+            return
+        super().mouseMoveEvent(event)
+
+    def mouseReleaseEvent(self, event):
+        if event.button() == Qt.MouseButton.LeftButton:
+            self._apply_pos(event.position().x())
+            self._pressed_pos = None
+            event.accept()
+            return
+        super().mouseReleaseEvent(event)
+
+    def keyPressEvent(self, event):
+        key = event.key()
+        if key in (Qt.Key.Key_Left, Qt.Key.Key_Down):
+            if self._state == self.STATE_REVEAL:
+                self.setState(self.STATE_NATIVE)
+            elif self._state == self.STATE_NATIVE:
+                self.setState(self.STATE_COVER)
+            event.accept()
+            return
+        if key in (Qt.Key.Key_Right, Qt.Key.Key_Up):
+            if self._state == self.STATE_COVER:
+                self.setState(self.STATE_NATIVE)
+            elif self._state == self.STATE_NATIVE:
+                self.setState(self.STATE_REVEAL)
+            event.accept()
+            return
+        super().keyPressEvent(event)
+
+    def _apply_pos(self, x):
+        self.setState(self._state_at_x(x))
+
+    def _state_color(self, enabled):
+        theme = StyleManager.DARK_THEME
+        if not enabled:
+            return QColor(theme['disabled'])
+        if self._state == self.STATE_COVER:
+            return QColor(theme['error'])
+        if self._state == self.STATE_REVEAL:
+            return QColor(theme['accent'])
+        return QColor(theme['text_secondary'])
+
+    def _position_label(self, state):
+        if state == self.STATE_COVER:
+            return "0%"
+        if state == self.STATE_REVEAL:
+            return "100%"
+        if self._orig_percent is not None:
+            return f"{round(self._orig_percent)}%"
+        return "?" 
+
+    def paintEvent(self, event):
+        painter = QPainter(self)
+        painter.setRenderHint(QPainter.RenderHint.Antialiasing)
+        theme = StyleManager.DARK_THEME
+        w = self.width()
+        enabled = self.isEnabled()
+        track_h = 6
+        track_top = 4
+        track_y = track_top
+        x0 = 10.0
+        x1 = w - 10.0
+        track_rect = QRectF(x0, track_y, x1 - x0, track_h)
+        painter.setPen(Qt.PenStyle.NoPen)
+        painter.setBrush(QColor(theme['border'] if enabled else theme['disabled']))
+        painter.drawRoundedRect(track_rect, track_h / 2, track_h / 2)
+        for state in (self.STATE_COVER, self.STATE_NATIVE, self.STATE_REVEAL):
+            cx = x0 + (x1 - x0) * self._pos_frac(state)
+            cy = track_y + track_h / 2
+            painter.setPen(Qt.PenStyle.NoPen)
+            painter.setBrush(QColor(theme['secondary_bg'] if enabled else theme['disabled']))
+            painter.drawEllipse(QPointF(cx, cy), 4.5, 4.5)
+        knob_x = x0 + (x1 - x0) * self._pos_frac(self._state)
+        knob_y = track_y + track_h / 2
+        painter.setPen(QPen(QColor(theme['panel_bg']), 2))
+        painter.setBrush(self._state_color(enabled))
+        painter.drawEllipse(QPointF(knob_x, knob_y), 9.0, 9.0)
+        if enabled and self.hasFocus():
+            painter.setBrush(Qt.BrushStyle.NoBrush)
+            painter.setPen(QPen(QColor(theme['accent']), 1))
+            painter.drawRoundedRect(QRectF(1.5, 1.5, w - 3.0, self.height() - 3.0), 4, 4)
+        font = QFont(StyleManager.FONT_FAMILY, StyleManager.scaled_pt(8), QFont.Weight.Normal)
+        painter.setFont(font)
+        for state in (self.STATE_COVER, self.STATE_NATIVE, self.STATE_REVEAL):
+            cx = x0 + (x1 - x0) * self._pos_frac(state)
+            label = self._position_label(state)
+            fm = painter.fontMetrics()
+            text_w = fm.horizontalAdvance(label)
+            text_rect = QRectF(cx - text_w / 2, track_y + track_h + 5, text_w, fm.height())
+            if state == self._state and enabled:
+                painter.setPen(self._state_color(True))
+            else:
+                painter.setPen(QColor(theme['text_secondary'] if enabled else theme['disabled']))
+            painter.drawText(text_rect, Qt.AlignmentFlag.AlignCenter, label)
+
 class LevelsPanel(BasePanel):
-    TABLE_COLUMNS = [
-        LABEL_LEVEL_NAME, LABEL_UNLOCKED, LABEL_COMPLETED, LABEL_PROGRESS_PERCENT,
-        LABEL_FUEL, LABEL_LOGS, LABEL_STEEL_BEAMS, LABEL_CONCRETE_SLABS, LABEL_STEEL_PIPES
-    ]
-    COLUMN_COUNT = len(TABLE_COLUMNS)
-    COLUMN_WIDTHS = StyleManager.LEVELS_TABLE_COLUMN_WIDTHS
+    COLUMN_COUNT = 10
+
+    def TABLE_COLUMNS(self):
+        return [
+            LABEL_LEVEL_NAME, LABEL_UNLOCKED, LABEL_COMPLETED, LABEL_PROGRESS_PERCENT,
+            LABEL_FUEL, LABEL_LOGS, LABEL_STEEL_BEAMS, LABEL_CONCRETE_SLABS, LABEL_STEEL_PIPES,
+            LABEL_FOW
+        ]
     def __init__(self, parent=None):
         super().__init__(LABEL_LEVEL_OPERATIONS, parent)
         controls_grid = QGridLayout()
@@ -949,8 +1393,8 @@ class LevelsPanel(BasePanel):
         self._setup_levels_table()
         self.add_widget(self.levels_table)
     def _setup_levels_table(self):
-        from PyQt6.QtWidgets import QHeaderView, QTableWidget, QCheckBox
-        from PyQt6.QtGui import QColor, QFont
+        from PyQt6.QtWidgets import QHeaderView, QTableWidget
+        from PyQt6.QtGui import QColor, QFont, QFontMetrics
         from PyQt6.QtCore import Qt
         if self.levels_table is None:
             self.levels_table = QTableWidget(self)
@@ -960,9 +1404,7 @@ class LevelsPanel(BasePanel):
         header = self.levels_table.horizontalHeader()
         if header is not None:
             header.setVisible(True)
-            header.setSectionResizeMode(QHeaderView.ResizeMode.Fixed)
-            header.setDefaultSectionSize(StyleManager.LEVELS_TABLE_COLUMN_WIDTHS[0])
-            header.setMinimumSectionSize(100)
+            header.setMinimumSectionSize(30)
             header.setHighlightSections(True)
             header.setDefaultAlignment(Qt.AlignmentFlag.AlignCenter)
             header.setFixedHeight(StyleManager.LEVELS_TABLE_HEADER_HEIGHT)
@@ -970,18 +1412,14 @@ class LevelsPanel(BasePanel):
         if vertical_header:
             vertical_header.setVisible(False)
             vertical_header.setDefaultSectionSize(StyleManager.LEVELS_TABLE_ROW_HEIGHT)
-        header_font = QFont()
-        header_font.setPointSize(11)
-        header_font.setBold(True)
-        header_font.setFamily("Segoe UI")
-        for col, header_text in enumerate(self.TABLE_COLUMNS):
+        for col, header_text in enumerate(self.TABLE_COLUMNS()):
+            font = QFont(StyleManager.FONT_FAMILY, StyleManager.scaled_pt(11), QFont.Weight.Bold)
             item = QTableWidgetItem(header_text)
             item.setTextAlignment(Qt.AlignmentFlag.AlignCenter)
-            item.setFont(QFont("Segoe UI", 11, QFont.Weight.Bold))
+            item.setFont(font)
             item.setForeground(QColor(StyleManager.DARK_THEME['accent']))
             item.setBackground(QColor(StyleManager.DARK_THEME['panel_bg']))
             self.levels_table.setHorizontalHeaderItem(col, item)
-            self.levels_table.setColumnWidth(col, self.COLUMN_WIDTHS[col])
         self.levels_table.setAlternatingRowColors(True)
         self.levels_table.setSelectionBehavior(QTableWidget.SelectionBehavior.SelectRows)
         self.levels_table.setShowGrid(False)
@@ -989,37 +1427,28 @@ class LevelsPanel(BasePanel):
         self.levels_table.setVerticalScrollMode(QTableWidget.ScrollMode.ScrollPerPixel)
         self.levels_table.setHorizontalScrollMode(QTableWidget.ScrollMode.ScrollPerPixel)
         StyleManager.apply_table_style(self.levels_table)
+        header = self.levels_table.horizontalHeader()
+        header.setStretchLastSection(False)
+        header.setSectionResizeMode(QHeaderView.ResizeMode.Fixed)
+        header.setSectionResizeMode(0, QHeaderView.ResizeMode.Stretch)
+        for col in range(1, self.COLUMN_COUNT):
+            header_text = self.TABLE_COLUMNS()[col]
+            item = self.levels_table.horizontalHeaderItem(col)
+            width = QFontMetrics(item.font()).horizontalAdvance(header_text) + 20
+            header.resizeSection(col, width)
         self.levels_table.setCornerButtonEnabled(False)
         self.levels_table.setWordWrap(False)
         self.levels_table.update()
         self.levels_table.show()
-class SettingsPanel(BasePanel):
-    def __init__(self, config, parent=None):
-        super().__init__(LABEL_SETTINGS_TITLE, parent)
-        form_layout = QFormLayout()
-        form_layout.setSpacing(StyleManager.FORM_LAYOUT_SPACING)
-        self.auto_backup_cb = QCheckBox()
-        self.auto_backup_cb.setChecked(config.get('auto_backup', True))
-        self.backup_count_spinbox = QSpinBox()
-        self.backup_count_spinbox.setMinimum(1)
-        self.backup_count_spinbox.setMaximum(20)
-        self.backup_count_spinbox.setValue(config.get('backup_count', BACKUP_MAX_COUNT))
-        self.theme_combo = QComboBox()
-        self.theme_combo.addItem("Dark")
-        self.theme_combo.setCurrentText(config.get('theme', 'dark').capitalize())
-        auto_backup_label = QLabel(LABEL_AUTO_BACKUP)
-        auto_backup_label.setStyleSheet(StyleManager.get_style('form_label'))
-        max_backups_label = QLabel(LABEL_MAX_BACKUPS)
-        max_backups_label.setStyleSheet(StyleManager.get_style('form_label'))
-        theme_label = QLabel("Theme:")
-        theme_label.setStyleSheet(StyleManager.get_style('form_label'))
-        form_layout.addRow(auto_backup_label, self.auto_backup_cb)
-        form_layout.addRow(max_backups_label, self.backup_count_spinbox)
-        form_layout.addRow(theme_label, self.theme_combo)
-        self.add_layout(form_layout)
 def main():
     app = QApplication(sys.argv)
+    config = Config()
+    StyleManager.set_accent(config.get('accent_color', DEFAULT_ACCENT_COLOR))
+    StyleManager.set_base_font_size(config.get('font_size', StyleManager.BASE_FONT_SIZE))
+    _lang.load(config.get('language', 'en'))
+    refresh_ui_strings()
     StyleManager.apply_dark_theme(app)
+    app.setFont(StyleManager.FONTS['default'])
     window = MainWindow()
     window.show()
     sys.exit(app.exec())

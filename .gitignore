@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+Release/
+*.spec
+*.rar
+.DS_Store

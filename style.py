@@ -1,12 +1,30 @@
-from PyQt6.QtGui import QColor, QPalette, QFont, QIcon
-from PyQt6.QtWidgets import QApplication, QStyleFactory, QGraphicsDropShadowEffect, QFrame, QPushButton, QLabel
+from PyQt6.QtGui import QColor, QPalette, QFont, QIcon, QFontDatabase
+from PyQt6.QtWidgets import QStyleFactory, QGraphicsDropShadowEffect, QFrame, QPushButton, QLabel
 from PyQt6.QtWidgets import QSpinBox, QCheckBox, QLineEdit, QTableWidget, QHeaderView, QTableWidgetItem
 from PyQt6.QtCore import Qt, QSize
 import os
+import re
 import sys
 from typing import Optional
 
+
+class NoWheelSpinBox(QSpinBox):
+    """Spin box that ignores wheel events.
+
+    Inside scrollable tables the mouse wheel should scroll the table
+    instead of silently changing the value the cursor happens to hover.
+    """
+
+    def wheelEvent(self, event):
+        event.ignore()
+
+
 class StyleManager:
+    FONT_FAMILY = "Roboto Flex"
+    ACCENT_COLOR = "#FFCC00"
+    BASE_FONT_SIZE = 9
+    FONT_SCALE = 1.0
+
     DARK_THEME = {
         'background': '#1E1E1E',
         'secondary_bg': '#252525',
@@ -14,6 +32,14 @@ class StyleManager:
         'text': '#EEEEEE',
         'text_secondary': '#AAAAAA',
         'accent': '#FFCC00',
+        'accent_hover': '#FFB300',
+        'accent_pressed': '#C99A00',
+        'accent_a120': 'rgba(255, 204, 0, 120)',
+        'accent_a150': 'rgba(255, 204, 0, 150)',
+        'accent_a180': 'rgba(255, 204, 0, 180)',
+        'accent_a220': 'rgba(255, 204, 0, 220)',
+        'accent_a230': 'rgba(255, 204, 0, 230)',
+        'accent_a240': 'rgba(255, 204, 0, 240)',
         'disabled': '#555555',
         'border': '#333333',
         'selection_bg': '#3E3E3E',
@@ -23,14 +49,14 @@ class StyleManager:
         'header_bg': '#323232',
         'panel_bg': '#1A1A1A'
     }
-    
+
     FONTS = {
-        'default': QFont("Segoe UI", 10),
-        'header': QFont("Segoe UI", 12, QFont.Weight.Bold),
-        'title': QFont("Segoe UI", 6, QFont.Weight.Bold),
-        'button': QFont("Segoe UI", 10, QFont.Weight.Bold),
-        'small': QFont("Segoe UI", 9),
-        'monospace': QFont("Courier New", 10),
+        'default': QFont('Roboto Flex', 10),
+        'header': QFont('Roboto Flex', 12, QFont.Weight.Bold),
+        'title': QFont('Roboto Flex', 6, QFont.Weight.Bold),
+        'button': QFont('Roboto Flex', 10, QFont.Weight.Bold),
+        'small': QFont('Roboto Flex', 9),
+        'monospace': QFont('Courier New', 10),
     }
     
     DEFAULT_WINDOW_SIZE = (1400, 900)
@@ -42,14 +68,109 @@ class StyleManager:
     TRUCK_ACTION_PANEL_WIDTH = 150
     LEVELS_TABLE_HEADER_HEIGHT = 75
     LEVELS_TABLE_ROW_HEIGHT = 55
-    LEVELS_TABLE_COLUMN_WIDTHS = [250, 100, 100, 120, 100, 100, 120, 140, 120]
     FOOTER_BUTTON_MIN_WIDTH = 150
     PANEL_HEIGHT = 620
     TRUCK_DETAILS_MAX_WIDTH = 300
     TRUCK_IMAGE_CONTAINER_SIZE = (240, 170)
     TRUCK_IMAGE_LABEL_SIZE = (200, 140)
     FILE_ENTRY_MIN_WIDTH = 320
-    
+
+    @classmethod
+    def load_fonts(cls):
+        """Register bundled fonts (Roboto Flex) and refresh font family."""
+        try:
+            font_path = cls.resource_path(os.path.join("font", "RobotoFlex.ttf"))
+            if os.path.exists(font_path):
+                font_id = QFontDatabase.addApplicationFont(font_path)
+                if font_id >= 0:
+                    families = QFontDatabase.applicationFontFamilies(font_id)
+                    if families:
+                        cls.FONT_FAMILY = families[0]
+            else:
+                cls.load_fonts_dev()
+        except Exception:
+            pass
+        cls.rebuild_fonts()
+
+    @classmethod
+    def load_fonts_dev(cls):
+        try:
+            font_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "font", "RobotoFlex.ttf")
+            if os.path.exists(font_path):
+                font_id = QFontDatabase.addApplicationFont(font_path)
+                if font_id >= 0:
+                    families = QFontDatabase.applicationFontFamilies(font_id)
+                    if families:
+                        cls.FONT_FAMILY = families[0]
+        except Exception:
+            pass
+
+    @classmethod
+    def rebuild_fonts(cls):
+        def pt(base, weight=QFont.Weight.Normal):
+            return QFont(cls.FONT_FAMILY, max(5, round(base * cls.FONT_SCALE)), weight)
+        cls.FONTS = {
+            'default': pt(10),
+            'header': pt(12, QFont.Weight.Bold),
+            'title': pt(6, QFont.Weight.Bold),
+            'button': pt(10, QFont.Weight.Bold),
+            'small': pt(9),
+            'monospace': QFont('Courier New', max(5, round(10 * cls.FONT_SCALE))),
+        }
+
+    @classmethod
+    def scaled_pt(cls, base_size):
+        """Return a point size scaled by the current UI font scale."""
+        return max(5, round(base_size * cls.FONT_SCALE))
+
+    @classmethod
+    def set_base_font_size(cls, size):
+        """Set the global UI font size (point size) and rebuild fonts."""
+        try:
+            size = int(size)
+        except (TypeError, ValueError):
+            size = cls.BASE_FONT_SIZE
+        size = max(8, min(18, size))
+        cls.FONT_SCALE = size / float(cls.BASE_FONT_SIZE)
+        cls.rebuild_fonts()
+
+    @classmethod
+    def _scale_css_fonts(cls, text):
+        if cls.FONT_SCALE == 1.0 or not text:
+            return text
+
+        def repl(match):
+            value = float(match.group(1)) * cls.FONT_SCALE
+            return "font-size: %dpx" % max(1, round(value))
+
+        return re.sub(r"font-size:\s*(\d+(?:\.\d+)?)px", repl, text)
+
+    @classmethod
+    def build_theme_colors(cls, hex_color):
+        color = QColor(hex_color)
+        if not color.isValid():
+            color = QColor("#FFCC00")
+
+        def rgba(alpha):
+            return f"rgba({color.red()}, {color.green()}, {color.blue()}, {alpha})"
+
+        cls.DARK_THEME['accent'] = color.name().upper()
+        cls.DARK_THEME['accent_hover'] = color.lighter(112).name().upper()
+        cls.DARK_THEME['accent_pressed'] = color.darker(120).name().upper()
+        cls.DARK_THEME['accent_a120'] = rgba(120)
+        cls.DARK_THEME['accent_a150'] = rgba(150)
+        cls.DARK_THEME['accent_a180'] = rgba(180)
+        cls.DARK_THEME['accent_a220'] = rgba(220)
+        cls.DARK_THEME['accent_a230'] = rgba(230)
+        cls.DARK_THEME['accent_a240'] = rgba(240)
+        cls.ACCENT_COLOR = cls.DARK_THEME['accent']
+
+    @classmethod
+    def set_accent(cls, hex_color):
+        """Change the accent color and refresh all accent-derived style tokens."""
+        cls.build_theme_colors(hex_color)
+        cls.rebuild_fonts()
+
     STYLES = {
         'panel': """
             background-color: rgba(35, 35, 35, 200);
@@ -148,7 +269,7 @@ class StyleManager:
         
         'action_button': """
             QPushButton {{
-                background-color: rgba(255, 204, 0, 220);
+                background-color: {accent};
                 color: black;
                 border: none;
                 border-radius: 5px;
@@ -156,14 +277,14 @@ class StyleManager:
                 font-weight: bold;
             }}
             QPushButton:hover {{
-                background-color: rgba(255, 215, 40, 230);
+                background-color: {accent_hover};
             }}
             QPushButton:pressed {{
-                background-color: rgba(235, 184, 0, 240);
+                background-color: {accent_pressed};
             }}
             QPushButton:disabled {{
-                background-color: rgba(180, 160, 60, 180);
-                color: rgba(50, 50, 50, 180);
+                background-color: rgba(80, 80, 80, 180);
+                color: rgba(160, 160, 160, 180);
             }}
         """,
         
@@ -248,6 +369,46 @@ class StyleManager:
             }}
         """,
         
+        'combo_box': """
+            QComboBox {{
+                background-color: rgba(45, 45, 45, 200);
+                border: 1px solid {border};
+                border-radius: 5px;
+                padding: 6px 10px;
+                color: {text};
+                font-size: 14px;
+            }}
+            QComboBox:focus {{
+                border: 1px solid {accent};
+            }}
+            QComboBox:hover {{
+                border: 1px solid {accent};
+            }}
+            QComboBox::drop-down {{
+                border: none;
+                width: 24px;
+                padding-right: 4px;
+            }}
+            QComboBox::down-arrow {{
+                width: 10px;
+                height: 10px;
+                image: none;
+                border-left: 4px solid transparent;
+                border-right: 4px solid transparent;
+                border-top: 6px solid {accent};
+                margin-right: 8px;
+            }}
+            QComboBox QAbstractItemView {{
+                background-color: rgb(45, 45, 45);
+                border: 1px solid {border};
+                border-radius: 4px;
+                selection-background-color: {accent_a150};
+                selection-color: #000000;
+                color: {text};
+                outline: none;
+            }}
+        """,
+
         'checkbox': """
             QCheckBox {{
                 color: {text_secondary};
@@ -315,7 +476,7 @@ class StyleManager:
                 margin: 2px 0px;
             }}
             QListWidget::item:selected {{
-                background-color: rgba(255, 204, 0, 120);
+                background-color: {accent_a120};
                 color: {text};
                 border-left: 3px solid {accent};
             }}
@@ -330,7 +491,7 @@ class StyleManager:
                 margin: 0px;
             }}
             QListWidget QScrollBar::handle:vertical {{
-                background: rgba(255, 204, 0, 180);
+                background: {accent_a180};
                 border-radius: 5px;
                 min-height: 20px;
             }}
@@ -372,7 +533,7 @@ class StyleManager:
                 border-radius: 8px;
                 border: 1px solid {border};
                 gridline-color: rgba(75, 75, 75, 120);
-                selection-background-color: rgba(255, 204, 0, 120);
+                selection-background-color: {accent_a120};
                 selection-color: {text};
             }}
             QTableWidget::item {{
@@ -386,14 +547,12 @@ class StyleManager:
                 border: none;
                 border-bottom: 2px solid {accent};
                 font-weight: bold;
-                font-size: 14px;
-                text-transform: uppercase;
             }}
             QTableWidget QHeaderView::section:hover {{
                 background-color: rgba(55, 55, 55, 250);
             }}
             QTableWidget::item:selected {{
-                background-color: rgba(255, 204, 0, 150);
+                background-color: {accent_a150};
                 color: #000000;
             }}
             QTableWidget::item:hover:!selected {{
@@ -401,29 +560,43 @@ class StyleManager:
             }}
             QScrollBar:vertical {{
                 border: none;
-                background: rgba(45, 45, 45, 180);
-                width: 10px;
-                border-radius: 5px;
+                background: rgba(45, 45, 45, 200);
+                width: 14px;
+                border-radius: 7px;
                 margin: 0px;
             }}
             QScrollBar::handle:vertical {{
-                background: rgba(255, 204, 0, 180);
-                border-radius: 5px;
-                min-height: 20px;
+                background: {accent};
+                border-radius: 7px;
+                min-height: 30px;
+                margin: 2px;
+            }}
+            QScrollBar::handle:vertical:hover {{
+                background: {accent_hover};
+            }}
+            QScrollBar::sub-page:vertical, QScrollBar::add-page:vertical {{
+                background: transparent;
             }}
             QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {{
                 height: 0px;
             }}
             QScrollBar:horizontal {{
                 border: none;
-                background: rgba(45, 45, 45, 180);
-                height: 10px;
-                border-radius: 5px;
+                background: rgba(45, 45, 45, 200);
+                height: 14px;
+                border-radius: 7px;
             }}
             QScrollBar::handle:horizontal {{
-                background: rgba(255, 204, 0, 180);
-                border-radius: 5px;
-                min-width: 20px;
+                background: {accent};
+                border-radius: 7px;
+                min-width: 30px;
+                margin: 2px;
+            }}
+            QScrollBar::handle:horizontal:hover {{
+                background: {accent_hover};
+            }}
+            QScrollBar::sub-page:horizontal, QScrollBar::add-page:horizontal {{
+                background: transparent;
             }}
             QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {{
                 width: 0px;
@@ -483,7 +656,7 @@ class StyleManager:
                 font-size: 12px;
             }}
             QProgressBar::chunk {{
-                background-color: #FFCC00;
+                background-color: {accent};
                 border-radius: 5px;
             }}
         """,
@@ -505,8 +678,8 @@ class StyleManager:
                 border-radius: 9px;
             }}
             QSlider::handle:horizontal:hover {{
-                background: #ffd630;
-                border: 1px solid #ffd630;
+                background: {accent_hover};
+                border: 1px solid {accent_hover};
             }}
         """,
         
@@ -596,11 +769,11 @@ class StyleManager:
             }}
             QPushButton:hover {{
                 background-color: #333333;
-                color: #FFCC00;
+                color: {accent};
             }}
             QPushButton:pressed {{
                 background-color: #222222;
-                color: #FFD700;
+                color: {accent_hover};
             }}
         """,
         
@@ -666,6 +839,7 @@ class StyleManager:
     def apply_dark_theme(cls, app):
         """Apply dark theme to the application"""
         try:
+            cls.load_fonts()
             app.setStyle(QStyleFactory.create("Fusion"))
             palette = QPalette()
             colors = cls.DARK_THEME
@@ -701,7 +875,7 @@ class StyleManager:
                 return ""
             
             format_params = {**cls.DARK_THEME, **kwargs}
-            return cls.STYLES[style_name].format(**format_params)
+            return cls._scale_css_fonts(cls.STYLES[style_name].format(**format_params))
         except Exception:
             return ""
 
@@ -756,7 +930,7 @@ class StyleManager:
     @classmethod
     def create_spinbox(cls, min_val: int = 0, max_val: int = 100, value: int = 0, table_cell: bool = False) -> QSpinBox:
         """Create a styled spinbox"""
-        spinbox = QSpinBox()
+        spinbox = NoWheelSpinBox() if table_cell else QSpinBox()
         spinbox.setRange(min_val, max_val)
         spinbox.setValue(value)
         style = 'table_cell_spinbox' if table_cell else 'spinbox'

@@ -1,11 +1,22 @@
 import os
 
+APP_NAME = "RoadCraft Save Editor"
+APP_VERSION = "1.2.9a"
+
+FOG_OF_WAR_SUFFIX = "_fog_of_war"
+FOG_GRID_HEADER_SIZE = 16
+FOG_GRID_UNIFORM_SAMPLE_STEP = 64
+SAVE_HEADER_SIZE = 53
+DEFAULT_ACCENT_COLOR = "#FFCC00"
+
 WINDOW_TITLE = "Save Editor"
 
 CONFIG_DIR_NAME = ".roadcraft_editor"
 CONFIG_FILE_NAME = "config.json"
 IMAGES_DIR_NAME = "images"
 UI_IMAGES_DIR_NAME = "ui"
+LANGS_DIR_NAME = "Lang"
+FONT_DIR_NAME = "font"
 
 RESOURCE_INDEX = {
     'LOGS': 4,
@@ -13,6 +24,8 @@ RESOURCE_INDEX = {
     'CONCRETE_SLABS': 6,
     'STEEL_PIPES': 7
 }
+
+RESOURCE_SLOT_COUNT = 10
 
 ZLIB_HEADER = b'\x78\x9c'
 
@@ -28,6 +41,8 @@ LEVELS_KNOWN = [
     ("rb_map_08_contamination", "Washout"),
     ("rb_map_09_sand_storm", "Sand Storm"),
     ("rb_map_10_geothermal", "Geothermal"),
+    ("rb_map_12_autumn_finds", "Autumn Finds"),
+    ("rb_map_13_summer_drought", "Summer Drought"),
 ]
 
 BACKUP_FILE_PATTERN = "CompleteSave_backup_{timestamp}.bak"
@@ -38,6 +53,12 @@ STATUS_SAVE_SUCCESS = "Changes saved successfully"
 STATUS_SAVE_FAIL = "Save failed: {error}"
 STATUS_LOAD_SUCCESS = "Save file loaded successfully"
 STATUS_LOAD_FAIL = "Load failed: {error}"
+STATUS_BG_MISSING = "Background image not found at: {path}"
+STATUS_FOW_UPDATED = "Fog of War updated: {count} map(s)"
+ERROR_FOW_WRITE = "Failed to apply Fog of War to {map}: {error}"
+WARNING_FOW_PARTIAL = "Fog of War was not applied for: {maps}. The rest of the save was written."
+STATUS_BACKUP_CREATED = "Backup created: {name}"
+WARNING_BACKUP_FAILED = "Backup could not be created: {error}"
 WARNING_NO_TRUCK_SELECTED = "No truck selected"
 CONFIRM_UNLOCK_ALL = "Unlock all trucks?"
 CONFIRM_LOCK_ALL = "Lock all trucks?"
@@ -60,15 +81,35 @@ LABEL_LOGS = "Logs"
 LABEL_STEEL_BEAMS = "Steel Beams"
 LABEL_CONCRETE_SLABS = "Concrete Slabs"
 LABEL_STEEL_PIPES = "Steel Pipes"
+LABEL_FOW = "FoW"
+LABEL_FOW_TOOLTIP = "Fog of War: 0% — fully covered, 100% — fully revealed, middle — keep current value"
 LABEL_SAVE_FILE = "Save File:"
 LABEL_AUTO_BACKUP = "Auto-create backups when saving"
 LABEL_MAX_BACKUPS = "Maximum backups to keep:"
 LABEL_SETTINGS_TITLE = "Application Settings"
 LABEL_ABOUT_TITLE = "About RoadCraft Save Editor"
+SETTINGS_LANGUAGE = "Language:"
+SETTINGS_ACCENT_COLOR = "Accent color:"
+SETTINGS_FONT_SIZE = "Font size:"
+BUTTON_CHOOSE_COLOR = "Choose Color..."
+DIALOG_SELECT_COLOR = "Select accent color"
+TRUCK_DETAIL_TYPE = "Type"
+TRUCK_DETAIL_RARITY = "Rarity"
+TRUCK_DETAIL_ID = "ID"
+TEXT_NO_IMAGE = "No image\navailable"
+TYPE_SCOUT = "Scout"
+TYPE_CONSTRUCTION = "Construction"
+TYPE_CARGO = "Cargo"
+TYPE_TRACTOR = "Tractor"
+TYPE_UNKNOWN = "Unknown"
+RARITY_RUSTY = "Rusty"
+RARITY_BASE = "Base"
+RARITY_HEAVY = "Heavy"
+RARITY_COMMON = "Common"
 LABEL_ABOUT_CONTENT = (
     "<b>RoadCraft Save Editor</b> is a modern, user-friendly save file editor for the game RoadCraft.<br>"
     "<br>"
-    "<b>Github</b> <a href='https://github.com/RifaiV/roadcraft-save-editor' style='color:#FFCC00;'>RifaiV/roadcraft-save-editor</a><br>"
+    "<b>Github</b> <a href='https://github.com/dunottrue/roadcraft-save-editor' style='color:#FFCC00;'>dunottrue/roadcraft-save-editor</a><br>"
     "<br>"
     "Unlock trucks, edit player stats, unlock levels,<br>"
     "<br>"
