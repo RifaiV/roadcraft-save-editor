@@ -4,6 +4,7 @@ Desktop save editor for **RoadCraft** (Windows / PyQt6). Edits `CompleteSave` an
 
 - **Releases:** [github.com/RifaiV/roadcraft-save-editor/releases](https://github.com/RifaiV/roadcraft-save-editor/releases)
 - **Repository:** [github.com/RifaiV/roadcraft-save-editor](https://github.com/RifaiV/roadcraft-save-editor)
+- **Companion Tool:** [RoadCraft Pak Editor](https://github.com/RifaiV/roadcraft-pak-editor) *(Textures, PAK Files, Audio & Paint Studio)*
 
 ---
 
