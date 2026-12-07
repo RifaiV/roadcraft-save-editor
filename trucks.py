@@ -1,244 +1,426 @@
 import os
-from typing import Dict, List, Optional
+import json
+from typing import Dict, Optional
+
+from PyQt6.QtCore import Qt
+from PyQt6.QtGui import QPainter, QPixmap, QColor
+
 from constants import IMAGES_DIR_NAME
+from utils import load_json, resource_path, resource_dirs
 
-IMAGE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), IMAGES_DIR_NAME, "trucks")
+PLATE_COLOR = QColor(22, 22, 22, 220)
+_THUMB_PAD = 0.04
+_THUMB_SHADOW = 0.08
+_PREVIEW_PAD = 0.015
+_PREVIEW_SHADOW = 0.025
 
-TRUCK_ID_TO_DISPLAY_NAME = {
-    "alces_c400_concrete_mixer_new": "ALCES C400 Concrete Mixer",
-    "aramatsu_bowhead_heavy_dumptruck_new": "Aramatsu Bowhead 30T",
-    "aramatsu_crayfish_harvester_new": "Aramatsu Crayfish Tree Harvester",
-    "aramatsu_crayfish_wood_grapple_new": "Aramatsu Crayfish Log Grabber Loader",
-    "aramatsu_kite3_stump_mulcher_new": "Aramatsu Kite 3 Stump Mulcher",
-    "arling_750r_roller_new": "Arling Roadworks 750R Asphalt Roller",
-    "arling_120special_paver_new": "Arling Roadworks 120 Special Asphalt Paver",
-    "armiger_thunder_scout_new": "Armiger Thunder SAR Scout",
-    "armiger_thunder_civilian_new": "Armiger Thunder IV Scout",
-    "base_arling_120special_paver_new": "Base Arling Roadworks 120 Special Asphalt Paver",
-    "base_arling_750r_roller_new": "Base Arling Roadworks 750R Asphalt Roller",
-    "base_azov_4317dl_cargo_res": "Base Azov 43-17 DL Cargo Truck",
-    "base_baikal_5916_crane_old": "Base Baikal 59-16 Rusty Mobile Crane",
-    "base_baikal_65206_heavy_dumptruck_old": "Base Baikal 65-206 Rusty Heavy Dump Truck",
-    "base_baikal_65206_heavy_dumptruck_res": "Base Baikal 65-206 Heavy Dump Truck",
-    "base_don_72malamute_scout_new": "Base Don 72 \"Malamute\" Scout",
-    "base_ds_135bunker_paver_old": "Base DS 135A \"Bunker\" Rusty Asphalt Paver",
-    "base_ds_55katok_roller_old": "Base DS 55K \"Katok\" Rusty Asphalt Roller",
-    "base_epec_hwc945_heavy_crane_new": "Base EPEC HWC-945 Heavy Mobile Crane",
-    "base_epec_lt200_dumptruck_new": "Base EPEC LT 200 Dump Truck",
-    "base_khan_lo_strannik_mob_old": "Base KHAN Lo Strannik Rusty Mobile",
-    "base_kronenwerk_l34_dozer_old": "Base Kronenwerk L34 Rusty Dozer",
-    "base_kronenwerk_l34_forwarder_res": "Base Kronenwerk L34 Forwarder",
-    "base_mtk_100m_stump_mulcher_old": "Base MTK 100M Rusty Stump Mulcher",
-    "base_mtk_md76_harvester_old": "Base MTK MD76 Rusty Harvester",
-    "base_mtk_md76_wood_grapple_res": "Base MTK MD76 Wood Grapple",
-    "base_mtk_proseka200_forwarder_old": "Base MTK Proseka 200 Rusty Forwarder",
-    "base_mule_t1_cargo_old": "Base Mule T1 Rusty Cargo",
-    "base_step_pike_light_transporter_old": "Base Step Pike Light Transporter Rusty",
-    "base_tayga_6455b_dumptruck_old": "Base Tayga 6455B Rusty Dump Truck",
-    "base_tuz_119lynx_scout_old": "Base TUZ 119 \"Lynx\" Rusty Scout",
-    "base_tuz_303karelian_scout_old": "Base TUZ 303 \"Karelian\" Rusty Scout",
-    "base_voron_3327_cargo_old": "Base Voron 3327 Rusty Cargo",
-    "base_vostok_atm53pioneer_dozer_old": "Base Vostok ATM53 \"Pioneer\" Rusty Dozer",
-    "base_vostok_atm53pioneer_dozer_res": "Base Vostok ATM53 \"Pioneer\" Dozer",
-    "base_vostok_tk53krot_cable_layer_old": "Base Vostok TK53 \"Krot\" Rusty Cable Layer",
-    "base_zikz_605e_heavy_transporter_old": "Base ZikZ 605E Rusty Heavy Transporter",
-    "base_zikz_605e_mobile_scalper_res": "Base ZikZ 605E Mobile Scalper",
-    "base_zikz_612c_heavy_crane_old": "Base ZikZ 612C Rusty Heavy Crane",
-    "base_zikz_612c_heavy_crane_res": "Base ZikZ 612C Heavy Crane",
-    "don_72malamute_scout_new": "Don 72 \"Malamute\" Scout",
-    "ds_135bunker_paver_old": "DS 135A \"Bunker\" Rusty Asphalt Paver",
-    "ds_135bunker_paver_res": "DS 135A \"Bunker\" Asphalt Paver",
-    "ds_55katok_roller_old": "DS 55K \"Katok\" Rusty Asphalt Roller",
-    "ds_55katok_roller_res": "DS 55K \"Katok\" Asphalt Roller",
-    "epec_hwc945_heavy_crane_new": "EPEC HWC-945 Heavy Mobile Crane",
-    "epec_lt200_crane_cargo_new": "EPEC LT 200 Cargo Grab Crane Truck",
-    "epec_lt200_dumptruck_new": "EPEC LT 200 Dump Truck",
-    "epec_tc305_heavy_crane_new": "EPEC TC-305 Tracked Heavy Crane",
-    "epec_tc305_heavy_crane_grabber_new": "EPEC TC-305 Tracked Heavy Grab Crane",
-    "greenway_740cross_cargo_new": "Greenway 740 Cross Cargo Truck",
-    "greenway_740cross_forwarder_new": "Greenway 740 Cross Forwarder",
-    "khan_lo_strannik_mob_old": "KHAN Lo Strannik Rusty Mobile",
-    "kronenwerk_l34_cargo_dozer_res": "Kronenwerk L34 Cargo Dozer",
-    "kronenwerk_l34_dozer_old": "Kronenwerk L34 Rusty Dozer",
-    "kronenwerk_l34_forwarder_res": "Kronenwerk L34 Forwarder",
-    "kronenwerk_l34_wood_grabber_res": "Kronenwerk L34 Wood Grabber",
-    "mtk_100m_stump_mulcher_old": "MTK 100M Rusty Stump Mulcher",
-    "mtk_100m_stump_mulcher_res": "MTK 100M Stump Mulcher",
-    "mtk_md76_harvester_old": "MTK MD76 Rusty Harvester",
-    "mtk_md76_harvester_res": "MTK MD76 Harvester",
-    "mtk_md76_wood_grapple_res": "MTK MD76 Wood Grapple",
-    "mtk_proseka200_cargo_res": "MTK Proseka 200 Cargo Truck",
-    "mtk_proseka200_forwarder_old": "MTK Proseka 200 Rusty Forwarder",
-    "mtk_proseka200_forwarder_res": "MTK Proseka 200 Forwarder",
-    "mule_t1_cargo_old": "Mule T1 Rusty Cargo",
-    "step_pike_light_transporter_old": "Step Pike Light Transporter Rusty",
-    "tayga_6455b_dumptruck_old": "Tayga 6455B Rusty Dump Truck",
-    "tuz_119lynx_scout_old": "TUZ 119 \"Lynx\" Rusty Scout",
-    "tuz_119lynx_scout_res": "TUZ 119 \"Lynx\" Scout",
-    "tuz_303karelian_scout_old": "TUZ 303 \"Karelian\" Rusty Scout",
-    "tuz_303karelian_scout_res": "TUZ 303 \"Karelian\" Scout",
-    "voron_3327_cargo_old": "Voron 3327 Rusty Cargo",
-    "vostok_atm53pioneer_dozer_old": "Vostok ATM53 \"Pioneer\" Rusty Dozer",
-    "vostok_atm53pioneer_dozer_res": "Vostok ATM53 \"Pioneer\" Dozer",
-    "vostok_etv89_crane_new": "Vostok ETV89 Crane",
-    "vostok_tk53krot_cable_layer_old": "Vostok TK53 \"Krot\" Rusty Cable Layer",
-    "vostok_tk53krot_cable_layer_res": "Vostok TK53 \"Krot\" Cable Layer",
-    "warden_kochevnik_mob_new": "Warden Kochevnik Mobile",
-    "wayfarer_st7050_cargo_main": "Wayfarer ST7050 Cargo Main",
-    "zikz_605e_heavy_transporter_old": "ZikZ 605E Rusty Heavy Transporter",
-    "zikz_605e_heavy_transporter_res": "ZikZ 605E Heavy Transporter",
-    "zikz_605e_mobile_scalper_res": "ZikZ 605E Mobile Scalper",
-    "zikz_612c_heavy_crane_old": "ZikZ 612C Rusty Heavy Crane",
-    "zikz_612c_heavy_crane_res": "ZikZ 612C Heavy Crane",
+
+def _fit_rect(width: int, height: int, source_w: int, source_h: int, *, preview: bool = False, left_align: bool = False, y_shift: int = 0):
+    if preview:
+        pad = max(4, int(min(width, height) * _PREVIEW_PAD))
+        pad_bottom = pad + max(2, int(height * _PREVIEW_SHADOW))
+    else:
+        pad = max(2, int(min(width, height) * _THUMB_PAD))
+        pad_bottom = pad + max(2, int(height * _THUMB_SHADOW))
+    pad_top = pad
+    avail_w = max(1, width - pad * 2)
+    avail_h = max(1, height - pad_top - pad_bottom)
+    sw = max(1, source_w)
+    sh = max(1, source_h)
+    scale = min(avail_w / sw, avail_h / sh)
+    dw = max(1, int(sw * scale))
+    dh = max(1, int(sh * scale))
+    x = pad if left_align else (width - dw) // 2
+    y = pad_top + (avail_h - dh) // 2 + y_shift
+    return x, y, dw, dh
+
+
+def compose_icon_on_plate(
+    source: QPixmap,
+    width: int,
+    height: int,
+    *,
+    preview: bool = False,
+    locked: bool = False,
+    lock_pixmap: Optional[QPixmap] = None,
+    fill: bool = True,
+    left_align: bool = False,
+    y_shift: int = 0,
+) -> QPixmap:
+    plate = QPixmap(max(1, width), max(1, height))
+    plate.fill(QColor(0, 0, 0, 0))
+    painter = QPainter(plate)
+    if fill:
+        painter.fillRect(0, 0, width, height, PLATE_COLOR)
+    if not source.isNull():
+        painter.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform)
+        x, y, dw, dh = _fit_rect(width, height, source.width(), source.height(), preview=preview, left_align=left_align, y_shift=y_shift)
+        painter.drawPixmap(x, y, dw, dh, source)
+    if locked:
+        painter.fillRect(0, 0, width, height, QColor(0, 0, 0, 30))
+        if lock_pixmap is not None and not lock_pixmap.isNull():
+            lock_size = int(min(width, height) * 0.35)
+            lock = lock_pixmap.scaled(
+                lock_size,
+                lock_size,
+                Qt.AspectRatioMode.KeepAspectRatio,
+                Qt.TransformationMode.SmoothTransformation,
+            )
+            lx = (width - lock.width()) // 2
+            ly = (height - lock.height()) // 2
+            painter.setOpacity(0.85)
+            painter.drawPixmap(lx, ly, lock)
+            painter.setOpacity(1.0)
+    painter.end()
+    return plate
+
+
+_TRUCK_TYPE_DISPLAY = {
+    'UID_TRUCKS_TYPE_SCOUT': 'Scouts',
+    'UID_TRUCKS_TYPE_SPECIAL': 'Special Equipment',
+    'UID_TRUCKS_TYPE_ROADWORKS': 'Road Work',
+    'UID_TRUCKS_TYPE_CARGO': 'Cargo',
+    'UID_TRUCKS_TYPE_LOGGING': 'Logging',
+    'UID_TRUCKS_TYPE_CRANE': 'Cranes',
+    'UID_TRUCKS_TYPE_CRANE_STATIC': 'Cranes',
+    'UID_TRUCKS_TYPE_SAR_TRUCK': 'SAR Trucks',
 }
 
-DISPLAY_NAME_TO_TRUCK_ID = {v: k for k, v in TRUCK_ID_TO_DISPLAY_NAME.items()}
+TRUCK_CATEGORY_ORDER = ['Scouts', 'Special Equipment', 'Road Work', 'Cargo', 'Logging', 'Cranes', 'SAR Trucks']
+TRUCK_CONDITIONS = ('All', 'Normal', 'Rusty', 'Base')
 
-TRUCK_PATTERNS = {
-    'scout': ['tuz', 'scout'],
-    'construction': ['crane', 'dozer', 'paver', 'roller', 'mulcher'],
-    'heavy': ['heavy', 'kolob', 'pacific'],
-    'special': ['base_']
+# Lazy-loaded trucks data
+_trucks_data = None
+
+
+def _ensure_trucks_data_loaded():
+    global _trucks_data
+    if _trucks_data is None:
+        try:
+            _trucks_data = load_json(os.path.join('game_data', 'trucks.json'))
+        except (FileNotFoundError, OSError, json.JSONDecodeError):
+            _trucks_data = {}
+    return _trucks_data
+
+
+def _get_trucks_data():
+    return _ensure_trucks_data_loaded()
+
+
+# These will trigger lazy load on first access
+class _LazyTruckDict:
+    def __init__(self, key):
+        self._key = key
+    def __getattr__(self, name):
+        return getattr(_get_trucks_data().get(self._key, {}), name)
+    def __getitem__(self, key):
+        return _get_trucks_data().get(self._key, {}).get(key)
+    def __iter__(self):
+        return iter(_get_trucks_data().get(self._key, {}))
+    def __len__(self):
+        return len(_get_trucks_data().get(self._key, {}))
+    def get(self, key, default=None):
+        return _get_trucks_data().get(self._key, {}).get(key, default)
+    def items(self):
+        return _get_trucks_data().get(self._key, {}).items()
+    def keys(self):
+        return _get_trucks_data().get(self._key, {}).keys()
+    def values(self):
+        return _get_trucks_data().get(self._key, {}).values()
+
+
+TRUCK_ID_TO_GAME_ID = _LazyTruckDict('game_ids')
+TRUCK_ID_TO_DISPLAY_NAME = _LazyTruckDict('display_names')
+_TRUCK_STATS = _LazyTruckDict('stats')
+
+def get_trucks_image_dir():
+    """Get the trucks images directory, checking writable AppData first, then _MEIPASS, then project root."""
+    return resource_path(os.path.join('game_data', 'images', 'trucks'))
+
+_TRUCK_ID_TO_CATEGORY = {}
+
+def _ensure_truck_categories_loaded():
+    global _TRUCK_ID_TO_CATEGORY
+    if not _TRUCK_ID_TO_CATEGORY:
+        for tid, tdata in _TRUCK_STATS.items():
+            raw = tdata.get('chassisUiType', '')
+            _TRUCK_ID_TO_CATEGORY[tid] = _TRUCK_TYPE_DISPLAY.get(raw, 'Special')
+    return _TRUCK_ID_TO_CATEGORY
+
+
+TRUCK_CATEGORIES = ['All'] + TRUCK_CATEGORY_ORDER
+
+TRUCK_CATEGORY_ICONS = {
+    'All': 'ui_request_all_icon',
+    'Scouts': 'ui_veh_modules_scout',
+    'Special Equipment': 'ui_veh_modules_resource',
+    'Road Work': 'ui_truck_filter_tools_icon',
+    'Cargo': 'ui_veh_modules_cargo_bed',
+    'Logging': 'ui_truck_filter_harvesters_icon',
+    'Cranes': 'ui_veh_modules_crane',
+    'SAR Trucks': 'ui_truck_filter_rescue_icon',
 }
+
+CAPABILITY_ICONS = {
+    'scout': 'ui_veh_modules_scout',
+    'cargoBed': 'ui_veh_modules_cargo_bed',
+    'crane': 'ui_veh_modules_crane',
+    'dumpTipper': 'ui_veh_modules_dump_tipper',
+    'grader': 'ui_veh_modules_grader',
+    'grabber': 'ui_veh_modules_grabber',
+    'quarry': 'ui_veh_modules_quarry',
+    'equipmentTransporter': 'ui_veh_modules_transporter',
+    'mulcher': 'ui_veh_modules_mulcher',
+    'asphaltPaver': 'ui_veh_modules_asphalt_paver',
+    'roller': 'ui_veh_modules_roller',
+    'harvester': 'ui_veh_modules_harvester',
+    'recoveryTarget': 'ui_recovery_icon',
+    'bridgeLayer': 'ui_veh_modules_bridge_layer',
+    'cableLayer': 'ui_veh_modules_cable_layer',
+    'resourceStorageAccess': 'ui_veh_modules_resource',
+    'sarTruck': 'ui_truck_filter_rescue_icon',
+}
+
+CAPABILITY_NAMES = {
+    'scout': 'Scout',
+    'cargoBed': 'Cargo Bed',
+    'crane': 'Crane',
+    'dumpTipper': 'Dump Tipper',
+    'grader': 'Grader',
+    'grabber': 'Grabber',
+    'quarry': 'Quarry',
+    'equipmentTransporter': 'Transporter',
+    'mulcher': 'Mulcher',
+    'asphaltPaver': 'Paver',
+    'roller': 'Roller',
+    'harvester': 'Harvester',
+    'recoveryTarget': 'Recovery',
+    'bridgeLayer': 'Bridge Layer',
+    'cableLayer': 'Cable Layer',
+    'resourceStorageAccess': 'Resource',
+    'sarTruck': 'Rescue',
+}
+
+STAT_NAMES = {
+    'tractionType': 'Stability',
+    'speedType': 'Mobility',
+    'handlingType': 'Capability',
+    'weightType': 'Weight',
+}
+
+STAT_ICONS = {
+    'tractionType': 'ui_garage_traction',
+    'speedType': 'ui_garage_fuel_consumption',
+    'handlingType': 'ui_garage_utility',
+    'weightType': 'ui_garage_fuel',
+}
+
+_STAT_LEVEL_MAP = {
+    'tractionType': {'BAD': 1, 'BAD_AVARAGE': 2, 'AVERAGE': 3, 'AVARAGE_GOOD': 4, 'GOOD': 5, '': 3},
+    'speedType': {'SLOW': 1, 'SLOW_AVARAGE': 2, 'AVERAGE': 3, 'AVARAGE_FAST': 4, 'FAST': 5, '': 3},
+    'handlingType': {'BAD': 1, 'BAD_AVARAGE': 2, 'AVARAGE': 3, 'AVARAGE_GOOD': 4, 'GOOD': 5, '': 3},
+    'weightType': {'LIGHT': 1, 'LIGHT_AVARAGE': 2, 'AVARAGE': 3, 'AVARAGE_HEAVY': 4, 'HEAVY': 5, '': 3},
+}
+
+STAT_LEVEL_LABELS = {
+    'tractionType': {1: 'Bad', 2: 'Below Avg.', 3: 'Average', 4: 'Above Avg.', 5: 'Good'},
+    'speedType': {1: 'Slow', 2: 'Below Avg.', 3: 'Average', 4: 'Above Avg.', 5: 'Fast'},
+    'handlingType': {1: 'Bad', 2: 'Below Avg.', 3: 'Average', 4: 'Above Avg.', 5: 'Good'},
+    'weightType': {1: 'Light', 2: 'Below Avg.', 3: 'Average', 4: 'Above Avg.', 5: 'Heavy'},
+}
+
+def stat_bar_level(stat_field: str, enum_value: str) -> int:
+    return _STAT_LEVEL_MAP.get(stat_field, {}).get(enum_value, 3)
+
+DRIVETRAIN_FIELDS = ('lowGearType', 'awdType', 'diffLockType')
+
+DRIVETRAIN_NAMES = {
+    'awdType': 'AWD',
+    'diffLockType': 'Diff. Lock',
+    'lowGearType': 'Low Gear',
+}
+
+DRIVETRAIN_ICONS = {
+    'awdType': 'ui_hud_drive_control_awd_icon',
+    'diffLockType': 'ui_hud_drive_control_differential_icon',
+    'lowGearType': 'ui_hud_drive_control_reduced_gear_icon',
+}
+
+DRIVETRAIN_VALUE_NAMES = {
+    'awdType': {'NONE': 'None', 'ENGAGABLE': 'Adjustable', 'ALWAYS_ON': 'Always on'},
+    'diffLockType': {'NONE': 'None', 'ENGAGABLE': 'Engagable', 'ALWAYS_ON': 'Always on'},
+    'lowGearType': {'NONE': 'No Low Gear', 'ENGAGABLE': 'Engagable', 'ALWAYS_ON': 'Always On'},
+}
+
+def drivetrain_label(stat_field: str, enum_value: str) -> str:
+    if not enum_value:
+        return DRIVETRAIN_VALUE_NAMES.get(stat_field, {}).get('NONE', '')
+    return DRIVETRAIN_VALUE_NAMES.get(stat_field, {}).get(enum_value, enum_value.replace('_', ' ').title())
+
+_LIST_NAME_HINTS = (
+    ('trailer_fridge', 'Fridge trailer'),
+    ('trailer_fuel', 'Fuel trailer'),
+    ('trailer_tent', 'Tent trailer'),
+    ('trailer_cargo', 'Cargo trailer'),
+    ('trailer_', 'Trailer'),
+    ('cargo_main', 'Cargo'),
+    ('crane_cargo', 'Cargo crane'),
+    ('cargo_dozer', 'Dozer cargo'),
+    ('personnel', 'Personnel'),
+    ('utility', 'Utility'),
+    ('gas_semitrailer', 'Fuel semi'),
+    ('_ai', 'AI'),
+)
+
+
+def classify_truck(truck_id: str) -> str:
+    result = _TRUCK_ID_TO_CATEGORY.get(truck_id)
+    if result is not None:
+        return result
+    return 'Special'
+
+
+def is_base_truck(truck_id: str) -> bool:
+    return truck_id.startswith('base_')
+
+
+def get_truck_rarity(truck_id: str) -> str:
+    if is_base_truck(truck_id):
+        return 'Base'
+    tid = truck_id.lower()
+    if '_old' in tid or tid.endswith('_mutt') or tid == 'don_71':
+        return 'Rusty'
+    return 'Normal'
+
+
+def matches_truck_condition(truck_id: str, condition: str) -> bool:
+    if condition == 'All':
+        return get_truck_rarity(truck_id) != 'Base'
+    return get_truck_rarity(truck_id) == condition
+
+
+def _truck_id_hint(truck_id: str) -> str:
+    tid = truck_id[5:] if truck_id.startswith('base_') else truck_id
+    for needle, label in _LIST_NAME_HINTS:
+        if needle in tid:
+            return label
+    if tid.endswith('_old'):
+        return 'Rusty'
+    return ''
+
+
+def format_truck_list_name(truck_id: str, display_name: str) -> str:
+    hint = _truck_id_hint(truck_id)
+    if not hint:
+        return display_name
+    if hint.lower() in display_name.lower():
+        return display_name
+    return f'{display_name} ({hint})'
+
 
 class TruckClassifier:
+
     @staticmethod
     def get_truck_type(truck_id: str, display_name: str) -> str:
-        truck_id_lower = truck_id.lower()
-        display_name_lower = display_name.lower()
-        if any(pattern in truck_id_lower for pattern in TRUCK_PATTERNS['scout']):
-            return "Scout"
-        elif any(pattern in truck_id_lower for pattern in TRUCK_PATTERNS['construction']):
-            return "Construction"
-        elif any(pattern in truck_id_lower for pattern in ['cargo', 'truck']):
-            return "Cargo"
-        elif "tractor" in truck_id_lower:
-            return "Tractor"
-        else:
-            return "Unknown"
+        return classify_truck(truck_id)
+
     @staticmethod
     def get_truck_rarity(truck_id: str, display_name: str) -> str:
-        if "rusty" in display_name.lower() or "_old" in truck_id:
-            return "Rusty"
-        elif "base_" in truck_id:
-            return "Base"
-        elif any(pattern in truck_id.lower() for pattern in TRUCK_PATTERNS['heavy']):
-            return "Heavy"
-        else:
-            return "Common"
+        return get_truck_rarity(truck_id)
+
     @staticmethod
     def get_truck_category(truck_id: str) -> str:
-        truck_id_lower = truck_id.lower()
-        if any(pattern in truck_id_lower for pattern in TRUCK_PATTERNS['scout']):
-            return "Scout Vehicles"
-        elif any(pattern in truck_id_lower for pattern in TRUCK_PATTERNS['construction']):
-            return "Construction"
-        elif any(pattern in truck_id_lower for pattern in TRUCK_PATTERNS['heavy']):
-            return "Heavy Trucks"
-        elif 'base_' in truck_id:
-            return "Special Vehicles"
-        else:
-            return "Off-Road Trucks"
+        return classify_truck(truck_id)
 
-def get_truck_display_name(truck_id: str) -> str:
-    return TRUCK_ID_TO_DISPLAY_NAME.get(truck_id, f"Unknown Truck ({truck_id})")
-def get_truck_id_from_display_name(display_name: str) -> Optional[str]:
-    return DISPLAY_NAME_TO_TRUCK_ID.get(display_name)
-def get_truck_image_path(truck_id: str) -> Optional[str]:
-    if not truck_id:
-        return None
-    for ext in ['.png', '.webp', '.jpg', '.jpeg']:
-        path = os.path.join(IMAGE_DIR, f"{truck_id}{ext}")
-        if os.path.exists(path):
-            return path
-    return None
-def get_all_truck_ids() -> List[str]:
-    return list(TRUCK_ID_TO_DISPLAY_NAME.keys())
+
 class TrucksData:
+
     def __init__(self):
         self.truck_data = TRUCK_ID_TO_DISPLAY_NAME
-        self.reverse_mapping = DISPLAY_NAME_TO_TRUCK_ID
         self.classifier = TruckClassifier()
+        self._display_cache: Dict[str, Optional[QPixmap]] = {}
+        self._thumb_cache: Dict[tuple, QPixmap] = {}
+
     def get_display_name(self, truck_id: str) -> str:
         return self.truck_data.get(truck_id, truck_id)
-    def get_truck_id(self, display_name: str) -> str:
-        return self.reverse_mapping.get(display_name, display_name)
+
     def get_all_trucks(self) -> Dict[str, str]:
         return self.truck_data.copy()
-    def get_truck_categories(self) -> Dict[str, List[str]]:
-        categories = {
-            "Off-Road Trucks": [],
-            "Heavy Trucks": [],
-            "Scout Vehicles": [],
-            "Special Vehicles": [],
-            "Construction": [],
-        }
-        for truck_id in self.truck_data.keys():
-            category = self.classifier.get_truck_category(truck_id)
-            if category in categories:
-                categories[category].append(truck_id)
-            else:
-                categories["Off-Road Trucks"].append(truck_id)
-        return {k: v for k, v in categories.items() if v}
-    def search_trucks(self, query: str) -> List[str]:
-        query = query.lower()
-        results = []
-        for truck_id, display_name in self.truck_data.items():
-            if (query in display_name.lower() or query in truck_id.lower()):
-                results.append(truck_id)
-        return results
+
     def get_truck_image_path(self, truck_id: str) -> Optional[str]:
         if not truck_id:
             return None
-        for ext in ['.png', '.webp', '.jpg', '.jpeg']:
-            path = os.path.join(IMAGE_DIR, f"{truck_id}{ext}")
-            if os.path.exists(path):
-                return path
-        display_name = self.get_display_name(truck_id)
-        if display_name:
-            filename_base = display_name.lower()
-            filename_base = filename_base.replace("\"", "")
-            filename_base = filename_base.replace(" ", "_")
-            filename_base = filename_base.replace("-", "-")
-            filename_base = filename_base.replace(".", "")
+        image_dirs = resource_dirs(os.path.join('game_data', 'images', 'trucks'))
+        if not image_dirs:
+            fallback = get_trucks_image_dir()
+            if os.path.isdir(fallback):
+                image_dirs = [fallback]
+        game_id = TRUCK_ID_TO_GAME_ID.get(truck_id)
+        for image_dir in image_dirs:
             for ext in ['.png', '.webp', '.jpg', '.jpeg']:
-                path = os.path.join(IMAGE_DIR, f"{filename_base}{ext}")
-                if os.path.exists(path):
+                path = os.path.join(image_dir, f'{truck_id}{ext}')
+                if os.path.isfile(path):
                     return path
-        no_image_path = os.path.join(IMAGE_DIR, "no_image_available.png")
-        if os.path.exists(no_image_path):
-            return no_image_path
+            if game_id:
+                for ext in ['.png', '.webp', '.jpg', '.jpeg']:
+                    path = os.path.join(image_dir, f'{game_id}{ext}')
+                    if os.path.isfile(path):
+                        return path
+        tid_norm = truck_id.lower().replace('_', '')
+        for image_dir in image_dirs:
+            for fname in os.listdir(image_dir):
+                fn_lower = fname.lower().replace('-', '_')
+                ext = os.path.splitext(fn_lower)[1]
+                if ext not in ('.png', '.webp', '.jpg', '.jpeg'):
+                    continue
+                name_part = os.path.splitext(fn_lower)[0]
+                match_name = name_part
+                for p in ['ui_veh_icon_', 'ui_veh_', 'ui_vehicle_', 'ui_']:
+                    if match_name.startswith(p):
+                        match_name = match_name[len(p):]
+                        break
+                name_norm = match_name.replace('_', '')
+                if truck_id.lower() in name_part or name_part in truck_id.lower() or tid_norm in name_norm or (name_norm in tid_norm):
+                    return os.path.join(image_dir, fname)
         return None
+
+    def get_display_pixmap(self, truck_id: str) -> Optional[QPixmap]:
+        if not truck_id:
+            return None
+        if truck_id in self._display_cache:
+            return self._display_cache[truck_id]
+        path = self.get_truck_image_path(truck_id)
+        if not path:
+            self._display_cache[truck_id] = None
+            return None
+        pix = QPixmap(path)
+        self._display_cache[truck_id] = pix if not pix.isNull() else None
+        return self._display_cache[truck_id]
+
+    def get_truck_thumbnail(
+        self,
+        truck_id: str,
+        width: int,
+        height: int,
+        *,
+        locked: bool = False,
+        lock_pixmap: Optional[QPixmap] = None,
+    ) -> QPixmap:
+        key = (truck_id, width, height, locked)
+        cached = self._thumb_cache.get(key)
+        if cached is not None:
+            return cached
+        pix = self.get_display_pixmap(truck_id)
+        thumb = compose_icon_on_plate(
+            pix if pix else QPixmap(),
+            width,
+            height,
+            locked=locked,
+            lock_pixmap=lock_pixmap,
+        )
+        self._thumb_cache[key] = thumb
+        return thumb
+
     def get_truck_stats(self, truck_id: str) -> dict:
         display_name = self.get_display_name(truck_id)
-        return {
-            'id': truck_id,
-            'display_name': display_name,
-            'type': self.classifier.get_truck_type(truck_id, display_name),
-            'rarity': self.classifier.get_truck_rarity(truck_id, display_name),
-            'category': self.classifier.get_truck_category(truck_id),
-            'has_image': bool(self.get_truck_image_path(truck_id))
-        }
-    def filter_trucks(self, trucks: List[str], 
-                     category: Optional[str] = None,
-                     rarity: Optional[str] = None,
-                     truck_type: Optional[str] = None,
-                     has_image: Optional[bool] = None) -> List[str]:
-        filtered = trucks.copy()
-        if category:
-            categories = self.get_truck_categories()
-            if category in categories:
-                filtered = [t for t in filtered if t in categories[category]]
-        if rarity or truck_type or has_image is not None:
-            filtered_by_stats = []
-            for truck_id in filtered:
-                stats = self.get_truck_stats(truck_id)
-                if rarity and stats['rarity'] != rarity:
-                    continue
-                if truck_type and stats['type'] != truck_type:
-                    continue
-                if has_image is not None and stats['has_image'] != has_image:
-                    continue
-                filtered_by_stats.append(truck_id)
-            filtered = filtered_by_stats
-        return filtered
+        return {'id': truck_id, 'display_name': display_name, 'type': self.classifier.get_truck_type(truck_id, display_name), 'rarity': self.classifier.get_truck_rarity(truck_id, display_name), 'category': self.classifier.get_truck_category(truck_id), 'has_image': bool(self.get_truck_image_path(truck_id))}

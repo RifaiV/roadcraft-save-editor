@@ -1,0 +1,1657 @@
+{
+  "version": 1,
+  "last_updated": "2026-12-07",
+  "default_preset": {
+    "truckMaterialName": "customization_material_26",
+    "graffitiBackgound": "empty",
+    "graffitiLogotype": "empty",
+    "BackgoundMaterialName": "customization_material_00",
+    "LogotypeMaterialName": "customization_material_00",
+    "BackgoundRegionName": "logo_base",
+    "LogotypeRegionName": "logo"
+  },
+  "random_materials": [
+    "customization_material_24",
+    "customization_material_21",
+    "customization_material_17",
+    "customization_material_11",
+    "customization_material_06",
+    "customization_material_03"
+  ],
+  "material_name_order": [
+    "customization_material_00",
+    "customization_material_01",
+    "customization_material_02",
+    "customization_material_03",
+    "customization_material_04",
+    "customization_material_05",
+    "customization_material_06",
+    "customization_material_07",
+    "customization_material_08",
+    "customization_material_09",
+    "customization_material_10",
+    "customization_material_11",
+    "customization_material_12",
+    "customization_material_13",
+    "customization_material_14",
+    "customization_material_15",
+    "customization_material_16",
+    "customization_material_17",
+    "customization_material_18",
+    "customization_material_19",
+    "customization_material_20",
+    "customization_material_20_1",
+    "customization_material_21",
+    "customization_material_22",
+    "customization_material_23",
+    "customization_material_24",
+    "customization_material_25",
+    "customization_material_26",
+    "customization_material_27",
+    "customization_material_28",
+    "customization_material_29",
+    "customization_material_30",
+    "customization_material_31",
+    "customization_material_32",
+    "customization_material_33",
+    "customization_material_34",
+    "customization_material_35",
+    "customization_material_36",
+    "customization_material_37",
+    "customization_material_38",
+    "customization_material_39",
+    "customization_material_40",
+    "customization_material_41",
+    "customization_material_42",
+    "customization_material_43",
+    "customization_material_44",
+    "customization_material_45",
+    "customization_material_46",
+    "customization_material_logo_00",
+    "customization_material_logo_01",
+    "customization_material_logo_02",
+    "customization_material_logo_03",
+    "customization_material_logo_04",
+    "customization_material_logo_05",
+    "customization_material_logo_06",
+    "customization_material_logo_07",
+    "customization_material_logo_08",
+    "customization_material_logo_09",
+    "customization_material_logo_10",
+    "customization_material_logo_11",
+    "customization_material_logo_12",
+    "customization_material_logo_13",
+    "customization_material_logo_14",
+    "customization_material_logo_15",
+    "customization_material_logo_16",
+    "customization_material_logo_17",
+    "customization_material_logo_18",
+    "customization_material_logo_19",
+    "customization_material_logo_20",
+    "customization_material_logo_21",
+    "customization_material_logo_22",
+    "customization_material_logo_23",
+    "customization_material_logo_24",
+    "customization_material_logo_25",
+    "customization_material_logo_26"
+  ],
+  "materials": {
+    "customization_material_00": {
+      "index": 0,
+      "key": "customization_material_00",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 89,
+        "g": 33,
+        "b": 41,
+        "a": 255,
+        "hex": "#592129"
+      }
+    },
+    "customization_material_01": {
+      "index": 1,
+      "key": "customization_material_01",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 160,
+        "g": 40,
+        "b": 40,
+        "a": 255,
+        "hex": "#a02828"
+      }
+    },
+    "customization_material_02": {
+      "index": 2,
+      "key": "customization_material_02",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 191,
+        "g": 84,
+        "b": 84,
+        "a": 255,
+        "hex": "#bf5454"
+      }
+    },
+    "customization_material_03": {
+      "index": 3,
+      "key": "customization_material_03",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 76,
+        "g": 49,
+        "b": 45,
+        "a": 255,
+        "hex": "#4c312d"
+      }
+    },
+    "customization_material_04": {
+      "index": 4,
+      "key": "customization_material_04",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 117,
+        "g": 78,
+        "b": 63,
+        "a": 255,
+        "hex": "#754e3f"
+      }
+    },
+    "customization_material_05": {
+      "index": 5,
+      "key": "customization_material_05",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 84,
+        "g": 72,
+        "b": 64,
+        "a": 255,
+        "hex": "#544840"
+      }
+    },
+    "customization_material_06": {
+      "index": 6,
+      "key": "customization_material_06",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 130,
+        "g": 121,
+        "b": 110,
+        "a": 255,
+        "hex": "#82796e"
+      }
+    },
+    "customization_material_07": {
+      "index": 7,
+      "key": "customization_material_07",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 196,
+        "g": 89,
+        "b": 23,
+        "a": 255,
+        "hex": "#c45917"
+      }
+    },
+    "customization_material_08": {
+      "index": 8,
+      "key": "customization_material_08",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 191,
+        "g": 132,
+        "b": 38,
+        "a": 255,
+        "hex": "#bf8426"
+      }
+    },
+    "customization_material_09": {
+      "index": 9,
+      "key": "customization_material_09",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 168,
+        "g": 150,
+        "b": 41,
+        "a": 255,
+        "hex": "#a89629"
+      }
+    },
+    "customization_material_10": {
+      "index": 10,
+      "key": "customization_material_10",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 158,
+        "g": 150,
+        "b": 107,
+        "a": 255,
+        "hex": "#9e966b"
+      }
+    },
+    "customization_material_11": {
+      "index": 11,
+      "key": "customization_material_11",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 66,
+        "g": 71,
+        "b": 61,
+        "a": 255,
+        "hex": "#42473d"
+      }
+    },
+    "customization_material_12": {
+      "index": 12,
+      "key": "customization_material_12",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 29,
+        "g": 142,
+        "b": 70,
+        "a": 255,
+        "hex": "#1d8e46"
+      }
+    },
+    "customization_material_13": {
+      "index": 13,
+      "key": "customization_material_13",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 42,
+        "g": 76,
+        "b": 65,
+        "a": 255,
+        "hex": "#2a4c41"
+      }
+    },
+    "customization_material_14": {
+      "index": 14,
+      "key": "customization_material_14",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 42,
+        "g": 137,
+        "b": 107,
+        "a": 255,
+        "hex": "#2a896b"
+      }
+    },
+    "customization_material_15": {
+      "index": 15,
+      "key": "customization_material_15",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 33,
+        "g": 103,
+        "b": 119,
+        "a": 255,
+        "hex": "#216777"
+      }
+    },
+    "customization_material_16": {
+      "index": 16,
+      "key": "customization_material_16",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 41,
+        "g": 138,
+        "b": 147,
+        "a": 255,
+        "hex": "#298a93"
+      }
+    },
+    "customization_material_17": {
+      "index": 17,
+      "key": "customization_material_17",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 44,
+        "g": 59,
+        "b": 84,
+        "a": 255,
+        "hex": "#2c3b54"
+      }
+    },
+    "customization_material_18": {
+      "index": 18,
+      "key": "customization_material_18",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 28,
+        "g": 96,
+        "b": 165,
+        "a": 255,
+        "hex": "#1c60a5"
+      }
+    },
+    "customization_material_19": {
+      "index": 19,
+      "key": "customization_material_19",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 38,
+        "g": 74,
+        "b": 142,
+        "a": 255,
+        "hex": "#264a8e"
+      }
+    },
+    "customization_material_20": {
+      "index": 20,
+      "key": "customization_material_20",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 69,
+        "g": 96,
+        "b": 117,
+        "a": 255,
+        "hex": "#456075"
+      }
+    },
+    "customization_material_20_1": {
+      "index": 21,
+      "key": "customization_material_20_1",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 0,
+        "g": 61,
+        "b": 234,
+        "a": 255,
+        "hex": "#003dea"
+      }
+    },
+    "customization_material_21": {
+      "index": 22,
+      "key": "customization_material_21",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 36,
+        "g": 55,
+        "b": 99,
+        "a": 255,
+        "hex": "#243763"
+      }
+    },
+    "customization_material_22": {
+      "index": 23,
+      "key": "customization_material_22",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 77,
+        "g": 36,
+        "b": 81,
+        "a": 255,
+        "hex": "#4d2451"
+      }
+    },
+    "customization_material_23": {
+      "index": 24,
+      "key": "customization_material_23",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 170,
+        "g": 97,
+        "b": 163,
+        "a": 255,
+        "hex": "#aa61a3"
+      }
+    },
+    "customization_material_24": {
+      "index": 25,
+      "key": "customization_material_24",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 45,
+        "g": 45,
+        "b": 45,
+        "a": 255,
+        "hex": "#2d2d2d"
+      }
+    },
+    "customization_material_25": {
+      "index": 26,
+      "key": "customization_material_25",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 88,
+        "g": 94,
+        "b": 99,
+        "a": 255,
+        "hex": "#585e63"
+      }
+    },
+    "customization_material_26": {
+      "index": 27,
+      "key": "customization_material_26",
+      "materialName": "default_cc",
+      "type": "base_color",
+      "isLivery": false,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 180,
+        "g": 180,
+        "b": 180,
+        "a": 255,
+        "hex": "#b4b4b4"
+      }
+    },
+    "customization_material_27": {
+      "index": 28,
+      "key": "customization_material_27",
+      "materialName": "default_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_livery_4",
+      "color": {
+        "r": 122,
+        "g": 27,
+        "b": 59,
+        "a": 255,
+        "hex": "#7a1b3b"
+      }
+    },
+    "customization_material_28": {
+      "index": 29,
+      "key": "customization_material_28",
+      "materialName": "default_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_livery_5",
+      "color": {
+        "r": 43,
+        "g": 115,
+        "b": 200,
+        "a": 255,
+        "hex": "#2b73c8"
+      }
+    },
+    "customization_material_29": {
+      "index": 30,
+      "key": "customization_material_29",
+      "materialName": "default_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_livery_1",
+      "color": {
+        "r": 46,
+        "g": 46,
+        "b": 48,
+        "a": 255,
+        "hex": "#2e2e30"
+      }
+    },
+    "customization_material_30": {
+      "index": 31,
+      "key": "customization_material_30",
+      "materialName": "default_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_livery_3",
+      "color": {
+        "r": 89,
+        "g": 85,
+        "b": 40,
+        "a": 255,
+        "hex": "#595528"
+      }
+    },
+    "customization_material_31": {
+      "index": 32,
+      "key": "customization_material_31",
+      "materialName": "default_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_livery_2",
+      "color": {
+        "r": 71,
+        "g": 68,
+        "b": 75,
+        "a": 255,
+        "hex": "#47444b"
+      }
+    },
+    "customization_material_32": {
+      "index": 33,
+      "key": "customization_material_32",
+      "materialName": "default_02_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_2_livery_1",
+      "color": {
+        "r": 49,
+        "g": 38,
+        "b": 52,
+        "a": 255,
+        "hex": "#312634"
+      }
+    },
+    "customization_material_33": {
+      "index": 34,
+      "key": "customization_material_33",
+      "materialName": "default_02_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_2_livery_2",
+      "color": {
+        "r": 141,
+        "g": 73,
+        "b": 31,
+        "a": 255,
+        "hex": "#8d491f"
+      }
+    },
+    "customization_material_34": {
+      "index": 35,
+      "key": "customization_material_34",
+      "materialName": "default_02_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_2_livery_3",
+      "color": {
+        "r": 106,
+        "g": 77,
+        "b": 39,
+        "a": 255,
+        "hex": "#6a4d27"
+      }
+    },
+    "customization_material_35": {
+      "index": 36,
+      "key": "customization_material_35",
+      "materialName": "default_02_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_2_livery_4",
+      "color": {
+        "r": 61,
+        "g": 103,
+        "b": 108,
+        "a": 255,
+        "hex": "#3d676c"
+      }
+    },
+    "customization_material_36": {
+      "index": 37,
+      "key": "customization_material_36",
+      "materialName": "default_02_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_2_livery_5",
+      "color": {
+        "r": 111,
+        "g": 96,
+        "b": 113,
+        "a": 255,
+        "hex": "#6f6071"
+      }
+    },
+    "customization_material_37": {
+      "index": 38,
+      "key": "customization_material_37",
+      "materialName": "default_03_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_3_livery_1",
+      "color": {
+        "r": 94,
+        "g": 128,
+        "b": 154,
+        "a": 255,
+        "hex": "#5e809a"
+      }
+    },
+    "customization_material_38": {
+      "index": 39,
+      "key": "customization_material_38",
+      "materialName": "default_03_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_3_livery_2",
+      "color": {
+        "r": 130,
+        "g": 90,
+        "b": 47,
+        "a": 255,
+        "hex": "#825a2f"
+      }
+    },
+    "customization_material_39": {
+      "index": 40,
+      "key": "customization_material_39",
+      "materialName": "default_03_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_3_livery_3",
+      "color": {
+        "r": 145,
+        "g": 76,
+        "b": 143,
+        "a": 255,
+        "hex": "#914c8f"
+      }
+    },
+    "customization_material_40": {
+      "index": 41,
+      "key": "customization_material_40",
+      "materialName": "default_03_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_3_livery_4",
+      "color": {
+        "r": 25,
+        "g": 31,
+        "b": 53,
+        "a": 255,
+        "hex": "#191f35"
+      }
+    },
+    "customization_material_41": {
+      "index": 42,
+      "key": "customization_material_41",
+      "materialName": "default_03_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "ui_customization_3_livery_5",
+      "color": {
+        "r": 198,
+        "g": 230,
+        "b": 197,
+        "a": 255,
+        "hex": "#c6e6c5"
+      }
+    },
+    "customization_material_42": {
+      "index": 43,
+      "key": "customization_material_42",
+      "materialName": "default_04_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": true,
+      "uiLiveryIconKey": "ui_customization_4_livery_1",
+      "color": {
+        "r": 40,
+        "g": 58,
+        "b": 79,
+        "a": 255,
+        "hex": "#283a4f"
+      }
+    },
+    "customization_material_43": {
+      "index": 44,
+      "key": "customization_material_43",
+      "materialName": "default_04_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": true,
+      "uiLiveryIconKey": "ui_customization_4_livery_2",
+      "color": {
+        "r": 140,
+        "g": 198,
+        "b": 61,
+        "a": 255,
+        "hex": "#8cc63d"
+      }
+    },
+    "customization_material_44": {
+      "index": 45,
+      "key": "customization_material_44",
+      "materialName": "default_04_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": true,
+      "uiLiveryIconKey": "ui_customization_4_livery_3",
+      "color": {
+        "r": 179,
+        "g": 216,
+        "b": 204,
+        "a": 255,
+        "hex": "#b3d8cc"
+      }
+    },
+    "customization_material_45": {
+      "index": 46,
+      "key": "customization_material_45",
+      "materialName": "default_04_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": true,
+      "uiLiveryIconKey": "ui_customization_4_livery_4",
+      "color": {
+        "r": 230,
+        "g": 50,
+        "b": 1,
+        "a": 255,
+        "hex": "#e63201"
+      }
+    },
+    "customization_material_46": {
+      "index": 47,
+      "key": "customization_material_46",
+      "materialName": "default_04_cc",
+      "type": "livery",
+      "isLivery": true,
+      "isLogo": false,
+      "isBlockedByPROS": true,
+      "uiLiveryIconKey": "ui_customization_4_livery_5",
+      "color": {
+        "r": 48,
+        "g": 53,
+        "b": 39,
+        "a": 255,
+        "hex": "#303527"
+      }
+    },
+    "customization_material_logo_00": {
+      "index": 48,
+      "key": "customization_material_logo_00",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 166,
+        "g": 7,
+        "b": 7,
+        "a": 255,
+        "hex": "#a60707"
+      }
+    },
+    "customization_material_logo_01": {
+      "index": 49,
+      "key": "customization_material_logo_01",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 255,
+        "g": 127,
+        "b": 122,
+        "a": 255,
+        "hex": "#ff7f7a"
+      }
+    },
+    "customization_material_logo_02": {
+      "index": 50,
+      "key": "customization_material_logo_02",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 133,
+        "g": 111,
+        "b": 0,
+        "a": 255,
+        "hex": "#856f00"
+      }
+    },
+    "customization_material_logo_03": {
+      "index": 51,
+      "key": "customization_material_logo_03",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 255,
+        "g": 224,
+        "b": 66,
+        "a": 255,
+        "hex": "#ffe042"
+      }
+    },
+    "customization_material_logo_04": {
+      "index": 52,
+      "key": "customization_material_logo_04",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 31,
+        "g": 6,
+        "b": 112,
+        "a": 255,
+        "hex": "#1f0670"
+      }
+    },
+    "customization_material_logo_05": {
+      "index": 53,
+      "key": "customization_material_logo_05",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 134,
+        "g": 109,
+        "b": 215,
+        "a": 255,
+        "hex": "#866dd7"
+      }
+    },
+    "customization_material_logo_06": {
+      "index": 54,
+      "key": "customization_material_logo_06",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 22,
+        "g": 112,
+        "b": 22,
+        "a": 255,
+        "hex": "#167016"
+      }
+    },
+    "customization_material_logo_07": {
+      "index": 55,
+      "key": "customization_material_logo_07",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 102,
+        "g": 229,
+        "b": 102,
+        "a": 255,
+        "hex": "#66e566"
+      }
+    },
+    "customization_material_logo_08": {
+      "index": 56,
+      "key": "customization_material_logo_08",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 143,
+        "g": 78,
+        "b": 29,
+        "a": 255,
+        "hex": "#8f4e1d"
+      }
+    },
+    "customization_material_logo_09": {
+      "index": 57,
+      "key": "customization_material_logo_09",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 255,
+        "g": 177,
+        "b": 113,
+        "a": 255,
+        "hex": "#ffb171"
+      }
+    },
+    "customization_material_logo_10": {
+      "index": 58,
+      "key": "customization_material_logo_10",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 163,
+        "g": 71,
+        "b": 0,
+        "a": 255,
+        "hex": "#a34700"
+      }
+    },
+    "customization_material_logo_11": {
+      "index": 59,
+      "key": "customization_material_logo_11",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 255,
+        "g": 177,
+        "b": 1,
+        "a": 255,
+        "hex": "#ffb101"
+      }
+    },
+    "customization_material_logo_12": {
+      "index": 60,
+      "key": "customization_material_logo_12",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 150,
+        "g": 38,
+        "b": 102,
+        "a": 255,
+        "hex": "#962666"
+      }
+    },
+    "customization_material_logo_13": {
+      "index": 61,
+      "key": "customization_material_logo_13",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 255,
+        "g": 158,
+        "b": 223,
+        "a": 255,
+        "hex": "#ff9edf"
+      }
+    },
+    "customization_material_logo_14": {
+      "index": 62,
+      "key": "customization_material_logo_14",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 33,
+        "g": 130,
+        "b": 130,
+        "a": 255,
+        "hex": "#218282"
+      }
+    },
+    "customization_material_logo_15": {
+      "index": 63,
+      "key": "customization_material_logo_15",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 163,
+        "g": 255,
+        "b": 246,
+        "a": 255,
+        "hex": "#a3fff6"
+      }
+    },
+    "customization_material_logo_16": {
+      "index": 64,
+      "key": "customization_material_logo_16",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 94,
+        "g": 143,
+        "b": 4,
+        "a": 255,
+        "hex": "#5e8f04"
+      }
+    },
+    "customization_material_logo_17": {
+      "index": 65,
+      "key": "customization_material_logo_17",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 200,
+        "g": 255,
+        "b": 122,
+        "a": 255,
+        "hex": "#c8ff7a"
+      }
+    },
+    "customization_material_logo_18": {
+      "index": 66,
+      "key": "customization_material_logo_18",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 100,
+        "g": 0,
+        "b": 133,
+        "a": 255,
+        "hex": "#640085"
+      }
+    },
+    "customization_material_logo_19": {
+      "index": 67,
+      "key": "customization_material_logo_19",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 208,
+        "g": 66,
+        "b": 255,
+        "a": 255,
+        "hex": "#d042ff"
+      }
+    },
+    "customization_material_logo_20": {
+      "index": 68,
+      "key": "customization_material_logo_20",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 73,
+        "g": 73,
+        "b": 73,
+        "a": 255,
+        "hex": "#494949"
+      }
+    },
+    "customization_material_logo_21": {
+      "index": 69,
+      "key": "customization_material_logo_21",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 192,
+        "g": 192,
+        "b": 192,
+        "a": 255,
+        "hex": "#c0c0c0"
+      }
+    },
+    "customization_material_logo_22": {
+      "index": 70,
+      "key": "customization_material_logo_22",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 158,
+        "g": 146,
+        "b": 9,
+        "a": 255,
+        "hex": "#9e9209"
+      }
+    },
+    "customization_material_logo_23": {
+      "index": 71,
+      "key": "customization_material_logo_23",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 158,
+        "a": 255,
+        "hex": "#ffff9e"
+      }
+    },
+    "customization_material_logo_24": {
+      "index": 72,
+      "key": "customization_material_logo_24",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 45,
+        "g": 45,
+        "b": 45,
+        "a": 255,
+        "hex": "#2d2d2d"
+      }
+    },
+    "customization_material_logo_25": {
+      "index": 73,
+      "key": "customization_material_logo_25",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255,
+        "hex": "#ffffff"
+      }
+    },
+    "customization_material_logo_26": {
+      "index": 74,
+      "key": "customization_material_logo_26",
+      "materialName": "default_cc",
+      "type": "logo_color",
+      "isLivery": false,
+      "isLogo": true,
+      "isBlockedByPROS": false,
+      "uiLiveryIconKey": "",
+      "color": {
+        "r": 117,
+        "g": 120,
+        "b": 128,
+        "a": 255,
+        "hex": "#757880"
+      }
+    }
+  },
+  "graffiti_layers": {
+    "LAYER_0": {
+      "index": 0,
+      "regionName": "logo_base",
+      "items": [
+        {
+          "save_key": "bg_05",
+          "uiIcon": "logo_bg_10",
+          "textureName": "bg_01"
+        },
+        {
+          "save_key": "bg_07",
+          "uiIcon": "logo_bg_2",
+          "textureName": "bg_02"
+        },
+        {
+          "save_key": "bg_08",
+          "uiIcon": "logo_bg_7",
+          "textureName": "bg_03"
+        },
+        {
+          "save_key": "bg_10",
+          "uiIcon": "logo_bg_1",
+          "textureName": "bg_04"
+        },
+        {
+          "save_key": "bg_11",
+          "uiIcon": "logo_bg_8",
+          "textureName": "bg_05"
+        },
+        {
+          "save_key": "bg_06",
+          "uiIcon": "logo_bg_9",
+          "textureName": "bg_06"
+        },
+        {
+          "save_key": "bg_01",
+          "uiIcon": "logo_bg_3",
+          "textureName": "bg_07"
+        },
+        {
+          "save_key": "bg_02",
+          "uiIcon": "logo_bg_6",
+          "textureName": "bg_08"
+        },
+        {
+          "save_key": "bg_03",
+          "uiIcon": "logo_bg_5",
+          "textureName": "bg_09"
+        },
+        {
+          "save_key": "bg_04",
+          "uiIcon": "logo_bg_4",
+          "textureName": "bg_10"
+        },
+        {
+          "save_key": "bg_09",
+          "uiIcon": "logo_bg_11",
+          "textureName": "bg_11"
+        },
+        {
+          "save_key": "bg_12",
+          "uiIcon": "logo_bg_12",
+          "textureName": "bg_12"
+        },
+        {
+          "save_key": "Empty",
+          "uiIcon": "logo_bg_none",
+          "textureName": "empty"
+        }
+      ]
+    },
+    "LAYER_1": {
+      "index": 1,
+      "regionName": "logo",
+      "items": [
+        {
+          "save_key": "cone_01",
+          "uiIcon": "logo_30",
+          "textureName": "cone_01"
+        },
+        {
+          "save_key": "tunnel_01",
+          "uiIcon": "logo_22",
+          "textureName": "tunnel_01"
+        },
+        {
+          "save_key": "crane_02",
+          "uiIcon": "logo_28",
+          "textureName": "crane_02"
+        },
+        {
+          "save_key": "compas_01",
+          "uiIcon": "logo_11",
+          "textureName": "compas_01"
+        },
+        {
+          "save_key": "dozer_01",
+          "uiIcon": "logo_5",
+          "textureName": "dozer_01"
+        },
+        {
+          "save_key": "car_01",
+          "uiIcon": "logo_7",
+          "textureName": "car_01"
+        },
+        {
+          "save_key": "compas_02",
+          "uiIcon": "logo_10",
+          "textureName": "compas_02"
+        },
+        {
+          "save_key": "compas_03",
+          "uiIcon": "logo_15",
+          "textureName": "compas_03"
+        },
+        {
+          "save_key": "concrete_01",
+          "uiIcon": "logo_1",
+          "textureName": "concrete_01"
+        },
+        {
+          "save_key": "crane_01",
+          "uiIcon": "logo_6",
+          "textureName": "crane_01"
+        },
+        {
+          "save_key": "desert_01",
+          "uiIcon": "logo_23",
+          "textureName": "desert_01"
+        },
+        {
+          "save_key": "drop_01",
+          "uiIcon": "logo_2",
+          "textureName": "drop_01"
+        },
+        {
+          "save_key": "flame_01",
+          "uiIcon": "logo_27",
+          "textureName": "flame_01"
+        },
+        {
+          "save_key": "forest_01",
+          "uiIcon": "logo_20",
+          "textureName": "forest_01"
+        },
+        {
+          "save_key": "forest_02",
+          "uiIcon": "logo_4",
+          "textureName": "forest_02"
+        },
+        {
+          "save_key": "forest_03",
+          "uiIcon": "logo_21",
+          "textureName": "forest_03"
+        },
+        {
+          "save_key": "hand_01",
+          "uiIcon": "logo_32",
+          "textureName": "hand_01"
+        },
+        {
+          "save_key": "hel_01",
+          "uiIcon": "logo_3",
+          "textureName": "hel_01"
+        },
+        {
+          "save_key": "jerrycan_01",
+          "uiIcon": "logo_18",
+          "textureName": "jerrycan_01"
+        },
+        {
+          "save_key": "key_01",
+          "uiIcon": "logo_25",
+          "textureName": "key_01"
+        },
+        {
+          "save_key": "mountains_01",
+          "uiIcon": "logo_19",
+          "textureName": "mountains_01"
+        },
+        {
+          "save_key": "radio_01",
+          "uiIcon": "logo_8",
+          "textureName": "radio_01"
+        },
+        {
+          "save_key": "roller_01",
+          "uiIcon": "logo_33",
+          "textureName": "roller_01"
+        },
+        {
+          "save_key": "tools_01",
+          "uiIcon": "logo_9",
+          "textureName": "tools_01"
+        },
+        {
+          "save_key": "tools_02",
+          "uiIcon": "logo_24",
+          "textureName": "tools_02"
+        },
+        {
+          "save_key": "tow_01",
+          "uiIcon": "logo_12",
+          "textureName": "tow_01"
+        },
+        {
+          "save_key": "truck_01",
+          "uiIcon": "logo_31",
+          "textureName": "truck_01"
+        },
+        {
+          "save_key": "binoculars_01",
+          "uiIcon": "logo_16",
+          "textureName": "binoculars_01"
+        },
+        {
+          "save_key": "binoculars_02",
+          "uiIcon": "logo_17",
+          "textureName": "binoculars_02"
+        },
+        {
+          "save_key": "arrow_01",
+          "uiIcon": "logo_29",
+          "textureName": "arrow_01"
+        },
+        {
+          "save_key": "axe_01",
+          "uiIcon": "logo_14",
+          "textureName": "axe_01"
+        },
+        {
+          "save_key": "axe_02",
+          "uiIcon": "logo_13",
+          "textureName": "axe_02"
+        },
+        {
+          "save_key": "barrel_01",
+          "uiIcon": "logo_26",
+          "textureName": "barrel_01"
+        },
+        {
+          "save_key": "Empty",
+          "uiIcon": "logo_none",
+          "textureName": "empty"
+        },
+        {
+          "save_key": "docked_01",
+          "uiIcon": "logo_34",
+          "textureName": "docked_01"
+        }
+      ]
+    }
+  },
+  "texture_assets": [
+    "ui_customization_2_livery_1",
+    "ui_customization_2_livery_2",
+    "ui_customization_2_livery_3",
+    "ui_customization_2_livery_4",
+    "ui_customization_2_livery_5",
+    "ui_customization_3_livery_1",
+    "ui_customization_3_livery_2",
+    "ui_customization_3_livery_3",
+    "ui_customization_3_livery_4",
+    "ui_customization_3_livery_5",
+    "ui_customization_4_livery_1",
+    "ui_customization_4_livery_2",
+    "ui_customization_4_livery_3",
+    "ui_customization_4_livery_4",
+    "ui_customization_4_livery_5",
+    "ui_customization_input_field",
+    "ui_customization_input_widget_bg",
+    "ui_customization_livery_1",
+    "ui_customization_livery_2",
+    "ui_customization_livery_3",
+    "ui_customization_livery_4",
+    "ui_customization_livery_5",
+    "ui_customization_logo_bg_none",
+    "ui_customization_logo_selection_bg",
+    "ui_customization_pallete_selection_corner"
+  ],
+  "last_pak_mtime": 1796643955.1419277
+}

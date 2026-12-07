@@ -1,0 +1,34 @@
+{
+  "generated": "2026-12-07",
+  "service_tokens": {
+    "label": "Service Tokens",
+    "texture": "ui_resourses_recovery_icon",
+    "max": 9999
+  },
+  "resources": [
+    {
+      "label": "Logs",
+      "save_index": 4,
+      "texture": "ui_resourses_logs_icon",
+      "max": 999999
+    },
+    {
+      "label": "Steel Beams",
+      "save_index": 5,
+      "texture": "ui_steel_beams_s",
+      "max": 999999
+    },
+    {
+      "label": "Concrete Slabs",
+      "save_index": 6,
+      "texture": "ui_resourses_concrete_icon",
+      "max": 9999
+    },
+    {
+      "label": "Steel Pipes",
+      "save_index": 7,
+      "texture": "ui_resourses_pipes_icon",
+      "max": 999999
+    }
+  ]
+}

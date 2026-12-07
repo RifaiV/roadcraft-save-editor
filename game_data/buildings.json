@@ -1,0 +1,2217 @@
+{
+  "generated": "2026-12-07",
+  "levels": {
+    "rb_map_01_storm_preparation": [
+      {
+        "name": "|x|scene_setttings__roadbuilder_scene_settings_prefab__objective_items__Objective_3_reach_the_FOB__objective_03_building_facility_FOB_prefab",
+        "libName": "objective_03_building_facility_FOB",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_fob_108x108"
+      },
+      {
+        "name": "|x|scene_art__building_wooden_road_prefab",
+        "libName": "building_wooden_road",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      }
+    ],
+    "rb_map_02_storm_aftermath": [
+      {
+        "name": "|x|map_02_building_fob_prefab",
+        "libName": "map_02_building_fob",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|scene_setttings__roadbuilder_scene_settings_prefab__objective_items__Additional_Objectives__objective_03_building_facility_FOB_prefab",
+        "libName": "objective_03_building_facility_FOB",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_fob_108x108"
+      },
+      {
+        "name": "|x|scene_setttings__roadbuilder_scene_settings_prefab__objective_items__Objective_5__map_02_building_power_station_prefab",
+        "libName": "map_02_building_power_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|scene_setttings__roadbuilder_scene_settings_prefab__objective_items__Objective_8__map_02_building_recycling_prefab",
+        "libName": "map_02_building_recycling",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|scene_art__building_wooden_road_prefab",
+        "libName": "building_wooden_road",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|scene_design__building_quarry_prefab",
+        "libName": "building_quarry",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_quarry_108x108"
+      }
+    ],
+    "rb_map_03_incommunicado": [
+      {
+        "name": "|x|Objectives__Goal_2__TASK_22_Send_a_convoy_to_fix_the_radio_tower__map_03_building_radio_tower_04_plan_prefab",
+        "libName": "map_03_building_radio_tower_04",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_radio_tower_108x108"
+      },
+      {
+        "name": "|x|Objectives__Goal_2__TASK_2_Set_up_the_highland_base__building_fob_prefab",
+        "libName": "building_fob",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_fob_108x108"
+      },
+      {
+        "name": "|x|map_03_building_fob_3rd_plan_prefab",
+        "libName": "map_03_building_fob_3rd",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|map_03_building_power_station_plan_prefab",
+        "libName": "map_03_building_power_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|map_03_building_power_station_plan_prefab_1",
+        "libName": "map_03_building_power_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|map_03_building_radio_tower_02_plan_prefab",
+        "libName": "map_03_building_radio_tower_02",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_radio_tower_108x108"
+      },
+      {
+        "name": "|x|map_03_building_radio_tower_03_plan_prefab",
+        "libName": "map_03_building_radio_tower_03",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_radio_tower_108x108"
+      },
+      {
+        "name": "|x|map_03_building_recycling_2_plan_prefab",
+        "libName": "map_03_building_recycling_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|map_03_building_recycling_3_plan_prefab",
+        "libName": "map_03_building_recycling_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_concrete_plant_108x108"
+      },
+      {
+        "name": "|x|map_03_building_recycling_plan_prefab",
+        "libName": "map_03_building_recycling",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|map_03_building_store_prefab",
+        "libName": "map_03_building_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_construction_depot_108x108"
+      }
+    ],
+    "rb_map_04_salt_mines": [
+      {
+        "name": "|x|objective_items__Objective_14__map_04_building_power_station_prefab",
+        "libName": "map_04_building_power_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|objective_items__Objective_14__map_04_building_power_substation_prefab_1",
+        "libName": "map_04_building_power_substation",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|objective_items__Objective_14__map_04_building_power_substation_prefab_2",
+        "libName": "map_04_building_power_substation",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|objective_items__Objective_17__map_04_building_recycling_pipe_rail_prefab",
+        "libName": "map_04_building_recycling_pipe_rail",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|objective_items__Objective_2__map_04_building_recycling_pipe_1_plan_prefab",
+        "libName": "map_04_building_recycling_pipe_1",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|objective_items__Objective_4__map_04_building_recycling_beams_1_plan_prefab",
+        "libName": "map_04_building_recycling_beams_1",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|objective_items__Objective_6__map_04_building_recycling_concrete_prefab",
+        "libName": "map_04_building_recycling_concrete",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_concrete_plant_108x108"
+      },
+      {
+        "name": "|x|objective_items__Objective_9__map_04_building_fob_3_plan_prefab",
+        "libName": "map_04_building_fob_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|scene_design__building_quarry_prefab",
+        "libName": "building_quarry",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_quarry_108x108"
+      },
+      {
+        "name": "|x|side_objective_items__Side_8__map_04_building_fob_2_prefab",
+        "libName": "map_04_building_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      }
+    ],
+    "rb_map_05_dam_break": [
+      {
+        "name": "|x|Building_interactive__map_05_building_dam_old_plan_prefab",
+        "libName": "map_05_building_dam_old",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_fisherman_island_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_05_building_fob_2_prefab",
+        "libName": "map_05_building_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_05_building_fob_3_prefab",
+        "libName": "map_05_building_fob_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_05_building_hermit_dam_plan_prefab",
+        "libName": "map_05_building_hermit_dam",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_fob_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_05_building_power_railway_prefab",
+        "libName": "map_05_building_power_railway",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_05_building_pumping_station_plan_prefab",
+        "libName": "map_05_building_pumping_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_05_building_recycling_concrete_plate_prefab",
+        "libName": "map_05_building_recycling_concrete_plate",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_05_building_recycling_steel_pipes_prefab",
+        "libName": "map_05_building_recycling_steel_pipes",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_05_building_warehouse_concrete_plan_prefab",
+        "libName": "map_05_building_warehouse_concrete",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_storage_108x108"
+      }
+    ],
+    "rb_map_06_sinkholes": [
+      {
+        "name": "|x|Main_Objectives__Objective_10__map_06_building_power_station_prefab",
+        "libName": "map_06_building_power_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_11__map_06_building_recycling_concrete_plan_prefab",
+        "libName": "map_06_building_recycling_concrete",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_concrete_plant_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_12__map_06_building_canal_plan_prefab",
+        "libName": "map_06_building_canal",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_dam_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_13__map_06_building_fob_2_prefab",
+        "libName": "map_06_building_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_15__map_06_building_radio_tower_plan_prefab",
+        "libName": "map_06_building_radio_tower",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_radio_tower_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_17__map_06_building_recycling_pipe_prefab",
+        "libName": "map_06_building_recycling_pipe",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_19__map_06_building_oil_station_4_prefab",
+        "libName": "map_06_building_oil_station_4",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gasgolder_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_19__map_06_building_port_oil_terminal_plan_prefab",
+        "libName": "map_06_building_port_oil_terminal",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_2__map_06_building_fob_prefab",
+        "libName": "map_06_building_fob",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_21__map_06_building_oil_station_2_plan_prefab",
+        "libName": "map_06_building_oil_station_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gasgolder_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_22__map_06_building_oil_station_plan_prefab",
+        "libName": "map_06_building_oil_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gasgolder_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_25__map_06_building_power_station_beam_plan_prefab",
+        "libName": "map_06_building_power_station_beam",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_25__map_06_building_recycling_beam_prefab",
+        "libName": "map_06_building_recycling_beam",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_26__map_06_building_oil_station_3_plan_prefab",
+        "libName": "map_06_building_oil_station_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gasgolder_108x108"
+      },
+      {
+        "name": "|x|Main_Objectives__Objective_28__map_06_building_fob_3_prefab",
+        "libName": "map_06_building_fob_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Side_Objectives__Side_4__map_06_building_store_prefab",
+        "libName": "map_06_building_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_construction_depot_108x108"
+      },
+      {
+        "name": "|x|scene_design__building_quarry_prefab",
+        "libName": "building_quarry",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_quarry_108x108"
+      }
+    ],
+    "rb_map_07_rail_failure": [
+      {
+        "name": "|x|Building_interactive__map_07_building_chemical_warehouse_plan_prefab_31",
+        "libName": "map_07_building_chemical_warehouse",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_storage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_07_building_fob_2_prefab",
+        "libName": "map_07_building_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_07_building_fob_3_plan_prefab",
+        "libName": "map_07_building_fob_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_07_building_fob_prefab",
+        "libName": "map_07_building_fob",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_07_building_recycling_2_prefab",
+        "libName": "map_07_building_recycling_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_07_building_recycling_3_concrete_plan_prefab",
+        "libName": "map_07_building_recycling_3_concrete",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_07_building_store_prefab",
+        "libName": "map_07_building_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_construction_depot_108x108"
+      },
+      {
+        "name": "|x|scene_art__building_wooden_road_prefab",
+        "libName": "building_wooden_road",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      }
+    ],
+    "rb_map_08_contamination": [
+      {
+        "name": "|x|Buildings_Interactive__map_08_building_drilling_rig_plan_prefab",
+        "libName": "map_08_building_drilling_rig",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_drilling_rig_108x108"
+      },
+      {
+        "name": "|x|Buildings_Interactive__map_08_building_fob_2_prefab",
+        "libName": "map_08_building_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Buildings_Interactive__map_08_building_fob_3_prefab",
+        "libName": "map_08_building_fob_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Buildings_Interactive__map_08_building_fob_prefab",
+        "libName": "map_08_building_fob",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Buildings_Interactive__map_08_building_power_station_2_prefab",
+        "libName": "map_08_building_power_station_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Buildings_Interactive__map_08_building_recycling_PIPE_prefab",
+        "libName": "map_08_building_recycling_PIPE",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Buildings_Interactive__map_08_building_store_prefab",
+        "libName": "map_08_building_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_construction_depot_108x108"
+      },
+      {
+        "name": "|x|SideTasks__Side_Down_Of_The_Electricity__map_03_building_pole_power_01_plan_prefab",
+        "libName": "map_03_building_pole_power_01",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_powerline_108x108"
+      }
+    ],
+    "rb_map_09_sand_storm": [
+      {
+        "name": "|x|side_1_bring_pumps_for_oil__map_09_building_warehouse_03_prefab",
+        "libName": "map_09_building_warehouse_03",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_storage_108x108"
+      },
+      {
+        "name": "|x|side_1_bring_pumps_for_oil__map_09_building_warehouse_04_prefab",
+        "libName": "map_09_building_warehouse_04",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_oil_pump_108x108"
+      },
+      {
+        "name": "|x|side_5_filters_for_oil__map_09_building_store_prefab",
+        "libName": "map_09_building_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_construction_depot_108x108"
+      },
+      {
+        "name": "|x|task_10_fix_substation_fob__map_09_building_power_substation_prefab",
+        "libName": "map_09_building_power_substation",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|task_13_replace_broken_panels__map_09_building_power_station_prefab",
+        "libName": "map_09_building_power_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_solar_station_108x108"
+      },
+      {
+        "name": "|x|task_14_connect_substation__map_09_building_distrib_substation_plan_prefab",
+        "libName": "map_09_building_distrib_substation",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|task_20_repair_sttf_substation__building_power_station_02_construction_wo_ui_plan_prefab",
+        "libName": "building_power_station_02_construction_wo_ui",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|task_21_send_pannels_to_fob_2__map_09_building_transition_port_prefab",
+        "libName": "map_09_building_transition_port",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_river_terminal_108x108"
+      },
+      {
+        "name": "|x|task_26_repair_sttf_step_1__map_09_building_sttf_plan_prefab",
+        "libName": "map_09_building_sttf",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_solar_lab_108x108"
+      },
+      {
+        "name": "|x|task_3_restore_concrete_plant__map_09_building_recycling_3_prefab",
+        "libName": "map_09_building_recycling_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_concrete_plant_108x108"
+      },
+      {
+        "name": "|x|task_4_restore_metal_plant__map_09_building_recycling_2_prefab",
+        "libName": "map_09_building_recycling_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|task_4_restore_metal_plant__map_09_building_recycling_prefab",
+        "libName": "map_09_building_recycling",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|task_8_fix_substation_bc__map_09_building_power_substation_2_plan_prefab",
+        "libName": "map_09_building_power_substation_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|task_9_fob_2__map_09_building_fob_2_plan_prefab",
+        "libName": "map_09_building_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      }
+    ],
+    "rb_map_10_geothermal": [
+      {
+        "name": "|x|Building_interactive__building_electric_pole_plan_prefab_28",
+        "libName": "building_electric_pole",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_10_building_fob_2_prefab",
+        "libName": "map_10_building_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_10_building_fob_3_plan_prefab",
+        "libName": "map_10_building_fob_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_10_building_fob_4_prefab",
+        "libName": "map_10_building_fob_4",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_10_building_geodesic_01_prefab",
+        "libName": "map_10_building_geodesic_01",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_geyser_research_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_10_building_power_station_prefab",
+        "libName": "map_10_building_power_station",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_10_building_radio_01_plan_prefab",
+        "libName": "map_10_building_radio_01",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_radio_tower_108x108"
+      },
+      {
+        "name": "|x|Building_interactive__map_10_building_recycling_steel_pipes_prefab",
+        "libName": "map_10_building_recycling_steel_pipes",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      }
+    ],
+    "rb_map_11_spring_renewal": [
+      {
+        "name": "|x|Objectives__Objective003_Quarry__objective003_map_11_building_quarry_prefab_2",
+        "libName": "map_11_building_quarry_prefab_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_quarry_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective00_FOB1_PipeFactory__objective00_fbt_building_map_11_fob_1_prefab",
+        "libName": "objective00_fbt_building_map_11_fob_1",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_fob_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective12_ReinforcePort__objective12_fbt_building_map_11_store_prefab",
+        "libName": "objective12_fbt_building_map_11_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_storage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective14_ConstructSawmill__fbt_building_pg_lumber_mill_01_ghost_prefab",
+        "libName": "fbt_building_pg_lumber_mill_01_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective17_ConcretePlant__fbt_building_fg_plant_08_ghost_prefab",
+        "libName": "fbt_building_fg_plant_08_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective17_ConcretePlant__fbt_building_refill_plant_08_prefab",
+        "libName": "fbt_building_refill_plant_08",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gas_station_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective18_PowerPlant__map_11_building_powerplant_generic_electricity_prefab",
+        "libName": "map_11_building_powerplant_generic_electricity",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective18_PowerPlant__objective18_building_generic_electricity_prefab",
+        "libName": "objective18_building_generic_electricity",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective1921_Electricity_Farm2__objective1921_building_generic_electricity_prefab",
+        "libName": "objective1921_building_generic_electricity",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective219_PipePlant__objective219_fbt_building_map_11_recycling_pipe_prefab",
+        "libName": "objective219_fbt_building_map_11_recycling_pipe",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective23_FOB2_RailwayStation__fbt_building_map_11_fob_3_prefab",
+        "libName": "fbt_building_map_11_fob_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective23_FOB2_RailwayStation__fbt_building_refill_plant_08_prefab_1",
+        "libName": "fbt_building_refill_plant_08",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gas_station_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective25_MetalBeamPlant__fbt_building_pfg_metall_plant_04_ghost_prefab",
+        "libName": "fbt_building_pfg_metall_plant_04_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective27_FOB3_City__objective27_fbt_building_map_11_fob_2_prefab",
+        "libName": "objective27_fbt_building_map_11_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_fob_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective291_GhostBuilding_Medium__fbt_building_pg_dutch_house04b_ghost_prefab",
+        "libName": "fbt_building_pg_dutch_house04b_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective292_GhostBuilding_Medium2__fbt_building_fg_dutch_house04b_ghost_prefab",
+        "libName": "fbt_building_fg_dutch_house04b_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective293_GhostBuilding_Big__fbt_building_pfg_dutch_house03b_02_ghost_prefab",
+        "libName": "fbt_building_pfg_dutch_house03b_02_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective294_GhostBuilding_Big2__fbt_building_pfg_dutch_house03b_ghost_prefab",
+        "libName": "fbt_building_pfg_dutch_house03b_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective29_GhostBuilding_Small__fbt_building_g_dutch_house05b_ghost_prefab",
+        "libName": "fbt_building_g_dutch_house05b_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Quarry__map_11_building_quarry_prefab_3",
+        "libName": "map_11_building_quarry",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_quarry_108x108"
+      }
+    ],
+    "rb_map_12_autumn_finds": [
+      {
+        "name": "|x|Objectives__Objective11_BuildInfrastructure__fbt_building_gh_fuel_storage_can_02_prefab",
+        "libName": "fbt_building_gh_fuel_storage_can_02",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gasgolder_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective11_BuildInfrastructure__fbt_building_gh_oil_derrick_prefab",
+        "libName": "fbt_building_gh_oil_derrick",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_drilling_rig_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective17_ConstructBeamPlant__map_12_building_recycling_beam_prefab",
+        "libName": "map_12_building_recycling_beam",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective21_Lighthouse__map_12_building_lighthouse_prefab",
+        "libName": "map_12_building_lighthouse",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective22_FOB2__map_12_building_fob_2_prefab_prefab",
+        "libName": "map_12_building_fob_2_prefab",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gas_station_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective262_ConstructSawmill__fbt_building_gh_lumber_mill_01_prefab",
+        "libName": "fbt_building_gh_lumber_mill_01",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective26_ConstructConcretePlant__fbt_building_gh_plant_08_prefab",
+        "libName": "fbt_building_gh_plant_08",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_concrete_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective26_ConstructConcretePlant__map_12_building_recycling_concrete_prefab",
+        "libName": "map_12_building_recycling_concrete",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_concrete_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective271_FOB3__map_12_building_fob_3_prefab_prefab",
+        "libName": "map_12_building_fob_3_prefab",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_gas_station_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective283_PipePlant__map_12_building_recycling_pipe_prefab",
+        "libName": "map_12_building_recycling_pipe",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective28_Port__map_12_building_store_prefab",
+        "libName": "map_12_building_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_construction_depot_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective41_TutorialDemolitionFOB__fob_fbt_building_dm_us06_16_01_v2_prefab",
+        "libName": "fob_fbt_building_dm_us06_16_01_v2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_fob_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective42_TutorialDemolitionTown1__town1_fbt_building_dm_country_01_b_04_prefab",
+        "libName": "town1_fbt_building_dm_country_01_b_04",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective43_TutorialDemolitionTown2__town2_fbt_building_dm_country_01_a_03_prefab",
+        "libName": "town2_fbt_building_dm_country_01_a_03",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective44_TutorialDemolitionTown3__town3_fbt_building_dh_us06_15_04_prefab",
+        "libName": "town3_fbt_building_dh_us06_15_04",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective45_TutorialDemolitionTown4__town4_fbt_building_dh_us06_06_03_prefab",
+        "libName": "town4_fbt_building_dh_us06_06_03",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective46_TutorialDemolitionTown5__town5_fbt_building_dh_country_05_03_prefab",
+        "libName": "town5_fbt_building_dh_country_05_03",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      }
+    ],
+    "rb_map_13_summer_drought": [
+      {
+        "name": "|x|Objectives__Objective11_WaterProblems__map_13_building_water_pump_prefab",
+        "libName": "map_13_building_water_pump",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective12_FOB1__map_13_building_fob_1_prefab",
+        "libName": "map_13_building_fob_1",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective14_Tower4__tower4_fbt_building_dh_cell_tower_ruin_v2_prefab",
+        "libName": "tower4_fbt_building_dh_cell_tower_ruin_v2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective15_Tower3__tower3_fbt_building_dh_cell_tower_ruin_v2_prefab",
+        "libName": "tower3_fbt_building_dh_cell_tower_ruin_v2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective19_ConstructBeam__map_13_building_recycling_beam_prefab",
+        "libName": "map_13_building_recycling_beam",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective21_ConstructConcrete__map_13_building_recycling_concrete_prefab",
+        "libName": "map_13_building_recycling_concrete",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_concrete_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective23_PowerPlant__map_13_building_power_plant_prefab",
+        "libName": "map_13_building_power_plant",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective27_ElectricityFOB2__map_13_building_fob_2_prefab",
+        "libName": "map_13_building_fob_2",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective27_ElectricityFOB2__map_13_building_recycling_pipe_prefab",
+        "libName": "map_13_building_recycling_pipe",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective283_FOB3__map_13_building_fob_3_prefab",
+        "libName": "map_13_building_fob_3",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective35_Store__map_13_building_store_prefab",
+        "libName": "map_13_building_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_construction_depot_108x108"
+      }
+    ],
+    "rb_map_14_sandy_delta": [
+      {
+        "name": "|x|Objectives__Objective11_FOB1__fbt_building_map_14_fob_01_prefab",
+        "libName": "fbt_building_map_14_fob_01",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective14_Tower3__fbt_building_dfg_space_tower_01_ghost_prefab",
+        "libName": "fbt_building_dfg_space_tower_01_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective161_Quarry__building_generic_quarry_prefab_1",
+        "libName": "building_generic_quarry",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_quarry_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective16_ConcretePlant__fbt_building_pg_plant_19_02_ghost_prefab",
+        "libName": "fbt_building_pg_plant_19_02_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective17_Telescope1__fbt_building_dpfg_sc_02_restored_ghost_prefab",
+        "libName": "fbt_building_dpfg_sc_02_restored_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_storage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective181_Shop__fbt_building_map_14_store_prefab",
+        "libName": "fbt_building_map_14_store",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_construction_depot_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective18_BeamPlant__fbt_building_map_14_recycling_beam_prefab",
+        "libName": "fbt_building_map_14_recycling_beam",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_metalworks_plant_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective19_FOB2__fbt_building_map_14_fob_02_prefab",
+        "libName": "fbt_building_map_14_fob_02",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective201_PipePlant__fbt_building_dpfg_factory_africa_03_02_ghost_prefab",
+        "libName": "fbt_building_dpfg_factory_africa_03_02_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective21_FOB3__fbt_building_map_14_fob_03_prefab",
+        "libName": "fbt_building_map_14_fob_03",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": true,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective26_Warehouse1__fbt_building_dpfg_garage_xl_02_ghost_prefab",
+        "libName": "fbt_building_dpfg_garage_xl_02_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective27_Warehouse2__fbt_building_dpfg_plant_16_04_ghost_prefab",
+        "libName": "fbt_building_dpfg_plant_16_04_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective28_Garage__fbt_building_dpfg_garage_service_01_ghost_prefab",
+        "libName": "fbt_building_dpfg_garage_service_01_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_garage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective292_Hardwarestore__fbt_building_dg_hardware_store_02_ghost_prefab",
+        "libName": "fbt_building_dg_hardware_store_02_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_storage_108x108"
+      },
+      {
+        "name": "|x|Objectives__Objective293_CleanWarehouses__fbt_building_g_factory_africa_04_02_ghost_prefab",
+        "libName": "fbt_building_g_factory_africa_04_02_ghost",
+        "isDone": false,
+        "isDiscovered": true,
+        "isPlayerBase": false,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "itemsToBuild": [],
+        "texture": "ui_building_ghost_108x108"
+      }
+    ]
+  }
+}

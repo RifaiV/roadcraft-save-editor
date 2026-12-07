@@ -1,0 +1,103 @@
+{
+  "generated": "2026-12-07",
+  "maps": [
+    {
+      "id": "rb_map_01_storm_preparation",
+      "display_name": "Precipice",
+      "localizedName": "UI_LEVEL_01_NAME",
+      "map_number": 1,
+      "minimap_asset": "ui_storm_preparation_minimap"
+    },
+    {
+      "id": "rb_map_02_storm_aftermath",
+      "display_name": "Aftermath",
+      "localizedName": "UI_LEVEL_02_NAME",
+      "map_number": 2,
+      "minimap_asset": "ui_after_storm_minimap"
+    },
+    {
+      "id": "rb_map_03_incommunicado",
+      "display_name": "Incommunicado",
+      "localizedName": "UI_LEVEL_03_NAME",
+      "map_number": 3,
+      "minimap_asset": "ui_incommunicado_minimap"
+    },
+    {
+      "id": "rb_map_04_salt_mines",
+      "display_name": "Sunken",
+      "localizedName": "UI_LEVEL_04_NAME",
+      "map_number": 4,
+      "minimap_asset": "ui_salt_mines_minimap"
+    },
+    {
+      "id": "rb_map_05_dam_break",
+      "display_name": "Deluge",
+      "localizedName": "UI_LEVEL_05_NAME",
+      "map_number": 5,
+      "minimap_asset": "ui_dam_break_minimap"
+    },
+    {
+      "id": "rb_map_06_sinkholes",
+      "display_name": "Sojourn",
+      "localizedName": "UI_LEVEL_06_NAME",
+      "map_number": 6,
+      "minimap_asset": "ui_sinkholes_minimap"
+    },
+    {
+      "id": "rb_map_07_rail_failure",
+      "display_name": "Contamination",
+      "localizedName": "UI_LEVEL_07_NAME",
+      "map_number": 7,
+      "minimap_asset": "ui_contamination_minimap"
+    },
+    {
+      "id": "rb_map_08_contamination",
+      "display_name": "Washout",
+      "localizedName": "UI_LEVEL_08_NAME",
+      "map_number": 8,
+      "minimap_asset": "ui_washout_minimap_8"
+    },
+    {
+      "id": "rb_map_09_sand_storm",
+      "display_name": "Sandswept",
+      "localizedName": "UI_LEVEL_09_NAME",
+      "map_number": 9,
+      "minimap_asset": "ui_sandstorm_minimap"
+    },
+    {
+      "id": "rb_map_10_geothermal",
+      "display_name": "Kernel",
+      "localizedName": "UI_LEVEL_10_NAME",
+      "map_number": 10,
+      "minimap_asset": "ui_geothermal_minimap"
+    },
+    {
+      "id": "rb_map_11_spring_renewal",
+      "display_name": "Spring Renewal",
+      "localizedName": "UI_LEVEL_11_NAME",
+      "map_number": 11,
+      "minimap_asset": "ui_map11_minimap"
+    },
+    {
+      "id": "rb_map_12_autumn_finds",
+      "display_name": "Autumn Collapse",
+      "localizedName": "UI_LEVEL_12_NAME",
+      "map_number": 12,
+      "minimap_asset": "ui_map12_minimap"
+    },
+    {
+      "id": "rb_map_13_summer_drought",
+      "display_name": "Summer Drought",
+      "localizedName": "UI_LEVEL_13_NAME",
+      "map_number": 13,
+      "minimap_asset": "ui_map13_minimap"
+    },
+    {
+      "id": "rb_map_14_sandy_delta",
+      "display_name": "Oasis Delta",
+      "localizedName": "UI_LEVEL_14_NAME",
+      "map_number": 14,
+      "minimap_asset": "ui_map14_minimap"
+    }
+  ]
+}

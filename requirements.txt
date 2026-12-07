@@ -1,0 +1,10 @@
+# Runtime (GUI & save codec)
+PyQt6>=6.5.0
+lz4>=4.3.0
+
+# Automatic game data & image extraction
+Pillow>=10.0.0
+texture2ddecoder>=1.0.0
+
+# Packaging (scripts/build_exe.py)
+pyinstaller>=6.0.0

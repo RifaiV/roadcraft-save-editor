@@ -1,0 +1,17 @@
+__pycache__/
+build/
+dist/
+*.spec
+*.tmp
+_test_roundtrip.py
+
+# User save data and backups (never commit: contains personal game state and Steam IDs)
+SaveFiles_USERS/
+CompleteSave*
+*.bak
+*.bak_*
+*_fog_of_war
+*_fog_of_war_tile_grid
+*_maps/
+*.restore_tmp
+*.cfg

@@ -1,0 +1,5868 @@
+{
+  "generated": "2026-12-07",
+  "game_ids": {
+    "alces_c400_cargo_res": "ui_veh_alces_c400_sideboard",
+    "alces_c400_concrete_mixer_new": "ui_veh_alces_c400_concrete_mixer",
+    "alces_pl30c": "ui_veh_alces_pl30c_pile_driver",
+    "alces_pl30c_old": "ui_veh_alces_pl30c_pile_driver_old",
+    "aramatsu_bowhead_heavy_dumptruck_new": "ui_veh_icon_aramatsu_bowhead_30t",
+    "aramatsu_crayfish_harvester_new": "ui_veh_aramatsu_crayfish_harvester",
+    "aramatsu_crayfish_wood_grapple_new": "ui_veh_aramatsu_crayfish_wood_grapple",
+    "aramatsu_forester_neo_crane_new": "ui_veh_aramatsu_forester_neo_crane",
+    "aramatsu_forester_neo_forwarder_new": "ui_veh_aramatsu_forester_neo_forwarder",
+    "aramatsu_kite3_stump_mulcher_new": "ui_veh_aramatsu_kite_3_stump_grinder",
+    "aramatsu_r1_asphalt_roller": "ui_veh_aramatsu_r1_asphalt_roller",
+    "arling_120special_paver_new": "ui_veh_arling_roadworks_120_special_asphalt_paver",
+    "arling_750r_roller_new": "ui_veh_icon_arling_roadworks_750r_roller",
+    "armiger_thunder_civilian_new": "ui_veh_icon_armiger__thunder_civil_suv",
+    "armiger_thunder_exp_new": "ui_veh_armiger_thunder_expedition",
+    "armiger_thunder_scout_new": "ui_veh_icon_armiger__thunder_scout",
+    "azov_4317dl_cargo_old": "ui_veh_azov_4317_dl_sideboard_old",
+    "azov_4317dl_cargo_res": "ui_veh_icon_azov_43_17_dl_sideboard",
+    "baikal_5916_crane_old": "ui_veh_baikal_5916_crane_old",
+    "baikal_5916_crane_res": "ui_veh_baikal_5916_crane",
+    "baikal_65206_heavy_dumptruck_old": "ui_veh_baikal_65206_heavy_dump_old",
+    "baikal_65206_heavy_dumptruck_res": "ui_veh_baikal_65206_heavy_dump",
+    "base_5111b_dragline_building_demolisher": "ui_veh_icon_dragline_511b",
+    "base_alces_c400_cargo_res": "ui_veh_alces_c400_sideboard",
+    "base_alces_c400_concrete_mixer_new": "ui_veh_alces_c400_concrete_mixer",
+    "base_alces_pl30c": "ui_veh_alces_pl30c_pile_driver",
+    "base_alces_pl30c_old": "ui_veh_alces_pl30c_pile_driver_old",
+    "base_aramatsu_bowhead_heavy_dumptruck_new": "ui_veh_icon_aramatsu_bowhead_30t",
+    "base_aramatsu_r1_asphalt_roller": "ui_veh_aramatsu_r1_asphalt_roller",
+    "base_arling_120special_paver_new": "ui_veh_arling_roadworks_120_special_asphalt_paver",
+    "base_arling_750r_roller_new": "ui_veh_icon_arling_roadworks_750r_roller",
+    "base_armiger_thunder_civilian_new": "ui_veh_icon_armiger__thunder_civil_suv",
+    "base_armiger_thunder_scout_new": "ui_veh_icon_armiger__thunder_scout",
+    "base_azov_4317dl_cargo_old": "ui_veh_azov_4317_dl_sideboard_old",
+    "base_azov_4317dl_cargo_res": "ui_veh_icon_azov_43_17_dl_sideboard",
+    "base_baikal_5916_crane_old": "ui_veh_baikal_5916_crane_old",
+    "base_baikal_65206_heavy_dumptruck_old": "ui_veh_baikal_65206_heavy_dump_old",
+    "base_baikal_65206_heavy_dumptruck_res": "ui_veh_baikal_65206_heavy_dump",
+    "base_derry_longhorn_hh_heavy_hauler": "ui_veh_derry_longhorn_hh",
+    "base_don_71": "ui_veh_icon_don_72_malamute_scout",
+    "base_don_72malamute_scout_new": "ui_veh_icon_don_72_malamute_scout",
+    "base_dragline_5111b_building_demolisher_old": "ui_veh_icon_dragline_511b_old",
+    "base_ds_135bunker_paver_old": "ui_veh_ds_135_a_bunker_asphalt_paver_old",
+    "base_ds_135bunker_paver_res": "ui_veh_ds_135_a_bunker_asphalt_paver",
+    "base_ds_55katok_roller_old": "ui_veh_icon_ds_55k_katok_asphalt_roller_old",
+    "base_ds_55katok_roller_res": "ui_veh_icon_ds_55k_katok_asphalt_roller",
+    "base_epec_hwc945_heavy_crane_new": "ui_veh_hwc_945_heavy_crane",
+    "base_epec_lt200_dumptruck_new": "ui_veh_icon_epec_lt_200_dump_truck",
+    "base_greenway_ht500_dozer_new": "ui_veh_greenway_ht500_dozer",
+    "base_hollander_mk11_concrete_pumper": "ui_veh_hollander_mk11_concrete_pumper",
+    "base_hollander_mk11_concrete_pumper_old": "ui_veh_hollander_mk11_concrete_pumper_old",
+    "base_khan_lo_strannik_mob_old": "ui_veh_khan_lo_strannik_field_service_vehicle_old",
+    "base_kronenwerk_l34_dozer_old": "ui_veh_kronenwerk_l34_dozer_old",
+    "base_kronenwerk_l34_dozer_res": "ui_veh_kronenwerk_l34_dozer",
+    "base_kronenwerk_l34_forwarder_res": "ui_veh_kronenwerk_l34_forwarder",
+    "base_minuteman_k350_civilian_new": "ui_veh_icon_minuteman_k350_civillian",
+    "base_minuteman_k350_scout_new": "ui_veh_icon_minuteman_k350_scout",
+    "base_minuteman_k370_explorer_res": "ui_veh_icon_minuteman_explorer",
+    "base_mtk_100m_stump_mulcher_old": "ui_veh_mtk_100_m_stump_grinder_old",
+    "base_mtk_md76_harvester_old": "ui_veh_mtk_md76_harvester_old",
+    "base_mtk_md76_wood_grapple_res": "ui_veh_mtk_md76_wood_grapple",
+    "base_mtk_proseka200_forwarder_old": "ui_veh_mtk_proseka_200_forwarder_old",
+    "base_mule_t1_cargo_old": "ui_veh_mule_t1_sideboard_old",
+    "base_mule_t1_cargo_res": "ui_veh_mule_t1_sideboard",
+    "base_mule_t1_utility_new": "ui_veh_mule_t1_rescue",
+    "base_mule_t1_vagrant": "ui_veh_mule_t1_vagrant",
+    "base_nota_allegro_cargo_new": "ui_veh_icon_nota_allegro_personnel_transport",
+    "base_nota_allegro_personnel_new": "ui_veh_icon_nota_allegro_personnel_transport",
+    "base_step_pike_light_transporter_old": "ui_veh_step_39331_pike_light_transporter_old",
+    "base_tayga_6455b_dumptruck_old": "ui_veh_icon_tayga_6455_b_dump_truck_old",
+    "base_tayga_6455b_dumptruck_res": "ui_veh_tayga_6455_b_dumptruck",
+    "base_tree_crusher": "ui_veh_icon_tree_crusher",
+    "base_tree_crusher_old": "ui_veh_icon_tree_crusher_old",
+    "base_tuz_119lynx_mutt": "ui_veh_tuz_119_lynx_scout_mutt",
+    "base_tuz_119lynx_scout_old": "ui_veh_icon_tuz_119_lynx_scout_old",
+    "base_tuz_119lynx_scout_trailer_res": "ui_veh_tuz_119_lynx_scout_trailer",
+    "base_tuz_303karelian_scout_dozer_res": "ui_veh_tuz_303_karelian_scout_sideboard_dozer",
+    "base_tuz_303karelian_scout_old": "ui_veh_icon_tuz_303_karelian_scout_old",
+    "base_voltrack_concrete_mx": "ui_veh_voltrack_concrete_mixer",
+    "base_voltrack_concrete_mx_old": "ui_veh_voltrack_concrete_mixer_old",
+    "base_voron_3327_cargo_old": "ui_veh_voron_3327_sideboard_old",
+    "base_voron_3327_cargo_res": "ui_veh_voron_3327_sideboard",
+    "base_voron_3327_crane_cargo_res": "ui_veh_voron_3327_sideboard_crane",
+    "base_voron_3327_dumptruck_res": "ui_veh_icon_voron_3327_dump_truck",
+    "base_vostok_atm53pioneer_dozer_old": "ui_veh_vostok_atm53_pioneer_dozer_old",
+    "base_vostok_atm53pioneer_dozer_res": "ui_veh_vostok_atm53_pioneer_dozer",
+    "base_vostok_mu97ant_bridgelayer_old": "ui_veh_icon_vostok_mu_97_ant_bridge_layer_old",
+    "base_vostok_tk53krot_cable_layer_old": "ui_veh_icon_vostok_tk_53_krot_trenck_digger_old",
+    "base_wayfarer_gas_semitrailer": "ui_veh_wayfarer_st7050_veh_trailer_gas",
+    "base_wayfarer_oft96_ts_d": "ui_veh_icon_wayfarer_oft96_ts_d",
+    "base_wayfarer_st7050_new": "ui_veh_wayfarer_st7050",
+    "base_wayfarer_st7050_trailer_cargo_ai": "ui_veh_wayfarer_st7050_trailer_sideboard",
+    "base_wayfarer_st7050_trailer_cargo_new": "ui_veh_wayfarer_st7050_trailer_sideboard",
+    "base_wayfarer_st7050_trailer_fridge_new": "ui_veh_wayfarer_st7050_trailer_refregirator",
+    "base_wayfarer_st7050_trailer_fuel_new": "ui_veh_wayfarer_st7050_trailer_fuel",
+    "base_wayfarer_st7050_trailer_tent_new": "ui_veh_wayfarer_st7050_trailer_tent",
+    "base_zikz_605e_heavy_transporter_old": "ui_veh_zikz_605_e_equipment_transporter_old",
+    "base_zikz_605e_mobile_scalper_old": "ui_veh_icon_zikz_605_e_mobile_scalper_old",
+    "base_zikz_605e_mobile_scalper_res": "ui_veh_icon_zikz_605_e_mobile_scalper",
+    "base_zikz_612c_heavy_crane_old": "ui_veh_zikz_612_c_heavy_crane_old",
+    "base_zikz_612c_heavy_crane_res": "ui_veh_zikz_612_c_heavy_crane",
+    "derry_longhorn_4520_res": "ui_veh_icon_derry_longhorn",
+    "derry_longhorn_hh_heavy_hauler": "ui_veh_derry_longhorn_hh",
+    "don_71": "ui_veh_icon_don_72_malamute_scout",
+    "don_72malamute_scout_new": "ui_veh_icon_don_72_malamute_scout",
+    "don_72malamute_scout_trailer_new": "ui_veh_icon_don_72_malamute_scout_w_trailer",
+    "dragline_5111b_building_demolisher_old": "ui_veh_icon_dragline_511b_old",
+    "ds_135bunker_paver_old": "ui_veh_ds_135_a_bunker_asphalt_paver_old",
+    "ds_135bunker_paver_res": "ui_veh_ds_135_a_bunker_asphalt_paver",
+    "ds_55katok_roller_old": "ui_veh_icon_ds_55k_katok_asphalt_roller_old",
+    "ds_55katok_roller_res": "ui_veh_icon_ds_55k_katok_asphalt_roller",
+    "epec_hwc945_heavy_crane_new": "ui_veh_hwc_945_heavy_crane",
+    "epec_lt200_crane_cargo_new": "ui_veh_epec_lt_200_crane_sideboard",
+    "epec_lt200_dumptruck_new": "ui_veh_icon_epec_lt_200_dump_truck",
+    "epec_mag240_magnetic_crane": "ui_veh_mag240_magnetic_crane",
+    "epec_tc305_heavy_crane_grabber_new": "ui_veh_tc_305_tracked_heavy_crane_grabber",
+    "epec_tc305_heavy_crane_new": "ui_veh_tc_305_tracked_heavy_crane",
+    "greenway_740cross_cargo_new": "ui_veh_greenway_740_cross_sideboard",
+    "greenway_740cross_forwarder_new": "ui_veh_greenway_740_cross_forwarder",
+    "greenway_ht500_dozer_new": "ui_veh_greenway_ht500_dozer",
+    "hollander_mk11_concrete_pumper": "ui_veh_hollander_mk11_concrete_pumper",
+    "hollander_mk11_concrete_pumper_old": "ui_veh_hollander_mk11_concrete_pumper_old",
+    "invictus_typea_scout_new": "ui_veh_invictus_typea_scout",
+    "isonzo_m1_service": "ui_veh_isonzo_m1_service",
+    "khan_lo_strannik_mob_old": "ui_veh_khan_lo_strannik_field_service_vehicle_old",
+    "kronenwerk_l34_cargo_dozer_res": "ui_veh_kronenwerk_l34_dozer",
+    "kronenwerk_l34_dozer_old": "ui_veh_kronenwerk_l34_dozer_old",
+    "kronenwerk_l34_dozer_res": "ui_veh_kronenwerk_l34_dozer",
+    "kronenwerk_l34_forwarder_res": "ui_veh_kronenwerk_l34_forwarder",
+    "kronenwerk_l34_trench_digger_res": "ui_veh_icon_hollander_m7_cable_layer",
+    "kronenwerk_l34_wood_grabber_res": "ui_veh_kronenwerk_l34_wood_grabber",
+    "minuteman_k350_civilian_new": "ui_veh_icon_minuteman_k350_civillian",
+    "minuteman_k350_scout_new": "ui_veh_icon_minuteman_k350_scout",
+    "minuteman_k370_explorer_res": "ui_veh_icon_minuteman_explorer",
+    "mtk_100m_stump_mulcher_old": "ui_veh_mtk_100_m_stump_grinder_old",
+    "mtk_100m_stump_mulcher_res": "ui_veh_mtk_100_m_stump_grinder",
+    "mtk_2006_harvester_new": "ui_veh_mtk_2006_harvester",
+    "mtk_md76_harvester_old": "ui_veh_mtk_md76_harvester_old",
+    "mtk_md76_harvester_res": "ui_veh_mtk_md76_harvester",
+    "mtk_md76_wood_grapple_res": "ui_veh_mtk_md76_wood_grapple",
+    "mtk_proseka200_cargo_res": "ui_veh_mtk_proseka_200_sideboard",
+    "mtk_proseka200_forwarder_old": "ui_veh_mtk_proseka_200_forwarder_old",
+    "mtk_proseka200_forwarder_res": "ui_veh_mtk_proseka_200_forwarder",
+    "mule_t1_cargo_old": "ui_veh_mule_t1_sideboard_old",
+    "mule_t1_cargo_res": "ui_veh_mule_t1_sideboard",
+    "mule_t1_crane_cargo_res": "ui_veh_mule_t1_sideboard_crane",
+    "mule_t1_trailblazer": "ui_veh_mule_t1_trailblazer",
+    "mule_t1_utility_new": "ui_veh_mule_t1_rescue",
+    "mule_t1_vagrant": "ui_veh_mule_t1_vagrant",
+    "n_and_s_260gantry_crane_railroad": "ui_veh_newton_and_steig_260_gantry_crane_railroad",
+    "n_and_s_260gantry_crane_railroad_80m": "ui_veh_newton_and_steig_260_gantry_crane_railroad",
+    "n_and_s_700r_tower_crane_railed": "ui_veh_newton_and_steig_700_r_tower_crane_railed",
+    "n_and_s_700s_tower_crane": "ui_veh_newton_and_steig_700_s_tower_crane_stat",
+    "n_and_s_loader20g_crane_grabber": "ui_veh_newton_and_steig_loader_20_g_crane_grabber",
+    "nota_allegro_cargo_new": "ui_veh_icon_nota_allegro_personnel_transport",
+    "nota_allegro_personnel_new": "ui_veh_icon_nota_allegro_personnel_transport",
+    "nota_allegro_slim": "ui_veh_nota_allegro_slim",
+    "step_39331pike_jollier": "ui_veh_step_39331_pike_jollier",
+    "step_pike_light_transporter_old": "ui_veh_step_39331_pike_light_transporter_old",
+    "step_pike_light_transporter_res": "ui_veh_step_39331_pike_light_transporter",
+    "tayga_6455b_bridgelayer_res": "ui_veh_tayga_6455_b_bridge_layer",
+    "tayga_6455b_dumptruck_old": "ui_veh_icon_tayga_6455_b_dump_truck_old",
+    "tayga_6455b_dumptruck_res": "ui_veh_tayga_6455_b_dumptruck",
+    "tree_crusher": "ui_veh_icon_tree_crusher",
+    "tree_crusher_old": "ui_veh_icon_tree_crusher_old",
+    "tuz_119lynx_mutt": "ui_veh_tuz_119_lynx_scout_mutt",
+    "tuz_119lynx_scout_old": "ui_veh_icon_tuz_119_lynx_scout_old",
+    "tuz_119lynx_scout_res": "ui_veh_tuz_119_lynx_scout",
+    "tuz_119lynx_scout_trailer_res": "ui_veh_tuz_119_lynx_scout_trailer",
+    "tuz_303karelian_scout_dozer_res": "ui_veh_tuz_303_karelian_scout_sideboard_dozer",
+    "tuz_303karelian_scout_old": "ui_veh_icon_tuz_303_karelian_scout_old",
+    "tuz_303karelian_scout_res": "ui_veh_tuz_303_karelian_scout",
+    "vehicle_choose_widget_btn_bg": "ui_vehicle_choose_widget_btn_bg",
+    "vehicle_rotation_marker_bg": "ui_vehicle_rotation_marker_bg",
+    "vehicles_card_bg": "ui_vehicles_card_bg",
+    "voltrack_concrete_mx": "ui_veh_voltrack_concrete_mixer",
+    "voltrack_concrete_mx_old": "ui_veh_voltrack_concrete_mixer_old",
+    "voron_3327_cargo_old": "ui_veh_voron_3327_sideboard_old",
+    "voron_3327_cargo_res": "ui_veh_voron_3327_sideboard",
+    "voron_3327_crane_cargo_res": "ui_veh_voron_3327_sideboard_crane",
+    "voron_3327_dumptruck_res": "ui_veh_icon_voron_3327_dump_truck",
+    "vostok_atm53pioneer_dozer_old": "ui_veh_vostok_atm53_pioneer_dozer_old",
+    "vostok_atm53pioneer_dozer_res": "ui_veh_vostok_atm53_pioneer_dozer",
+    "vostok_etv89_crane_new": "ui_veh_icon_vostok_etv_89_tracked_compact_crane",
+    "vostok_mu97ant_bridgelayer_old": "ui_veh_icon_vostok_mu_97_ant_bridge_layer_old",
+    "vostok_mu97ant_bridgelayer_res": "ui_veh_icon_vostok_mu_97_ant_bridge_layer",
+    "vostok_tk53krot_cable_layer_old": "ui_veh_icon_vostok_tk_53_krot_trenck_digger_old",
+    "vostok_tk53krot_cable_layer_res": "ui_veh_icon_vostok_tk_53_krot_trenck_digger",
+    "warden_kochevnik_mob_new": "ui_veh_warden_kochevnik_atv_mobile_operations_base",
+    "wayfarer_gas_semitrailer": "ui_veh_wayfarer_st7050_veh_trailer_gas",
+    "wayfarer_oft96_ts_d": "ui_veh_icon_wayfarer_oft96_ts_d",
+    "wayfarer_oft96_ts_t_crane_flatbed_new": "ui_veh_icon_wayfarer_oft96_ts_t",
+    "wayfarer_st7050_cargo_main": "ui_veh_wayfarer_st7050",
+    "wayfarer_st7050_new": "ui_veh_wayfarer_st7050",
+    "wayfarer_st7050_trailer_cargo_ai": "ui_veh_wayfarer_st7050_trailer_sideboard",
+    "wayfarer_st7050_trailer_cargo_new": "ui_veh_wayfarer_st7050_trailer_sideboard",
+    "wayfarer_st7050_trailer_fridge_new": "ui_veh_wayfarer_st7050_trailer_refregirator",
+    "wayfarer_st7050_trailer_fuel_new": "ui_veh_wayfarer_st7050_veh_trailer_gas",
+    "wayfarer_st7050_trailer_tent_new": "ui_veh_wayfarer_st7050_trailer_tent",
+    "zikz_605e_heavy_transporter_old": "ui_veh_zikz_605_e_equipment_transporter_old",
+    "zikz_605e_heavy_transporter_res": "ui_veh_zikz_605_e_equipment_transporter",
+    "zikz_605e_mobile_scalper_old": "ui_veh_icon_zikz_605_e_mobile_scalper_old",
+    "zikz_605e_mobile_scalper_res": "ui_veh_icon_zikz_605_e_mobile_scalper",
+    "zikz_612c_heavy_crane_old": "ui_veh_zikz_612_c_heavy_crane_old",
+    "zikz_612c_heavy_crane_res": "ui_veh_zikz_612_c_heavy_crane"
+  },
+  "display_names": {
+    "alces_c400_cargo_res": "ALCES C400 Cargo Truck",
+    "alces_c400_concrete_mixer_new": "ALCES C400 Concrete Mixer",
+    "alces_pl30c": "ALCES PL30C Tracked Pile Driver",
+    "alces_pl30c_old": "ALCES PL30C Tracked Pile Driver",
+    "aramatsu_bowhead_heavy_dumptruck_new": "Aramatsu Bowhead 20T Tracked Heavy Dump Truck",
+    "aramatsu_crayfish_harvester_new": "Aramatsu Crayfish Tree Harvester",
+    "aramatsu_crayfish_wood_grapple_new": "Aramatsu Crayfish Log Grabber Loader",
+    "aramatsu_forester_neo_crane_new": "Aramatsu Forester Neo Mobile Crane",
+    "aramatsu_forester_neo_forwarder_new": "Aramatsu Forester Neo Log Forwarder",
+    "aramatsu_kite3_stump_mulcher_new": "Aramatsu Kite 3 Stump Mulcher",
+    "aramatsu_r1_asphalt_roller": "Aramatsu R1 Asphalt Roller",
+    "arling_120special_paver_new": "Arling Roadworks 120 Special Asphalt Paver",
+    "arling_750r_roller_new": "Arling Roadworks 750R Asphalt Roller",
+    "armiger_thunder_civilian_new": "Armiger Thunder IV Scout",
+    "armiger_thunder_exp_new": "Armiger Thunder \"Expedition\" Scout",
+    "armiger_thunder_scout_new": "Armiger Thunder SAR Scout",
+    "azov_4317dl_cargo_old": "Azov 43-17 DL Rusty Cargo Truck",
+    "azov_4317dl_cargo_res": "Azov 43-17 DL Cargo Truck",
+    "baikal_5916_crane_old": "Baikal 59-16 Rusty Mobile Crane",
+    "baikal_5916_crane_res": "Baikal 59-16 Mobile Crane",
+    "baikal_65206_heavy_dumptruck_old": "Baikal 65-206 Rusty Heavy Dump Truck",
+    "baikal_65206_heavy_dumptruck_res": "Baikal 65-206 Heavy Dump Truck",
+    "base_5111b_dragline_building_demolisher": "Base 5111B Dragline Building Demolisher",
+    "base_alces_c400_cargo_res": "Base ALCES C400 Cargo Truck",
+    "base_alces_c400_concrete_mixer_new": "Base ALCES C400 Concrete Mixer",
+    "base_alces_pl30c": "Base ALCES PL30C Tracked Pile Driver",
+    "base_alces_pl30c_old": "Base ALCES PL30C Tracked Pile Driver",
+    "base_aramatsu_bowhead_heavy_dumptruck_new": "Base Aramatsu Bowhead 20T Tracked Heavy Dump Truck",
+    "base_aramatsu_r1_asphalt_roller": "Base Aramatsu R1 Asphalt Roller",
+    "base_arling_120special_paver_new": "Base Arling Roadworks 120 Special Asphalt Paver",
+    "base_arling_750r_roller_new": "Base Arling Roadworks 750R Asphalt Roller",
+    "base_armiger_thunder_civilian_new": "Base Armiger Thunder IV Scout",
+    "base_armiger_thunder_scout_new": "Base Armiger Thunder SAR Scout",
+    "base_azov_4317dl_cargo_old": "Base Azov 43-17 DL Rusty Cargo Truck",
+    "base_azov_4317dl_cargo_res": "Base Azov 43-17 DL Cargo Truck",
+    "base_baikal_5916_crane_old": "Base Baikal 59-16 Rusty Mobile Crane",
+    "base_baikal_65206_heavy_dumptruck_old": "Base Baikal 65-206 Rusty Heavy Dump Truck",
+    "base_baikal_65206_heavy_dumptruck_res": "Base Baikal 65-206 Heavy Dump Truck",
+    "base_derry_longhorn_hh_heavy_hauler": "Base Derry Longhorn 4520 Heavy Equipment Transporter",
+    "base_don_71": "Base Don 72 \"Malamute\" Rusty Scout",
+    "base_don_72malamute_scout_new": "Base Don 72 \"Malamute\" Scout",
+    "base_dragline_5111b_building_demolisher_old": "Base 5111B Dragline Building Demolisher",
+    "base_ds_135bunker_paver_old": "Base DS 135A \"Bunker\" Rusty Asphalt Paver",
+    "base_ds_135bunker_paver_res": "Base DS 135A \"Bunker\" Asphalt Paver",
+    "base_ds_55katok_roller_old": "Base DS 55K \"Katok\" Rusty Asphalt Roller",
+    "base_ds_55katok_roller_res": "Base DS 55K \"Katok\" Asphalt Roller",
+    "base_epec_hwc945_heavy_crane_new": "Base EPEC HWC-945 Heavy Mobile Crane",
+    "base_epec_lt200_dumptruck_new": "Base EPEC LT 200 Dump Truck",
+    "base_greenway_ht500_dozer_new": "Base Greenway HT 500 Dozer",
+    "base_hollander_mk11_concrete_pumper": "Base Voltrack Mk11 Concrete Pumper",
+    "base_hollander_mk11_concrete_pumper_old": "Base Voltrack Mk11 Concrete Pumper",
+    "base_khan_lo_strannik_mob_old": "Base KHAN Lo \"Strannik\" Field Service Vehicle",
+    "base_kronenwerk_l34_dozer_old": "Base Kronenwerk L-34 Rusty Dozer",
+    "base_kronenwerk_l34_dozer_res": "Base Kronenwerk L-34 Dozer",
+    "base_kronenwerk_l34_forwarder_res": "Base Kronenwerk L-34 Log Forwarder",
+    "base_minuteman_k350_civilian_new": "Base Minuteman K350 Scout",
+    "base_minuteman_k350_scout_new": "Base Minuteman K350 Rescue Scout",
+    "base_minuteman_k370_explorer_res": "Base Minuteman K370 Exploration Radar",
+    "base_mtk_100m_stump_mulcher_old": "Base MTK 100M Rusty Stump Mulcher",
+    "base_mtk_md76_harvester_old": "Base MTK MD-76 Rusty Tree Harvester",
+    "base_mtk_md76_wood_grapple_res": "Base MTK MD-76 Log Grabber Loader",
+    "base_mtk_proseka200_forwarder_old": "Base MTK Proseka 200 Rusty Log Forwarder",
+    "base_mule_t1_cargo_old": "Base MULE T1 Rusty Cargo Truck",
+    "base_mule_t1_cargo_res": "Base MULE T1 Cargo Truck",
+    "base_mule_t1_utility_new": "Base MULE T1 Utility Truck",
+    "base_mule_t1_vagrant": "Base MULE T1 SAR Truck",
+    "base_nota_allegro_cargo_new": "Base Nota Allegro Utility Transport",
+    "base_nota_allegro_personnel_new": "Base Nota Allegro Personnel Transport",
+    "base_step_pike_light_transporter_old": "Base Step 39331 \"Pike\" Rusty Light Equipment Transporter",
+    "base_tayga_6455b_dumptruck_old": "Base Tayga 6455B Rusty Dump Truck",
+    "base_tayga_6455b_dumptruck_res": "Base Tayga 6455B Dump Truck",
+    "base_tree_crusher": "Base Torque G175 Tree crusher",
+    "base_tree_crusher_old": "Base Torque G175 Tree crusher",
+    "base_tuz_119lynx_mutt": "Base Tuz 119 \"Mutt\" Rusty Scout",
+    "base_tuz_119lynx_scout_old": "Base Tuz 119 \"Lynx\" Rusty Scout",
+    "base_tuz_119lynx_scout_trailer_res": "Base Tuz 119 \"Lynx\" Scout w/ Trailer",
+    "base_tuz_303karelian_scout_dozer_res": "Base Tuz 303 \"Karelian\" Cargo Scout w/ Blade",
+    "base_tuz_303karelian_scout_old": "Base Tuz 303 \"Karelian\" Rusty Scout",
+    "base_voltrack_concrete_mx": "Base Voltrack MX Concrete Mixer",
+    "base_voltrack_concrete_mx_old": "Base Voltrack MX Concrete Mixer",
+    "base_voron_3327_cargo_old": "Base Voron 3327 Rusty Cargo Truck",
+    "base_voron_3327_cargo_res": "Base Voron 3327 Cargo Truck",
+    "base_voron_3327_crane_cargo_res": "Base Voron 3327 Cargo Crane Truck",
+    "base_voron_3327_dumptruck_res": "Base Voron 3327 Dump Truck",
+    "base_vostok_atm53pioneer_dozer_old": "Base Vostok ATM-53 \"Pioneer\" Rusty Dozer",
+    "base_vostok_atm53pioneer_dozer_res": "Base Vostok ATM-53 \"Pioneer\" Dozer",
+    "base_vostok_mu97ant_bridgelayer_old": "Base Vostok MU-97 \"Ant\" Rusty Bridge Layer",
+    "base_vostok_tk53krot_cable_layer_old": "Base Vostok TK-53 \"Krot\" Rusty Cable Layer",
+    "base_wayfarer_gas_semitrailer": "Base Wayfarer ST7050 Fuel Truck",
+    "base_wayfarer_oft96_ts_d": "Base Wayfarer OFT96 TS D",
+    "base_wayfarer_st7050_new": "Base Wayfarer ST7050 Semi Truck",
+    "base_wayfarer_st7050_trailer_cargo_ai": "Base Wayfarer ST7050 Semi Truck",
+    "base_wayfarer_st7050_trailer_cargo_new": "Base Wayfarer ST7050 Semi Truck",
+    "base_wayfarer_st7050_trailer_fridge_new": "Base Wayfarer ST7050 Semi Truck",
+    "base_wayfarer_st7050_trailer_fuel_new": "Base Wayfarer ST7050 Semi Truck",
+    "base_wayfarer_st7050_trailer_tent_new": "Base Wayfarer ST7050 Semi Truck",
+    "base_zikz_605e_heavy_transporter_old": "Base Zikz 605E Rusty Heavy Equipment Transporter",
+    "base_zikz_605e_mobile_scalper_old": "Base Zikz 605E Rusty Mobile Scalper",
+    "base_zikz_605e_mobile_scalper_res": "Base Zikz 605E Mobile Scalper",
+    "base_zikz_612c_heavy_crane_old": "Base Zikz 612C Rusty Heavy Mobile Crane",
+    "base_zikz_612c_heavy_crane_res": "Base Zikz 612C Heavy Mobile Crane",
+    "derry_longhorn_4520_res": "Derry Longhorn 4520 SAR Truck",
+    "derry_longhorn_hh_heavy_hauler": "Derry Longhorn 4520 Heavy Equipment Transporter",
+    "don_71": "Don 72 \"Malamute\" Rusty Scout",
+    "don_72malamute_scout_new": "Don 72 \"Malamute\" Scout",
+    "don_72malamute_scout_trailer_new": "Don 72 \"Malamute\" Scout w/ Trailer",
+    "dragline_5111b_building_demolisher_old": "5111B Dragline Building Demolisher",
+    "ds_135bunker_paver_old": "DS 135A \"Bunker\" Rusty Asphalt Paver",
+    "ds_135bunker_paver_res": "DS 135A \"Bunker\" Asphalt Paver",
+    "ds_55katok_roller_old": "DS 55K \"Katok\" Rusty Asphalt Roller",
+    "ds_55katok_roller_res": "DS 55K \"Katok\" Asphalt Roller",
+    "epec_hwc945_heavy_crane_new": "EPEC HWC-945 Heavy Mobile Crane",
+    "epec_lt200_crane_cargo_new": "EPEC LT 200 Cargo Grab Crane Truck",
+    "epec_lt200_dumptruck_new": "EPEC LT 200 Dump Truck",
+    "epec_mag240_magnetic_crane": "EPEC MAG240 Tracked Magnetic Crane",
+    "epec_tc305_heavy_crane_grabber_new": "EPEC TC-305 Tracked Heavy Grab Crane",
+    "epec_tc305_heavy_crane_new": "EPEC TC-305 Tracked Heavy Crane",
+    "greenway_740cross_cargo_new": "Greenway 740 Cross Cargo Truck",
+    "greenway_740cross_forwarder_new": "Greenway 740 Cross Log Forwarder",
+    "greenway_ht500_dozer_new": "Greenway HT 500 Dozer",
+    "hollander_mk11_concrete_pumper": "Voltrack Mk11 Concrete Pumper",
+    "hollander_mk11_concrete_pumper_old": "Voltrack Mk11 Concrete Pumper",
+    "invictus_typea_scout_new": "Invictus Type A Scout",
+    "isonzo_m1_service": "Isonzo M1 Mobile Operations Base",
+    "khan_lo_strannik_mob_old": "KHAN Lo \"Strannik\" Field Service Vehicle",
+    "kronenwerk_l34_cargo_dozer_res": "Kronenwerk L-34 Cargo Truck w/ Blade",
+    "kronenwerk_l34_dozer_old": "Kronenwerk L-34 Rusty Dozer",
+    "kronenwerk_l34_dozer_res": "Kronenwerk L-34 Dozer",
+    "kronenwerk_l34_forwarder_res": "Kronenwerk L-34 Log Forwarder",
+    "kronenwerk_l34_trench_digger_res": "Hollander M7 Cable Layer",
+    "kronenwerk_l34_wood_grabber_res": "Kronenwerk L-34 Log Grabber Loader",
+    "minuteman_k350_civilian_new": "Minuteman K350 Scout",
+    "minuteman_k350_scout_new": "Minuteman K350 Rescue Scout",
+    "minuteman_k370_explorer_res": "Minuteman K370 Exploration Radar",
+    "mtk_100m_stump_mulcher_old": "MTK 100M Rusty Stump Mulcher",
+    "mtk_100m_stump_mulcher_res": "MTK 100M Stump Mulcher",
+    "mtk_2006_harvester_new": "MTK Lesorub 2006 Tree Harvester",
+    "mtk_md76_harvester_old": "MTK MD-76 Rusty Tree Harvester",
+    "mtk_md76_harvester_res": "MTK MD-76 Tree Harvester",
+    "mtk_md76_wood_grapple_res": "MTK MD-76 Log Grabber Loader",
+    "mtk_proseka200_cargo_res": "MTK Proseka 200 Cargo Truck",
+    "mtk_proseka200_forwarder_old": "MTK Proseka 200 Rusty Log Forwarder",
+    "mtk_proseka200_forwarder_res": "MTK Proseka 200 Log Forwarder",
+    "mule_t1_cargo_old": "MULE T1 Rusty Cargo Truck",
+    "mule_t1_cargo_res": "MULE T1 Cargo Truck",
+    "mule_t1_crane_cargo_res": "MULE T1 Cargo Crane Truck",
+    "mule_t1_trailblazer": "MULE T1 \"Trailblazer\" Cargo Crane Truck",
+    "mule_t1_utility_new": "MULE T1 Utility Truck",
+    "mule_t1_vagrant": "MULE T1 SAR Truck",
+    "n_and_s_260gantry_crane_railroad": "Newton & Steig 260 Gantry Gantry Crane",
+    "n_and_s_260gantry_crane_railroad_80m": "Newton & Steig 260 Gantry Gantry Crane",
+    "n_and_s_700r_tower_crane_railed": "Newton & Steig 700/R Rail Tower Crane",
+    "n_and_s_700s_tower_crane": "Newton & Steig 700/S Stationary Tower Crane",
+    "n_and_s_loader20g_crane_grabber": "Newton & Steig Loader 20G Stationary Grab Crane",
+    "nota_allegro_cargo_new": "Nota Allegro Utility Transport",
+    "nota_allegro_personnel_new": "Nota Allegro Personnel Transport",
+    "nota_allegro_slim": "Nota Allegro SAR Truck",
+    "step_39331pike_jollier": "Step 39331 \"Pike\" SAR Truck",
+    "step_pike_light_transporter_old": "Step 39331 \"Pike\" Rusty Light Equipment Transporter",
+    "step_pike_light_transporter_res": "Step 39331 \"Pike\" Light Equipment Transporter",
+    "tayga_6455b_bridgelayer_res": "Tayga 6455B Bridge Layer",
+    "tayga_6455b_dumptruck_old": "Tayga 6455B Rusty Dump Truck",
+    "tayga_6455b_dumptruck_res": "Tayga 6455B Dump Truck",
+    "tree_crusher": "Torque G175 Tree crusher",
+    "tree_crusher_old": "Torque G175 Tree crusher",
+    "tuz_119lynx_mutt": "Tuz 119 \"Mutt\" Rusty Scout",
+    "tuz_119lynx_scout_old": "Tuz 119 \"Lynx\" Rusty Scout",
+    "tuz_119lynx_scout_res": "Tuz 119 \"Lynx\" Scout",
+    "tuz_119lynx_scout_trailer_res": "Tuz 119 \"Lynx\" Scout w/ Trailer",
+    "tuz_303karelian_scout_dozer_res": "Tuz 303 \"Karelian\" Cargo Scout w/ Blade",
+    "tuz_303karelian_scout_old": "Tuz 303 \"Karelian\" Rusty Scout",
+    "tuz_303karelian_scout_res": "Tuz 303 \"Karelian\" Scout",
+    "voltrack_concrete_mx": "Voltrack MX Concrete Mixer",
+    "voltrack_concrete_mx_old": "Voltrack MX Concrete Mixer",
+    "voron_3327_cargo_old": "Voron 3327 Rusty Cargo Truck",
+    "voron_3327_cargo_res": "Voron 3327 Cargo Truck",
+    "voron_3327_crane_cargo_res": "Voron 3327 Cargo Crane Truck",
+    "voron_3327_dumptruck_res": "Voron 3327 Dump Truck",
+    "vostok_atm53pioneer_dozer_old": "Vostok ATM-53 \"Pioneer\" Rusty Dozer",
+    "vostok_atm53pioneer_dozer_res": "Vostok ATM-53 \"Pioneer\" Dozer",
+    "vostok_etv89_crane_new": "Vostok ETV-89 Tracked Compact Crane",
+    "vostok_mu97ant_bridgelayer_old": "Vostok MU-97 \"Ant\" Rusty Bridge Layer",
+    "vostok_mu97ant_bridgelayer_res": "Vostok MU-97 \"Ant\" Bridge Layer",
+    "vostok_tk53krot_cable_layer_old": "Vostok TK-53 \"Krot\" Rusty Cable Layer",
+    "vostok_tk53krot_cable_layer_res": "Vostok TK-53 \"Krot\" Cable Layer",
+    "warden_kochevnik_mob_new": "Warden Kochevnik ATV Mobile Operations Base",
+    "wayfarer_gas_semitrailer": "Wayfarer ST7050 Fuel Truck",
+    "wayfarer_oft96_ts_d": "Wayfarer OFT96 TS D",
+    "wayfarer_oft96_ts_t_crane_flatbed_new": "Wayfarer OFT96 TS T Cargo Crane Truck",
+    "wayfarer_st7050_cargo_main": "Wayfarer ST7050 Semi Truck",
+    "wayfarer_st7050_new": "Wayfarer ST7050 Semi Truck",
+    "wayfarer_st7050_trailer_cargo_ai": "Wayfarer ST7050 Semi Truck",
+    "wayfarer_st7050_trailer_cargo_new": "Wayfarer ST7050 Semi Truck",
+    "wayfarer_st7050_trailer_fridge_new": "Wayfarer ST7050 Semi Truck",
+    "wayfarer_st7050_trailer_fuel_new": "Wayfarer ST7050 Semi Truck",
+    "wayfarer_st7050_trailer_tent_new": "Wayfarer ST7050 Semi Truck",
+    "zikz_605e_heavy_transporter_old": "Zikz 605E Rusty Heavy Equipment Transporter",
+    "zikz_605e_heavy_transporter_res": "Zikz 605E Heavy Equipment Transporter",
+    "zikz_605e_mobile_scalper_old": "Zikz 605E Rusty Mobile Scalper",
+    "zikz_605e_mobile_scalper_res": "Zikz 605E Mobile Scalper",
+    "zikz_612c_heavy_crane_old": "Zikz 612C Rusty Heavy Mobile Crane",
+    "zikz_612c_heavy_crane_res": "Zikz 612C Heavy Mobile Crane"
+  },
+  "stats": {
+    "alces_c400_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": 26000,
+      "sellCost": 24300,
+      "rankToUnlock": 6,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "alces_c400_concrete_mixer_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concreteMixer": {
+          "enabled": true
+        }
+      }
+    },
+    "alces_pl30c": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 65000,
+      "sellCost": 60000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "pileDriver": {
+          "liftWeight": 3
+        }
+      }
+    },
+    "alces_pl30c_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "",
+      "tractionType": "BAD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 65,
+      "sellCost": 60,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "pileDriver": {
+          "liftWeight": 3
+        }
+      }
+    },
+    "aramatsu_bowhead_heavy_dumptruck_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 65000,
+      "sellCost": 58900,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 20
+        },
+        "quarry": {
+          "quarryRadius": 35
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "aramatsu_crayfish_harvester_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 54000,
+      "sellCost": 49200,
+      "rankToUnlock": 10,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "harvester": {
+          "treeScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "aramatsu_crayfish_wood_grapple_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 44000,
+      "sellCost": 38600,
+      "rankToUnlock": 11,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "grabber": {
+          "LiftWeight": 2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "aramatsu_forester_neo_crane_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 53000,
+      "sellCost": 46000,
+      "rankToUnlock": 5,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 30,
+          "boomLength": 11
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "aramatsu_forester_neo_forwarder_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 62000,
+      "sellCost": 50000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "aramatsu_kite3_stump_mulcher_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "GOOD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 41000,
+      "sellCost": 35600,
+      "rankToUnlock": 13,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "mulcher": {
+          "processingTime": 2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "aramatsu_r1_asphalt_roller": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 32000,
+      "sellCost": 29300,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "roller": {
+          "rollerWidth": 2.8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "arling_120special_paver_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 62000,
+      "sellCost": 59000,
+      "rankToUnlock": 13,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "asphaltPaver": {
+          "pavingWidth": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "arling_750r_roller_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 28000,
+      "sellCost": 25000,
+      "rankToUnlock": 13,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "roller": {
+          "rollerWidth": 2.6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "armiger_thunder_civilian_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 20,
+          "winchStrength": 4,
+          "objectiveScanner": 35,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "armiger_thunder_exp_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 17800,
+      "sellCost": 16200,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 24,
+          "winchStrength": 6,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "armiger_thunder_scout_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 12800,
+      "sellCost": 11200,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "azov_4317dl_cargo_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD",
+      "awdType": "NONE",
+      "diffLockType": "NONE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 1,
+      "buyCost": -1,
+      "sellCost": 56600,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 7
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "azov_4317dl_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "NONE",
+      "diffLockType": "NONE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 1,
+      "buyCost": 17000,
+      "sellCost": 14500,
+      "rankToUnlock": 4,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 7
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "baikal_5916_crane_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 15,
+          "boomLength": 6.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "baikal_5916_crane_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 23000,
+      "sellCost": 20100,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 15,
+          "boomLength": 6.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "baikal_5916_crane_old"
+    },
+    "baikal_65206_heavy_dumptruck_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 40
+        },
+        "quarry": {
+          "quarryRadius": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "baikal_65206_heavy_dumptruck_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 36000,
+      "sellCost": 32400,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 40
+        },
+        "quarry": {
+          "quarryRadius": 50
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "baikal_65206_heavy_dumptruck_old"
+    },
+    "base_5111b_dragline_building_demolisher": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 54000,
+      "sellCost": 49000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 2,
+          "boomLength": 15
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "dragline_5111b_building_demolisher_old"
+    },
+    "base_alces_c400_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": 26000,
+      "sellCost": 24300,
+      "rankToUnlock": 6,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_alces_c400_concrete_mixer_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concreteMixer": {
+          "enabled": true
+        }
+      }
+    },
+    "base_alces_pl30c": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 65000,
+      "sellCost": 60000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "pileDriver": {
+          "liftWeight": 3
+        }
+      }
+    },
+    "base_alces_pl30c_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "",
+      "tractionType": "BAD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 65,
+      "sellCost": 60,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "pileDriver": {
+          "liftWeight": 3
+        }
+      }
+    },
+    "base_aramatsu_bowhead_heavy_dumptruck_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 65000,
+      "sellCost": 58900,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 20
+        },
+        "quarry": {
+          "quarryRadius": 35
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_aramatsu_r1_asphalt_roller": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 32000,
+      "sellCost": 29300,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "roller": {
+          "rollerWidth": 2.8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_arling_120special_paver_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 62000,
+      "sellCost": 59000,
+      "rankToUnlock": 13,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "asphaltPaver": {
+          "pavingWidth": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_arling_750r_roller_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 28000,
+      "sellCost": 25000,
+      "rankToUnlock": 13,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "roller": {
+          "rollerWidth": 2.6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_armiger_thunder_civilian_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 20,
+          "winchStrength": 4,
+          "objectiveScanner": 35,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_armiger_thunder_scout_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 12800,
+      "sellCost": 11200,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_azov_4317dl_cargo_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD",
+      "awdType": "NONE",
+      "diffLockType": "NONE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 1,
+      "buyCost": -1,
+      "sellCost": 56600,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 7
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_azov_4317dl_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "NONE",
+      "diffLockType": "NONE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 1,
+      "buyCost": 17000,
+      "sellCost": 14500,
+      "rankToUnlock": 4,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 7
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_baikal_5916_crane_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 15,
+          "boomLength": 6.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_baikal_65206_heavy_dumptruck_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 40
+        },
+        "quarry": {
+          "quarryRadius": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_baikal_65206_heavy_dumptruck_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 36000,
+      "sellCost": 32400,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 40
+        },
+        "quarry": {
+          "quarryRadius": 50
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "baikal_65206_heavy_dumptruck_old"
+    },
+    "base_derry_longhorn_hh_heavy_hauler": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 4,
+      "buyCost": 68000,
+      "sellCost": 63500,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 57
+        },
+        "scout": {
+          "winchLength": 27,
+          "winchStrength": 11,
+          "objectiveScanner": 0,
+          "terrainScanner": 0
+        },
+        "equipmentTransporter": {
+          "bedLength": 9.5
+        },
+        "recoveryTarget": {
+          "fuelEfficiency": 0
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 27,
+          "winchStrength": 11
+        }
+      }
+    },
+    "base_don_71": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 14,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_don_72malamute_scout_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 42000,
+      "sellCost": 39600,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 24,
+          "winchStrength": 4,
+          "objectiveScanner": 55,
+          "terrainScanner": 50
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_dragline_5111b_building_demolisher_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 61,
+      "sellCost": 61,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 2,
+          "boomLength": 15
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_ds_135bunker_paver_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 27000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "asphaltPaver": {
+          "pavingWidth": 4.9
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_ds_135bunker_paver_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 31000,
+      "sellCost": 27800,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "asphaltPaver": {
+          "pavingWidth": 4.9
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "ds_135bunker_paver_old"
+    },
+    "base_ds_55katok_roller_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 41,
+      "sellCost": 41,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "roller": {
+          "rollerWidth": 2.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_ds_55katok_roller_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 18000,
+      "sellCost": 16800,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "roller": {
+          "rollerWidth": 2.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "ds_55katok_roller_old"
+    },
+    "base_epec_hwc945_heavy_crane_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "GOOD",
+      "weightType": "HEAVY",
+      "passage": 1,
+      "buyCost": 56000,
+      "sellCost": 48500,
+      "rankToUnlock": 15,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 60,
+          "boomLength": 25.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_epec_lt200_dumptruck_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 42000,
+      "sellCost": 38200,
+      "rankToUnlock": 13,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_greenway_ht500_dozer_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 47000,
+      "sellCost": 40000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 4
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_hollander_mk11_concrete_pumper": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 55000,
+      "sellCost": 50000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concretePumper": {
+          "boomLength": 20
+        }
+      }
+    },
+    "base_hollander_mk11_concrete_pumper_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 55,
+      "sellCost": 50,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concretePumper": {
+          "boomLength": 20
+        }
+      }
+    },
+    "base_khan_lo_strannik_mob_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "recoveryTarget": {
+          "fuelEfficiency": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 20,
+          "winchStrength": 6
+        }
+      }
+    },
+    "base_kronenwerk_l34_dozer_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 41,
+      "sellCost": 41,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 3.2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_kronenwerk_l34_dozer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 19000,
+      "sellCost": 16800,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 3.2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "kronenwerk_l34_dozer_old"
+    },
+    "base_kronenwerk_l34_forwarder_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 25000,
+      "sellCost": 21000,
+      "rankToUnlock": 8,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 15
+        },
+        "grabber": {
+          "LiftWeight": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "kronenwerk_l34_dozer_old"
+    },
+    "base_minuteman_k350_civilian_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 20,
+          "winchStrength": 4,
+          "objectiveScanner": 35,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_minuteman_k350_scout_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 11300,
+      "sellCost": 10200,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_minuteman_k370_explorer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 21300,
+      "sellCost": 18200,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_mtk_100m_stump_mulcher_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 12,
+      "sellCost": 12,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "mulcher": {
+          "processingTime": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_mtk_md76_harvester_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 12,
+      "sellCost": 12,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "harvester": {
+          "treeScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_mtk_md76_wood_grapple_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 21000,
+      "sellCost": 18000,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "grabber": {
+          "LiftWeight": 2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mtk_md76_harvester_old"
+    },
+    "base_mtk_proseka200_forwarder_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 12,
+      "sellCost": 12,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 15
+        },
+        "grabber": {
+          "LiftWeight": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_mule_t1_cargo_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_mule_t1_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 17000,
+      "sellCost": 15200,
+      "rankToUnlock": 2,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mule_t1_cargo_old"
+    },
+    "base_mule_t1_utility_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_mule_t1_vagrant": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SAR_TRUCK",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 45000,
+      "sellCost": 40000,
+      "rankToUnlock": 6,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 22,
+          "winchStrength": 8
+        }
+      }
+    },
+    "base_nota_allegro_cargo_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "BAD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_nota_allegro_personnel_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "BAD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_step_pike_light_transporter_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 7
+        },
+        "equipmentTransporter": {
+          "bedLength": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_tayga_6455b_dumptruck_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 10
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_tayga_6455b_dumptruck_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 20000,
+      "sellCost": 18000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 10
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "tayga_6455b_dumptruck_old"
+    },
+    "base_tree_crusher": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 67500,
+      "sellCost": 58000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "mulcher": {
+          "processingTime": 0.1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "tree_crusher_old"
+    },
+    "base_tree_crusher_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 41,
+      "sellCost": 41,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "mulcher": {
+          "processingTime": 0.1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_tuz_119lynx_mutt": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 25,
+          "winchStrength": 5,
+          "objectiveScanner": 40,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_tuz_119lynx_scout_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 20,
+          "winchStrength": 5,
+          "objectiveScanner": 40,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_tuz_119lynx_scout_trailer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 39000,
+      "sellCost": 32000,
+      "rankToUnlock": 11,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "scout": {
+          "winchLength": 24,
+          "winchStrength": 6,
+          "objectiveScanner": 55,
+          "terrainScanner": 50
+        },
+        "equipmentTransporter": {
+          "bedLength": 6.8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_tuz_303karelian_scout_dozer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 32000,
+      "sellCost": 23000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 2
+        },
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_tuz_303karelian_scout_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "scout": {
+          "winchLength": 20,
+          "winchStrength": 4,
+          "objectiveScanner": 35,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_voltrack_concrete_mx": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 50000,
+      "sellCost": 45000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concreteMixer": {
+          "mixingDrumCapacity": 17
+        }
+      }
+    },
+    "base_voltrack_concrete_mx_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 51,
+      "sellCost": 51,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concreteMixer": {
+          "mixingDrumCapacity": 16
+        }
+      }
+    },
+    "base_voron_3327_cargo_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_voron_3327_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": 18000,
+      "sellCost": 16800,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "voron_3327_cargo_old"
+    },
+    "base_voron_3327_crane_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": 29500,
+      "sellCost": 27800,
+      "rankToUnlock": 5,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "crane": {
+          "LiftWeight": 5,
+          "boomLength": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_voron_3327_dumptruck_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_vostok_atm53pioneer_dozer_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_vostok_atm53pioneer_dozer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 25000,
+      "sellCost": 23100,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "vostok_atm53pioneer_dozer_old"
+    },
+    "base_vostok_mu97ant_bridgelayer_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 96000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "bridgeLayer": {
+          "bridgeLength": 12
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_vostok_tk53krot_cable_layer_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cableLayer": {
+          "layingSpeed": 2.2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_wayfarer_gas_semitrailer": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": 46000,
+      "sellCost": 37000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_wayfarer_oft96_ts_d": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": 50000,
+      "sellCost": 45000,
+      "rankToUnlock": 10,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_wayfarer_st7050_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "BAD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_wayfarer_st7050_trailer_cargo_ai": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_wayfarer_st7050_trailer_cargo_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_wayfarer_st7050_trailer_fridge_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_wayfarer_st7050_trailer_fuel_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_wayfarer_st7050_trailer_tent_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_zikz_605e_heavy_transporter_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 50
+        },
+        "equipmentTransporter": {
+          "bedLength": 10
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_zikz_605e_mobile_scalper_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "quarry": {
+          "quarryRadius": 120
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_zikz_605e_mobile_scalper_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 62000,
+      "sellCost": 59000,
+      "rankToUnlock": 12,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "quarry": {
+          "quarryRadius": 140
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_zikz_612c_heavy_crane_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 1,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 40,
+          "boomLength": 21
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "base_zikz_612c_heavy_crane_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 1,
+      "buyCost": 44000,
+      "sellCost": 37200,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": true,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 40,
+          "boomLength": 21
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "zikz_612c_heavy_crane_old"
+    },
+    "derry_longhorn_4520_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SAR_TRUCK",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 4,
+      "buyCost": 65000,
+      "sellCost": 58000,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 27,
+          "winchStrength": 11,
+          "objectiveScanner": 0,
+          "terrainScanner": 0
+        },
+        "recoveryTarget": {
+          "fuelEfficiency": 0
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 27,
+          "winchStrength": 11
+        }
+      }
+    },
+    "derry_longhorn_hh_heavy_hauler": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 4,
+      "buyCost": 68000,
+      "sellCost": 63500,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 57
+        },
+        "scout": {
+          "winchLength": 27,
+          "winchStrength": 11,
+          "objectiveScanner": 0,
+          "terrainScanner": 0
+        },
+        "equipmentTransporter": {
+          "bedLength": 9.5
+        },
+        "recoveryTarget": {
+          "fuelEfficiency": 0
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 27,
+          "winchStrength": 11
+        }
+      }
+    },
+    "don_71": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 14,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "don_72malamute_scout_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 42000,
+      "sellCost": 39600,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 24,
+          "winchStrength": 4,
+          "objectiveScanner": 55,
+          "terrainScanner": 50
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "don_72malamute_scout_trailer_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 49000,
+      "sellCost": 43000,
+      "rankToUnlock": 5,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 1
+        },
+        "scout": {
+          "winchLength": 24,
+          "winchStrength": 4,
+          "objectiveScanner": 55,
+          "terrainScanner": 50
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "dragline_5111b_building_demolisher_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 61,
+      "sellCost": 61,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 2,
+          "boomLength": 15
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "ds_135bunker_paver_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 27000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "asphaltPaver": {
+          "pavingWidth": 4.9
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "ds_135bunker_paver_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 31000,
+      "sellCost": 27800,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "asphaltPaver": {
+          "pavingWidth": 4.9
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "ds_135bunker_paver_old"
+    },
+    "ds_55katok_roller_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 41,
+      "sellCost": 41,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "roller": {
+          "rollerWidth": 2.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "ds_55katok_roller_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 18000,
+      "sellCost": 16800,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "roller": {
+          "rollerWidth": 2.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "ds_55katok_roller_old"
+    },
+    "epec_hwc945_heavy_crane_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "GOOD",
+      "weightType": "HEAVY",
+      "passage": 1,
+      "buyCost": 56000,
+      "sellCost": 48500,
+      "rankToUnlock": 15,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 60,
+          "boomLength": 25.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "epec_lt200_crane_cargo_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 46000,
+      "sellCost": 42500,
+      "rankToUnlock": 12,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 5
+        },
+        "grabber": {
+          "LiftWeight": 2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "epec_lt200_dumptruck_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 42000,
+      "sellCost": 38200,
+      "rankToUnlock": 13,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "epec_mag240_magnetic_crane": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 100000,
+      "sellCost": 90000,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "enabled": true
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "magneticCrane": {
+          "enabled": true
+        }
+      }
+    },
+    "epec_tc305_heavy_crane_grabber_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 53000,
+      "sellCost": 49900,
+      "rankToUnlock": 17,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "grabber": {
+          "LiftWeight": 10
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "epec_tc305_heavy_crane_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 58000,
+      "sellCost": 55300,
+      "rankToUnlock": 16,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 35,
+          "boomLength": 18.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "greenway_740cross_cargo_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 43000,
+      "sellCost": 37800,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 18
+        },
+        "grader": {
+          "graderWidth": 2.4
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "greenway_740cross_forwarder_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 55000,
+      "sellCost": 50000,
+      "rankToUnlock": 10,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 18
+        },
+        "grabber": {
+          "LiftWeight": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "greenway_ht500_dozer_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 47000,
+      "sellCost": 40000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 4
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "hollander_mk11_concrete_pumper": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 55000,
+      "sellCost": 50000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concretePumper": {
+          "boomLength": 20
+        }
+      }
+    },
+    "hollander_mk11_concrete_pumper_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 55,
+      "sellCost": 50,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concretePumper": {
+          "boomLength": 20
+        }
+      }
+    },
+    "invictus_typea_scout_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 35000,
+      "sellCost": 28900,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "isonzo_m1_service": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 130000,
+      "sellCost": 120000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "recoveryTarget": {
+          "fuelEfficiency": 1
+        },
+        "resourceStorageAccess": {
+          "remoteAccess": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "khan_lo_strannik_mob_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "recoveryTarget": {
+          "fuelEfficiency": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 20,
+          "winchStrength": 6
+        }
+      }
+    },
+    "kronenwerk_l34_cargo_dozer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 26000,
+      "sellCost": 22000,
+      "rankToUnlock": 5,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 12
+        },
+        "grader": {
+          "graderWidth": 3.6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "kronenwerk_l34_dozer_old"
+    },
+    "kronenwerk_l34_dozer_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 41,
+      "sellCost": 41,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 3.2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "kronenwerk_l34_dozer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 19000,
+      "sellCost": 16800,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 3.2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "kronenwerk_l34_dozer_old"
+    },
+    "kronenwerk_l34_forwarder_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 25000,
+      "sellCost": 21000,
+      "rankToUnlock": 8,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 15
+        },
+        "grabber": {
+          "LiftWeight": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "kronenwerk_l34_dozer_old"
+    },
+    "kronenwerk_l34_trench_digger_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "NONE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD",
+      "weightType": "LIGHT",
+      "passage": 2,
+      "buyCost": 48000,
+      "sellCost": 43000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cableLayer": {
+          "layingSpeed": 2.2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "kronenwerk_l34_wood_grabber_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 23000,
+      "sellCost": 20000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "grabber": {
+          "LiftWeight": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "kronenwerk_l34_dozer_old"
+    },
+    "minuteman_k350_civilian_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 20,
+          "winchStrength": 4,
+          "objectiveScanner": 35,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "minuteman_k350_scout_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 11300,
+      "sellCost": 10200,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "minuteman_k370_explorer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": 21300,
+      "sellCost": 18200,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "mtk_100m_stump_mulcher_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 12,
+      "sellCost": 12,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "mulcher": {
+          "processingTime": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "mtk_100m_stump_mulcher_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 17000,
+      "sellCost": 14600,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "mulcher": {
+          "processingTime": 3
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mtk_100m_stump_mulcher_old"
+    },
+    "mtk_2006_harvester_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 23000,
+      "sellCost": 21000,
+      "rankToUnlock": 6,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "harvester": {
+          "treeScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "mtk_md76_harvester_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 12,
+      "sellCost": 12,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "harvester": {
+          "treeScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "mtk_md76_harvester_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 22000,
+      "sellCost": 19500,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "harvester": {
+          "treeScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mtk_md76_harvester_old"
+    },
+    "mtk_md76_wood_grapple_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 21000,
+      "sellCost": 18000,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "grabber": {
+          "LiftWeight": 2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mtk_md76_harvester_old"
+    },
+    "mtk_proseka200_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 21000,
+      "sellCost": 19300,
+      "rankToUnlock": 6,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 15
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mtk_proseka200_forwarder_old"
+    },
+    "mtk_proseka200_forwarder_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 12,
+      "sellCost": 12,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 15
+        },
+        "grabber": {
+          "LiftWeight": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "mtk_proseka200_forwarder_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 24000,
+      "sellCost": 21000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 15
+        },
+        "grabber": {
+          "LiftWeight": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mtk_proseka200_forwarder_old"
+    },
+    "mule_t1_cargo_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "mule_t1_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 17000,
+      "sellCost": 15200,
+      "rankToUnlock": 2,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mule_t1_cargo_old"
+    },
+    "mule_t1_crane_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 27000,
+      "sellCost": 24300,
+      "rankToUnlock": 3,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 6
+        },
+        "crane": {
+          "LiftWeight": 5,
+          "boomLength": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "mule_t1_cargo_old"
+    },
+    "mule_t1_trailblazer": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 27000,
+      "sellCost": 24300,
+      "rankToUnlock": 8,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 6
+        },
+        "crane": {
+          "LiftWeight": 5,
+          "boomLength": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "mule_t1_utility_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "mule_t1_vagrant": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SAR_TRUCK",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 45000,
+      "sellCost": 40000,
+      "rankToUnlock": 6,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 22,
+          "winchStrength": 8
+        }
+      }
+    },
+    "n_and_s_260gantry_crane_railroad": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE_STATIC",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 46800,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "n_and_s_260gantry_crane_railroad_80m": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE_STATIC",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 46800,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "n_and_s_700r_tower_crane_railed": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE_STATIC",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 46800,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "n_and_s_700s_tower_crane": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE_STATIC",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 46800,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "n_and_s_loader20g_crane_grabber": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE_STATIC",
+      "chassisType": "",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "",
+      "handlingType": "",
+      "weightType": "",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 54000,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "nota_allegro_cargo_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "BAD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "nota_allegro_personnel_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "BAD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "nota_allegro_slim": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SAR_TRUCK",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 23000,
+      "sellCost": 17300,
+      "rankToUnlock": 4,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 22,
+          "winchStrength": 6
+        }
+      }
+    },
+    "step_39331pike_jollier": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SAR_TRUCK",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 30000,
+      "sellCost": 25000,
+      "rankToUnlock": 5,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 7
+        },
+        "equipmentTransporter": {
+          "bedLength": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon",
+          "winchLength": 22,
+          "winchStrength": 7
+        }
+      }
+    },
+    "step_pike_light_transporter_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 7
+        },
+        "equipmentTransporter": {
+          "bedLength": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "step_pike_light_transporter_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 21000,
+      "sellCost": 18900,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 7
+        },
+        "equipmentTransporter": {
+          "bedLength": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "step_pike_light_transporter_old"
+    },
+    "tayga_6455b_bridgelayer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 51000,
+      "sellCost": 42000,
+      "rankToUnlock": 9,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "bridgeLayer": {
+          "bridgeLength": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "tayga_6455b_dumptruck_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 10
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "tayga_6455b_dumptruck_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 20000,
+      "sellCost": 18000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 10
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "tayga_6455b_dumptruck_old"
+    },
+    "tree_crusher": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 67500,
+      "sellCost": 58000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "mulcher": {
+          "processingTime": 0.1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "tree_crusher_old"
+    },
+    "tree_crusher_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_LOGGING",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 41,
+      "sellCost": 41,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "mulcher": {
+          "processingTime": 0.1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "tuz_119lynx_mutt": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 25,
+          "winchStrength": 5,
+          "objectiveScanner": 40,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "tuz_119lynx_scout_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 20,
+          "winchStrength": 5,
+          "objectiveScanner": 40,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "tuz_119lynx_scout_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "LIGHT_AVARAGE",
+      "passage": 0,
+      "buyCost": 24990,
+      "sellCost": 21590,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 6,
+          "objectiveScanner": 50,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "tuz_119lynx_scout_old"
+    },
+    "tuz_119lynx_scout_trailer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE",
+      "passage": 0,
+      "buyCost": 39000,
+      "sellCost": 32000,
+      "rankToUnlock": 11,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "scout": {
+          "winchLength": 24,
+          "winchStrength": 6,
+          "objectiveScanner": 55,
+          "terrainScanner": 50
+        },
+        "equipmentTransporter": {
+          "bedLength": 6.8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "tuz_303karelian_scout_dozer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 32000,
+      "sellCost": 23000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 2
+        },
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "tuz_303karelian_scout_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 20,
+          "winchStrength": 4,
+          "objectiveScanner": 35,
+          "terrainScanner": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "tuz_303karelian_scout_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SCOUT",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 39400,
+      "sellCost": 35200,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "scout": {
+          "winchLength": 22,
+          "winchStrength": 5,
+          "objectiveScanner": 45,
+          "terrainScanner": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "tuz_303karelian_scout_old"
+    },
+    "voltrack_concrete_mx": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 50000,
+      "sellCost": 45000,
+      "rankToUnlock": 7,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concreteMixer": {
+          "mixingDrumCapacity": 17
+        }
+      }
+    },
+    "voltrack_concrete_mx_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CONSTRUCTION",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 0,
+      "buyCost": 51,
+      "sellCost": 51,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        },
+        "concreteMixer": {
+          "mixingDrumCapacity": 16
+        }
+      }
+    },
+    "voron_3327_cargo_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "BAD_AVARAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "voron_3327_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": 18000,
+      "sellCost": 16800,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "voron_3327_cargo_old"
+    },
+    "voron_3327_crane_cargo_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": 29500,
+      "sellCost": 27800,
+      "rankToUnlock": 5,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 8
+        },
+        "crane": {
+          "LiftWeight": 5,
+          "boomLength": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "voron_3327_dumptruck_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CARGO",
+      "chassisType": "WHEELED",
+      "tractionType": "GOOD",
+      "awdType": "ENGAGABLE",
+      "diffLockType": "ENGAGABLE",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "vostok_atm53pioneer_dozer_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "vostok_atm53pioneer_dozer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 25000,
+      "sellCost": 23100,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "grader": {
+          "graderWidth": 5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "vostok_atm53pioneer_dozer_old"
+    },
+    "vostok_etv89_crane_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 52000,
+      "sellCost": 47500,
+      "rankToUnlock": 18,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 10,
+          "boomLength": 8
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "vostok_mu97ant_bridgelayer_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 96000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "bridgeLayer": {
+          "bridgeLength": 12
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "vostok_mu97ant_bridgelayer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 82000,
+      "sellCost": 70000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "bridgeLayer": {
+          "bridgeLength": 12
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "vostok_mu97ant_bridgelayer_old"
+    },
+    "vostok_tk53krot_cable_layer_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "AVERAGE",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cableLayer": {
+          "layingSpeed": 2.2
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "vostok_tk53krot_cable_layer_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 29000,
+      "sellCost": 25300,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cableLayer": {
+          "layingSpeed": 2.5
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "vostok_tk53krot_cable_layer_old"
+    },
+    "warden_kochevnik_mob_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 120000,
+      "sellCost": 110000,
+      "rankToUnlock": 15,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "recoveryTarget": {
+          "fuelEfficiency": 1
+        },
+        "resourceStorageAccess": {
+          "remoteAccess": 1
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_gas_semitrailer": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": 46000,
+      "sellCost": 37000,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_oft96_ts_d": {
+      "chassisUiType": "UID_TRUCKS_TYPE_ROADWORKS",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": 50000,
+      "sellCost": 45000,
+      "rankToUnlock": 10,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "dumpTipper": {
+          "sandCapacity": 40
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_oft96_ts_t_crane_flatbed_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 1,
+      "buyCost": 70000,
+      "sellCost": 63000,
+      "rankToUnlock": 12,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 12
+        },
+        "crane": {
+          "LiftWeight": 15,
+          "boomLength": 6
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_st7050_cargo_main": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": 35000,
+      "sellCost": 32000,
+      "rankToUnlock": 5,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 20
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_st7050_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "FAST",
+      "handlingType": "BAD",
+      "weightType": "AVARAGE_HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_st7050_trailer_cargo_ai": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_st7050_trailer_cargo_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_st7050_trailer_fridge_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_st7050_trailer_fuel_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "wayfarer_st7050_trailer_tent_new": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "",
+      "awdType": "",
+      "diffLockType": "",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVARAGE_FAST",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 3,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "zikz_605e_heavy_transporter_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW",
+      "handlingType": "AVARAGE_GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 50
+        },
+        "equipmentTransporter": {
+          "bedLength": 10
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "zikz_605e_heavy_transporter_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "GOOD",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 25000,
+      "sellCost": 21400,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": false,
+      "isBase": false,
+      "capabilities": {
+        "cargoBed": {
+          "capacity": 50
+        },
+        "equipmentTransporter": {
+          "bedLength": 10
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "zikz_605e_heavy_transporter_old"
+    },
+    "zikz_605e_mobile_scalper_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": -1,
+      "sellCost": 0,
+      "rankToUnlock": 0,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "quarry": {
+          "quarryRadius": 120
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "zikz_605e_mobile_scalper_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_SPECIAL",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 0,
+      "buyCost": 62000,
+      "sellCost": 59000,
+      "rankToUnlock": 12,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "quarry": {
+          "quarryRadius": 140
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "zikz_612c_heavy_crane_old": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "AVERAGE",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "SLOW_AVARAGE",
+      "handlingType": "BAD_AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 1,
+      "buyCost": 14,
+      "sellCost": 14,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 40,
+          "boomLength": 21
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      }
+    },
+    "zikz_612c_heavy_crane_res": {
+      "chassisUiType": "UID_TRUCKS_TYPE_CRANE",
+      "chassisType": "WHEELED",
+      "tractionType": "AVARAGE_GOOD",
+      "awdType": "ALWAYS_ON",
+      "diffLockType": "ALWAYS_ON",
+      "lowGearType": "ENGAGABLE",
+      "speedType": "AVERAGE",
+      "handlingType": "AVARAGE",
+      "weightType": "HEAVY",
+      "passage": 1,
+      "buyCost": 44000,
+      "sellCost": 37200,
+      "rankToUnlock": 1,
+      "sandCapacity": 0,
+      "itCanBeAi": true,
+      "isBase": false,
+      "capabilities": {
+        "crane": {
+          "LiftWeight": 40,
+          "boomLength": 21
+        },
+        "sarTruck": {
+          "iconKey": "ui_truck_filter_rescue_icon"
+        }
+      },
+      "unlockAfterTruck": "zikz_612c_heavy_crane_old"
+    }
+  }
+}
