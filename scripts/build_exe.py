@@ -3,6 +3,7 @@ import os
 import shutil
 import sys
 import time
+import zipfile
 from pathlib import Path
 
 import PyInstaller.__main__
@@ -16,23 +17,18 @@ BUILD_DIR = ROOT / 'build'
 STAGING_DIST_DIR = DIST_DIR / '_build_staging'
 STAGING_WORK_DIR = BUILD_DIR / '_pyinstaller_staging'
 STAGING_SCRIPTS_DIR = BUILD_DIR / '_scripts_staging'
-FINAL_EXE = DIST_DIR / f'{APP_NAME}.exe'
-STAGED_EXE = STAGING_DIST_DIR / f'{APP_NAME}.exe'
+STAGING_ASSETS_DIR = BUILD_DIR / '_assets_staging'
+FINAL_DIR = DIST_DIR / APP_NAME
+FINAL_EXE = FINAL_DIR / f'{APP_NAME}.exe'
+FINAL_ZIP = DIST_DIR / f'{APP_NAME}.zip'
+STAGED_DIR = STAGING_DIST_DIR / APP_NAME
+STAGED_EXE = STAGED_DIR / f'{APP_NAME}.exe'
 
 REQUIRED_PATHS = [
     ROOT / 'main.py',
-    ROOT / 'assets' / 'ui' / 'background.jpg',
     ROOT / 'assets' / 'ui' / 'logo.png',
     ROOT / 'assets' / 'ui' / 'arrow_up.svg',
     ROOT / 'assets' / 'ui' / 'arrow_down.svg',
-]
-
-OPTIONAL_GAME_DATA_PATHS = [
-    ROOT / 'game_data' / 'game_data.json',
-    ROOT / 'game_data' / 'maps.json',
-    ROOT / 'game_data' / 'trucks.json',
-    ROOT / 'game_data' / 'images' / 'trucks',
-    ROOT / 'game_data' / 'images' / 'maps',
 ]
 
 HIDDEN_IMPORTS = [
@@ -70,12 +66,6 @@ def _preflight_check():
     if missing:
         lines = '\n'.join(f'  - {p.relative_to(ROOT)}' for p in missing)
         raise FileNotFoundError(f'Missing required app files before build:\n{lines}')
-    missing_gd = [p for p in OPTIONAL_GAME_DATA_PATHS if not p.exists()]
-    if missing_gd:
-        lines = '\n'.join(f'  - {p.relative_to(ROOT)}' for p in missing_gd)
-        print(
-            f'WARNING: Some game_data files are missing (EXE will auto-extract from RoadCraft on launch):\n{lines}\n'
-        )
 
 
 def _stage_clean_scripts() -> Path:
@@ -97,12 +87,32 @@ def _stage_clean_scripts() -> Path:
     return STAGING_SCRIPTS_DIR
 
 
+# The download carries no game art or game data: the app reads them from the player's own game on first start.
+def _stage_assets() -> Path:
+    if STAGING_ASSETS_DIR.exists():
+        shutil.rmtree(STAGING_ASSETS_DIR)
+    shutil.copytree(ROOT / 'assets' / 'ui', STAGING_ASSETS_DIR, ignore=shutil.ignore_patterns('background.jpg'))
+    return STAGING_ASSETS_DIR
+
+
 def _sha256(path: Path) -> str:
     h = hashlib.sha256()
     with open(path, 'rb') as f:
         for chunk in iter(lambda: f.read(1024 * 1024), b''):
             h.update(chunk)
     return h.hexdigest()
+
+
+# Mod sites reject an archive inside the upload, and Python imports from a folder of the same name just as well.
+def _unpack_base_library(app_dir: Path):
+    archive = app_dir / '_internal' / 'base_library.zip'
+    if not archive.is_file():
+        return
+    packed = archive.with_suffix('.tmp')
+    archive.replace(packed)
+    with zipfile.ZipFile(packed) as z:
+        z.extractall(archive)
+    packed.unlink()
 
 
 def main():
@@ -120,23 +130,22 @@ def main():
             shutil.rmtree(d)
 
     clean_scripts = _stage_clean_scripts()
+    clean_assets = _stage_assets()
 
     args = [
         str(MAIN_SCRIPT),
         f'--name={APP_NAME}',
-        '--onefile',
+        '--onedir',
         '--windowed',
         '--noupx',  # Avoids UPX antivirus false positives and speeds up startup
         '--clean',
         '--noconfirm',
-        f'--add-data={ROOT / "assets" / "ui"}{os.pathsep}assets/ui',
+        f'--add-data={clean_assets}{os.pathsep}assets/ui',
         f'--add-data={clean_scripts}{os.pathsep}scripts',
         f'--distpath={STAGING_DIST_DIR}',
         f'--workpath={STAGING_WORK_DIR}',
         f'--specpath={BUILD_DIR}',
     ]
-    if (ROOT / 'game_data').is_dir():
-        args.append(f'--add-data={ROOT / "game_data"}{os.pathsep}game_data')
     for mod in HIDDEN_IMPORTS:
         args.append(f'--hidden-import={mod}')
     for mod in EXCLUDED_MODULES:
@@ -151,24 +160,26 @@ def main():
     if not STAGED_EXE.exists():
         raise FileNotFoundError(f'Expected built executable was not produced: {STAGED_EXE}')
 
-    out_exe = FINAL_EXE
+    _unpack_base_library(STAGED_DIR)
     try:
-        os.replace(STAGED_EXE, FINAL_EXE)
-        shutil.rmtree(STAGING_DIST_DIR, ignore_errors=True)
+        if FINAL_DIR.exists():
+            shutil.rmtree(FINAL_DIR)
+        os.replace(STAGED_DIR, FINAL_DIR)
     except PermissionError:
-        out_exe = STAGED_EXE
-        print(f'WARNING: Existing EXE is locked: {FINAL_EXE}')
-        print(f'Close the running EXE and copy/rebuild from: {STAGED_EXE}')
+        raise PermissionError(f'Close the running app, then build again: {FINAL_DIR}')
 
+    shutil.rmtree(STAGING_DIST_DIR, ignore_errors=True)
     shutil.rmtree(STAGING_SCRIPTS_DIR, ignore_errors=True)
+    shutil.rmtree(STAGING_ASSETS_DIR, ignore_errors=True)
+    shutil.make_archive(str(DIST_DIR / APP_NAME), 'zip', root_dir=DIST_DIR, base_dir=APP_NAME)
 
-    size_mb = out_exe.stat().st_size / (1024 * 1024)
+    size_mb = FINAL_ZIP.stat().st_size / (1024 * 1024)
     elapsed = time.perf_counter() - t0
     print(f'\nBuild complete in {elapsed:.1f}s')
-    print(f'  Output : {out_exe}')
+    print(f'  App    : {FINAL_EXE}')
+    print(f'  Upload : {FINAL_ZIP}')
     print(f'  Size   : {size_mb:.2f} MB')
-    print(f'  SHA256 : {_sha256(out_exe)}')
-
+    print(f'  SHA256 : {_sha256(FINAL_ZIP)}')
 
 if __name__ == '__main__':
     try:

@@ -62,7 +62,8 @@ Desktop save editor for **RoadCraft** (Windows / PyQt6). Edits `CompleteSave` an
 When RoadCraft receives a patch or new DLC, you do not need to wait for a new editor release for new trucks, maps, buildings, objectives, logos, or liveries.
 
 On launch, the editor compares the latest `.pak` timestamp under `paks/client/` against `last_pak_mtime`:
-- If your bundled data is already current, the editor opens immediately.
+- If the data it already has is current, the editor opens immediately.
+- The Windows download has no game pictures or game data, so the first start reads them from your installed game. This takes several minutes, once.
 - If a newer game patch or DLC is detected, a live updater dialog extracts fresh JSON catalogs and icons automatically (saved to `%APPDATA%\RoadCraftSaveEditor\game_data\` when running the `.exe`, or `game_data/` when running from source) and reloads.
 
 You can also run the extractors manually:
@@ -80,7 +81,7 @@ Game path resolution order: CLI argument → `ROADCRAFT_ROOT` env var → Steam/
 
 ### Windows Executable (Recommended)
 1. Download the latest build from [Releases](https://github.com/RifaiV/roadcraft-save-editor/releases/latest).
-2. Extract and run `RoadCraft SaveEditor.exe`.
+2. Extract the whole zip, open the `RoadCraft SaveEditor` folder and run `RoadCraft SaveEditor.exe`. Keep the `_internal` folder next to it.
 
 ### Run from Source
 Requires **Python 3.12+** and PyQt6:
@@ -99,7 +100,7 @@ pip install -r requirements.txt
 python scripts/build_exe.py
 ```
 
-Outputs `dist/RoadCraft SaveEditor.exe` with SHA-256 checksum (writes the PyInstaller `.spec` into `build/`).
+Outputs the app folder `dist/RoadCraft SaveEditor/` and `dist/RoadCraft SaveEditor.zip` to share, with the zip's SHA-256 checksum (writes the PyInstaller `.spec` into `build/`).
 
 ---
 
